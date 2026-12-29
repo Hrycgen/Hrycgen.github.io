@@ -1,69 +1,94 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同人游戏站</title><style>
-body{margin:0;background:#0a0612;color:#fff;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
-header{padding:30px 16px 12px;text-align:center;background:radial-gradient(640px 320px at 50% -60px,#7a1020,transparent)}
-h1{margin:0;font-size:26px;letter-spacing:3px}.sub{color:#cbb8d8;margin-top:8px}
-.wrap{max-width:900px;margin:0 auto;padding:12px 16px}
-.group{margin:26px 0 12px;display:flex;align-items:center;gap:12px}.group h2{margin:0;font-size:22px}.group span{color:#9a86b3;font-size:13px}.group:after{content:"";flex:1;height:1px;background:#3a2455}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{background:linear-gradient(160deg,#1d1030,#120a20);border:1px solid #3a2455;border-radius:20px;overflow:hidden}
-.card img{width:100%;height:104px;object-fit:cover;object-position:top;display:block}
-.card .in{padding:14px}.card h3{margin:0 0 8px;font-size:21px}.card p{color:#cbb8d8;line-height:1.65;margin:0 0 14px;font-size:14px}
-.btn{display:inline-block;background:#e91e4c;color:#fff;text-decoration:none;padding:11px 26px;border-radius:999px;font-weight:700}
-.tag{display:inline-block;background:#2c1a45;color:#e8b4d8;border-radius:999px;padding:3px 10px;font-size:12px;margin:0 6px 10px 0}
-.soon{opacity:.55}footer{text-align:center;color:#77688c;padding:28px;font-size:12px}
-.story{background:linear-gradient(160deg,#1d1030,#120a20);border:1px solid #3a2455;border-radius:20px;padding:22px;margin:16px 0}
-.story h3{margin:0 0 10px;font-size:20px}.story p{color:#d8c9e8;line-height:1.85;margin:0 0 12px;font-size:14.5px}
-.members{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
-.member{background:#170d28;border:1px solid #3a2455;border-radius:16px;overflow:hidden}.member img{width:100%;height:88px;object-fit:cover;object-position:top;display:block}
-.member .in{padding:12px}.member b{font-size:15px}.member span{display:block;color:#b79fd1;font-size:12.5px;line-height:1.6;margin-top:4px}
-.timeline{margin:6px 0 0;padding:0;list-style:none}.timeline li{position:relative;padding:0 0 16px 22px;color:#d8c9e8;line-height:1.75;font-size:14.5px}
-.timeline li:before{content:"";position:absolute;left:4px;top:8px;width:8px;height:8px;border-radius:50%;background:#e91e4c}
-.timeline li:after{content:"";position:absolute;left:7.5px;top:20px;bottom:0;width:1px;background:#3a2455}.timeline li:last-child:after{display:none}
-.timeline b{color:#fff}.note{color:#9a86b3;font-size:12.5px}
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同人游戏站 · K-POP全能粉丝站</title><style>
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#fff5f9,#fdf2ff 40%,#fff);color:#221428;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding-bottom:76px}
+.wrap{max-width:760px;margin:0 auto;padding:14px 16px}
+.top{display:flex;align-items:center;justify-content:space-between}.logo{font-size:24px;font-weight:900;letter-spacing:1px}.logo small{display:block;font-size:10px;letter-spacing:2px;color:#c05a8a}.logo .pill{background:#ffd6e8;color:#d6336c;border-radius:999px;padding:1px 7px;font-size:10px}
+.icons span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#fff;box-shadow:0 2px 10px #f3c6da;margin-left:8px}
+.search{display:flex;gap:8px;margin:14px 0 10px}.search input{flex:1;border:1.5px solid #f0c9dc;background:#fff;border-radius:999px;padding:12px 16px;font-size:14px;outline:none}.search button{background:#221428;color:#fff;border:0;border-radius:999px;padding:12px 24px;font-weight:800;cursor:pointer}
+.nav{display:flex;gap:18px;overflow-x:auto;padding:6px 2px}.nav a{color:#4a3550;text-decoration:none;font-weight:700;white-space:nowrap;padding:6px 12px;border-radius:999px}.nav a.on{background:#221428;color:#fff}
+.sec{display:flex;align-items:center;justify-content:space-between;margin:22px 0 12px}.sec h2{margin:0;font-size:19px}.sec .en{color:#e06a9a;font-size:10px;letter-spacing:2px;margin-left:8px}.sec a{color:#8a6d8f;font-size:13px;text-decoration:none}
+.hot{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.hotcard{position:relative;min-width:78%;scroll-snap-align:start;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #eec9dc}.hotcard img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}.hotcard .cap{position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;background:linear-gradient(transparent,rgba(20,5,25,.88));color:#fff}.hotcard .cap b{font-size:16px;line-height:1.45}.hotcard .cap span{display:block;font-size:12px;opacity:.85;margin-top:4px}.hotcard .tag{position:absolute;left:12px;bottom:74px;background:rgba(0,0,0,.55);color:#fff;border-radius:999px;padding:2px 9px;font-size:11px}
+.dots{text-align:center;color:#c9a3bb;font-size:12px}
+.duo{display:grid;grid-template-columns:1.7fr 1fr;gap:12px}@media(max-width:560px){.duo{grid-template-columns:1fr}}
+.birth{background:linear-gradient(135deg,#ffe3f0,#e6dcff);border-radius:18px;padding:16px;display:flex;gap:14px;align-items:center}.birth img{width:92px;height:92px;border-radius:50%;object-fit:cover;object-position:top;border:4px solid #fff}.birth h3{margin:0 0 4px}.birth .d{font-size:32px;font-weight:900;color:#d6336c}.birth p{margin:2px 0;color:#6b4a70;font-size:13px}
+.topic{background:#221428;color:#fff;border-radius:18px;padding:16px}.topic h3{margin:0 0 10px;font-size:15px}.topic div{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid #3d2a4d;font-size:13px}.topic div:last-child{border:0}
+.rank{background:#fff;border-radius:18px;padding:6px 14px;box-shadow:0 4px 18px #f3dbe8}.rank .row{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #f7e6ef}.rank .row:last-child{border:0}.rank .no{font-size:22px;font-weight:900;width:26px;text-align:center}.rank img{width:74px;height:46px;border-radius:9px;object-fit:cover;object-position:top}.rank b{display:block}.rank span{color:#8a6d8f;font-size:12.5px}.rank .up{margin-left:auto;color:#d6336c;font-weight:800;font-size:13px}
+.release{background:#fff;border-radius:18px;padding:14px;display:flex;gap:14px;align-items:center;box-shadow:0 4px 18px #f3dbe8}.release img{width:78px;height:78px;border-radius:14px;object-fit:cover;object-position:top}.release h3{margin:0 0 4px}.release p{margin:2px 0;color:#8a6d8f;font-size:13px}.play{margin-left:auto;background:#221428;color:#fff;border:0;border-radius:999px;padding:11px 18px;font-weight:800;cursor:pointer;white-space:nowrap}
+.groups{display:flex;gap:18px;overflow-x:auto;padding:4px 2px}.group{text-align:center;min-width:76px}.group img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:top;border:3px solid #ffd6e8}.group span{display:block;margin-top:7px;font-weight:800;font-size:13px}.group.soon img{display:grid;place-items:center;background:#f3e6f5;color:#b07aa0;font-size:24px}
+.gamebanner{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(120deg,#2a0f3d,#7a1c5c);color:#fff;padding:22px;min-height:210px}.gamebanner img{position:absolute;right:0;top:0;height:100%;width:52%;object-fit:cover;object-position:top;mask-image:linear-gradient(90deg,transparent,#000 35%)}.gamebanner .in{position:relative;max-width:62%}.gamebanner h2{margin:0 0 6px;font-size:24px}.gamebanner h3{margin:10px 0 6px;font-size:21px;line-height:1.4}.gamebanner p{color:#f3cfe0;font-size:13px;line-height:1.7}.cta{display:inline-block;background:#ff5c9e;color:#fff;text-decoration:none;border-radius:999px;padding:11px 22px;font-weight:900;margin-top:8px}
+.gamecards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:12px}.gcard{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px #f3dbe8;text-decoration:none;color:inherit}.gcard img{width:100%;height:86px;object-fit:cover;object-position:top;display:block}.gcard div{padding:10px 12px}.gcard b{display:block}.gcard span{color:#8a6d8f;font-size:12px}
+.card{background:#fff;border-radius:18px;padding:18px;box-shadow:0 4px 18px #f3dbe8;margin:14px 0}.card h3{margin:0 0 10px}.card p,.card li{color:#4a3550;line-height:1.85;font-size:14.5px}
+.members{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}details.member{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px #f3dbe8}details.member summary{cursor:pointer;list-style:none}details.member summary::-webkit-details-marker{display:none}.member img{width:100%;height:88px;object-fit:cover;object-position:top;display:block}.member .in{padding:11px}.member span{display:block;color:#8a6d8f;font-size:12.5px;line-height:1.65;margin-top:4px}.badge{background:#d6336c;color:#fff;border-radius:999px;padding:1px 8px;font-size:11px;margin-left:6px}
+.note{color:#a583a8;font-size:12px;line-height:1.7}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid #f3dbe8;display:flex;justify-content:space-around;padding:10px 0 14px;z-index:9}.bottomnav a{color:#6b4a70;text-decoration:none;font-size:12px;text-align:center;font-weight:700}.bottomnav a.on{color:#d6336c}
+</style></head><body><div class="wrap">
+<div class="top"><div class="logo">✦ 同人游戏站 <span class="pill">全能粉丝站</span><small>K-POP FAN STATION</small></div><div class="icons"><span>🔔</span><span>🌙</span></div></div>
+<div class="search"><input id="q" type="search" placeholder="搜索团体 / 成员 / 歌曲 / MV…"><button onclick="doSearch()">搜索</button></div>
+<nav class="nav"><a class="on" href="#hot">首页</a><a href="#hot">新闻</a><a href="#groups">团体</a><a href="#rank">榜单</a><a href="#release">新歌</a><a href="#games">游戏</a><a href="#members">档案</a></nav>
+<p class="note" id="qmsg"></p>
 
-.kpop{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px;margin:14px 0}.kbox{background:#170d28;border:1px solid #3a2455;border-radius:16px;padding:14px}.kbox h4{margin:0 0 10px;font-size:15px}.kbox ol{margin:0;padding-left:20px;color:#d8c9e8;line-height:1.9;font-size:13.5px}.kbox p{color:#d8c9e8;line-height:1.8;font-size:13.5px;margin:0}details.member summary{cursor:pointer;list-style:none}details.member summary::-webkit-details-marker{display:none}.badge{display:inline-block;background:#e91e4c;color:#fff;border-radius:999px;padding:1px 8px;font-size:11px;margin-left:6px;vertical-align:2px}
-</style></head><body>
-<header><h1>🎮 同人游戏站</h1><div class="sub">同人游戏合集 · 按 IP 分组 · 免费游玩</div></header>
-<div class="wrap">
-<div class="group"><h2>ENHYPEN</h2><span>月之城堡系列</span></div>
-<div class="cards">
-<div class="card"><img src="img/jungwon-1.jpg" alt=""><div class="in"><h3>月之城堡 · 心动攻略</h3><div><span class="tag">恋爱养成</span><span class="tag">剧情小说</span><span class="tag">AI聊天</span><span class="tag">人生模拟</span></div><p>七位成员各一条情感线：好感90开启恋爱，99结婚生子。平行时空、抽卡、猜歌、签售会、私信陪聊，存档保存在你的浏览器账号里。</p><a class="btn" href="enhypen/romance.html">进入游玩 →</a></div></div>
-<div class="card"><img src="img/sunoo-1.jpg" alt=""><div class="in"><h3>ENHYPEN 羊了个羊</h3><div><span class="tag">每日关卡</span><span class="tag">三消叠牌</span><span class="tag">小卡图鉴</span></div><p>每日0点刷新，两关制挑战，过关任意选一位成员的五张小卡收藏。</p><a class="btn" href="enhypen/yang.html">进入游玩 →</a></div></div>
+<div class="sec" id="hot"><h2>🔥 今日热点新闻 <span class="en">HOT</span></h2><a href="#hot">查看全部 ›</a></div>
+<div class="hot">
+<article class="hotcard searchable"><img src="img/jungwon-2.jpg" alt=""><span class="tag">独家</span><div class="cap"><b>ENHYPEN《THE SIN》三部曲收官</b><span>静态整理 · 2026-12-30 · 非实时</span></div></article>
+<article class="hotcard searchable"><img src="img/sunoo-2.jpg" alt=""><span class="tag">快讯</span><div class="cap"><b>六人体制继续活动，羲承转个人</b><span>来源：BELIFT LAB 公告转述 · 2026-12-30 整理</span></div></article>
+<article class="hotcard searchable"><img src="img/jake-2.jpg" alt=""><span class="tag">话题</span><div class="cap"><b>〈I Want You〉成年末话题曲</b><span>2026.11.20 发行 · 本站整理</span></div></article>
+</div><div class="dots">● ○ ○ &nbsp; 滑动查看</div>
+
+<div class="duo" style="margin-top:16px">
+<div class="birth searchable"><img id="bimg" src="img/jungwon-1.jpg" alt=""><div><h3>🎂 成员生日倒计时</h3><div id="bday">计算中…</div></div></div>
+<div class="topic"><h3># 今日话题 🔥</h3><div><span>#ENHYPEN</span><b>本站热议</b></div><div><span>#同人游戏站</span><b>主打</b></div><div><span>#月之城堡</span><b>攻略中</b></div><p class="note" style="color:#b79fd1">静态整理，非实时热度</p></div>
 </div>
-<div class="story"><h3>📅 今日Kpop · ENHYPEN</h3><div class="kpop">
-<div class="kbox"><h4>🎂 成员生日</h4><p id="bday">计算中…</p></div>
-<div class="kbox"><h4>🆕 新歌 / 新发行</h4><ol><li>〈I Want You〉—《THE SIN : PARALLEL WORLD》2026.11.20</li><li>〈Bloody Paradise〉—《THE SIN : BLISS》2026.8</li><li>〈Knife〉—《THE SIN : VANISH》2026.1.16</li></ol></div>
-<div class="kbox"><h4>🔥 热门MV / 代表作榜</h4><ol><li>Bite Me</li><li>Drunk-Dazed</li><li>Fever</li><li>Given-Taken</li><li>Sweet Venom</li><li>XO (Only If You Say Yes)</li></ol></div>
-</div><p class="note">榜单为本站静态整理，数据日期 2026-12-30，非实时榜单；功能灵感参考 kpopping.com 的 Today in Kpop（今日生日 / 新发行 / Trending）。点下方成员卡可展开档案。</p></div>
-<div class="story">
-<h3>🌙 ENHYPEN 是谁？团队讲解</h3>
-<p>ENHYPEN（엔하이픈）是 HYBE 旗下厂牌 BELIFT LAB 的男子组合。团名来自连字号「hyphen（-）」：把不同的词连起来、创造新的意思，象征成员们彼此<b>连接、发现、共同成长</b>，也想用音乐把人与人、世界与世界连在一起。粉丝名叫 <b>ENGENE</b>，既是推动他们前进的「引擎（engine）」，也共享着连接彼此的「基因（gene）」。</p>
-<p>他们的世界观带着吸血鬼与月亮的色彩——HYBE 还以成员为原型做了故事 IP《DARK MOON: 月之神坛》。这也是本站游戏叫「月之城堡」的原因：把城堡、红月、玫瑰这些意象，做成粉丝可以走进去的故事。</p>
-<p class="note">本站是同人粉丝站，与 BELIFT LAB / HYBE 官方无关。游戏保留七人时期的阵容与回忆；现役阵容见下方成员介绍。</p>
-<h3 style="margin-top:20px">👥 成员介绍</h3>
-<div class="members">
-<details class="member"><summary><img src="img/jungwon-1.jpg" alt="JUNGWON 梁祯元"><div class="in"><b>JUNGWON 梁祯元</b><span>队长 · 主舞/领唱 · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：2004.2.9<br>身高：约174cm（公开资料约数）<br>位置：队长 · 主舞/领唱<br>代表梗：猫猫队长、眼神杀、照顾人<br>年纪不大却最稳的队长。</span></div></details>
-<details class="member"><summary><img src="img/jay-1.jpg" alt="JAY 朴综星"><div class="in"><b>JAY 朴综星</b><span>Rapper · 领舞 · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：2002.4.20<br>身高：180cm（公开资料约数）<br>位置：Rapper · 领舞<br>代表梗：吉他、厨房、时尚、操心队友<br>美国西雅图出生，看着酷，其实最爱操心。</span></div></details>
-<details class="member"><summary><img src="img/jake-1.jpg" alt="JAKE 沈载伦"><div class="in"><b>JAKE 沈载伦</b><span>Vocal · Rapper · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：2002.11.15<br>身高：约175cm（公开资料约数）<br>位置：Vocal · Rapper<br>代表梗：澳洲小狗、Layla、阳光笑<br>澳洲长大，笑起来像阳光。</span></div></details>
-<details class="member"><summary><img src="img/sunghoon-1.jpg" alt="SUNGHOON 朴成训"><div class="in"><b>SUNGHOON 朴成训</b><span>Visual · Vocal · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：2002.12.8<br>身高：180cm（公开资料约数）<br>位置：Visual · Vocal<br>代表梗：冰上王子、企鹅、冷脸憨憨<br>前花样滑冰选手。</span></div></details>
-<details class="member"><summary><img src="img/sunoo-1.jpg" alt="SUNOO 金善禹"><div class="in"><b>SUNOO 金善禹</b><span>Vocal · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：2003.6.24<br>身高：约177cm（公开资料约数）<br>位置：Vocal<br>代表梗：薄荷巧克力、撒娇反差、治愈担当<br>撒娇和认真反差拉满。</span></div></details>
-<details class="member"><summary><img src="img/niki-1.jpg" alt="NI-KI 西村力"><div class="in"><b>NI-KI 西村力</b><span>忙内 · 主舞 · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：2005.12.9<br>身高：186cm（公开资料约数）<br>位置：忙内 · 主舞<br>代表梗：舞蹈压迫感、热草莓、小迈克尔·杰克逊<br>日本冈山，年纪最小跳舞最强。</span></div></details>
-<details class="member"><summary><img src="img/heeseung-1.jpg" alt="HEESEUNG 李羲承"><div class="in"><b>HEESEUNG 李羲承</b><span class="badge">已退团</span><span>主唱 · Center（原） · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：2001.10.15<br>身高：约181.5cm（公开资料约数）<br>位置：主唱 · Center（原）<br>代表梗：全能ACE、回忆篇<br>2026年3月离开组合转个人活动，游戏保留七人回忆。</span></div></details>
+
+<div class="sec" id="rank"><h2>▶ 热门MV榜单</h2><a href="#rank">TOP 5 ›</a></div>
+<div class="rank" id="ranklist"></div>
+<p class="note">本站静态整理榜，数据日期 2026-12-30，非实时播放量。</p>
+
+<div class="sec" id="release"><h2>💿 新歌发行 <span class="en">NEW RELEASE</span></h2><a href="#release">查看更多 ›</a></div>
+<div class="release searchable"><img src="img/jay-2.jpg" alt=""><div><h3>I Want You</h3><p>ENHYPEN ·《THE SIN : PARALLEL WORLD》</p><p>2026.11.20 发行</p></div><button class="play" onclick="location.hash='games'">去玩游戏 ▶</button></div>
+<div class="release searchable" style="margin-top:10px"><img src="img/sunghoon-2.jpg" alt=""><div><h3>Bloody Paradise / Knife</h3><p>ENHYPEN ·《THE SIN : BLISS / VANISH》</p><p>2026.8 / 2026.1.16 发行</p></div></div>
+
+<div class="sec" id="groups"><h2>👥 团体档案 <span class="en">ARTIST</span></h2><a href="#members">全部档案 ›</a></div>
+<div class="groups">
+<div class="group searchable"><img src="img/jungwon-1.jpg" alt=""><span>ENHYPEN</span></div>
+<div class="group soon"><img alt="＋"><span>更多IP</span></div>
+<div class="group soon"><img alt="＋"><span>敬请期待</span></div>
 </div>
-<h3 style="margin-top:20px">📖 团队的故事</h3>
-<ul class="timeline">
-<li><b>2020 · I-LAND：从 23 个人里走出来。</b>选秀节目《I-LAND》播了约三个月，23 名练习生竞争出道位。9 月 18 日决赛夜，全球投票前六名加上制作人选择的一人，七个人站到了一起，团名 ENHYPEN 当晚公布。</li>
-<li><b>2020.11.30 · 出道。</b>首张迷你专辑《BORDER : DAY ONE》和主打曲〈Given-Taken〉发行，首周销量在当年韩国新人团体里名列前茅——「怪物新人」不是白叫的。</li>
-<li><b>2021 · 日本出道，走向世界。</b>7 月发行日语单曲《BORDER : 儚い》在日本出道；〈Fever〉等歌慢慢在海外传开，巡演和粉丝见面会一场接一场。</li>
-<li><b>2023–2025 · Bite Me 时代。</b>〈Bite Me〉〈Sweet Venom〉〈XO (Only If You Say Yes)〉接连出圈，吸血鬼概念和舞台表现力成了他们的招牌，粉丝圈也越来越大。</li>
-<li><b>2026 · 变化与继续。</b>1 月发行《THE SIN : VANISH》；3 月 10 日，BELIFT LAB 宣布李羲承离开组合、准备个人活动，ENHYPEN 以六人体制继续。七个人的歌不会消失，六个人也要继续往前走——这正是团名说的：连接、发现、成长。</li>
-</ul>
+<div class="card searchable"><h3>🗂 ENHYPEN 团体档案</h3><p>出道 2020.11.30 · BELIFT LAB（HYBE）· 粉丝名 ENGENE · 现役 6 人（羲承已退团，游戏保留七人回忆）· 世界观 DARK MOON 月之神坛。团名来自连字号 hyphen：连接、发现、共同成长。</p></div>
+
+<div class="sec" id="games"><h2>👑 同人游戏站 <span class="en">MAIN</span></h2><a href="#games">进入游戏中心 ›</a></div>
+<div class="gamebanner"><img src="img/sunghoon-1.jpg" alt=""><div class="in"><h2>同人游戏站 👑</h2><p>K-POP 同人 · 沉浸式互动专区</p><h3>与TA的心动日常 ♡<br>恋爱攻略游戏</h3><p>选择你的TA · 剧情 / 约会 / 甜蜜互动，好感90恋爱，99结婚生子。</p><a class="cta" href="enhypen/romance.html">开始心动之旅 ♡</a></div></div>
+<div class="gamecards">
+<a class="gcard searchable" href="enhypen/yang.html"><img src="img/sunoo-1.jpg" alt=""><div><b>羊了个羊</b><span>每日关卡 · 赢五张小卡</span></div></a>
+<a class="gcard searchable" href="enhypen/romance.html"><img src="img/jake-1.jpg" alt=""><div><b>心动来电</b><span>私信陪聊 · 同步感情</span></div></a>
+<a class="gcard searchable" href="enhypen/romance.html"><img src="img/niki-1.jpg" alt=""><div><b>偶像抽卡</b><span>每卡独属照片图鉴</span></div></a>
+<a class="gcard searchable" href="enhypen/romance.html"><img src="img/jay-1.jpg" alt=""><div><b>猜歌挑战</b><span>听试听猜歌名</span></div></a>
 </div>
-<div class="group"><h2>更多 IP</h2><span>敬请期待</span></div>
-<div class="cards"><div class="card soon"><div class="in"><h3>新同人游戏筹备中</h3><p>新的 IP 分组会陆续加到这里。</p></div></div></div>
-</div><footer>同人粉丝作品，与各官方无关 · 站内版与 Muse 版同步更新</footer><script>
-const B=[["梁祯元",2,9],["朴综星",4,20],["沈载伦",11,15],["朴成训",12,8],["金善禹",6,24],["西村力",12,9],["李羲承（已退团）",10,15]];
+
+<div class="sec" id="members"><h2>👥 成员档案</h2><a href="#story">团队故事 ›</a></div>
+<div class="members" id="memberlist"></div>
+
+<div class="card searchable" id="story"><h3>📖 团队讲解与故事</h3>
+<p>ENHYPEN 是 HYBE 旗下 BELIFT LAB 的男子组合，粉丝名 ENGENE。2020 年选秀《I-LAND》23 人竞争，9 月 18 日决赛夜七人成团；11 月 30 日以《BORDER : DAY ONE》和〈Given-Taken〉出道。2021 年日本出道，〈Fever〉海外传开；2023–2025〈Bite Me〉〈Sweet Venom〉〈XO〉接连出圈。2026 年《THE SIN》三部曲发行，3 月李羲承离开组合转个人活动，六人继续——连接、发现、成长。</p>
+<p class="note">本站是同人粉丝站，与 BELIFT LAB / HYBE 官方无关。资料静态整理于 2026-12-30，非实时。</p></div>
+</div>
+<nav class="bottomnav"><a class="on" href="#hot">⌂<br>首页</a><a href="#groups">👥<br>团体</a><a href="#rank">🏆<br>榜单</a><a href="#games">🎮<br>游戏</a><a href="#members">♡<br>我的</a></nav>
+<script>
+const MEMBERS=[
+["jungwon","JUNGWON 梁祯元","队长 · 主舞/领唱","2004.2.9","约174cm","猫猫队长、眼神杀"],
+["jay","JAY 朴综星","Rapper · 领舞","2002.4.20","180cm","吉他、厨房、时尚"],
+["jake","JAKE 沈载伦","Vocal · Rapper","2002.11.15","约175cm","澳洲小狗、Layla"],
+["sunghoon","SUNGHOON 朴成训","Visual · Vocal","2002.12.8","180cm","冰上王子、企鹅"],
+["sunoo","SUNOO 金善禹","Vocal","2003.6.24","约177cm","薄荷巧克力、治愈担当"],
+["niki","NI-KI 西村力","忙内 · 主舞","2005.12.9","186cm","舞蹈压迫感、热草莓"],
+["heeseung","HEESEUNG 李羲承","主唱 · Center（原）","2001.10.15","约181.5cm","全能ACE、回忆篇",1]];
+document.getElementById('memberlist').innerHTML=MEMBERS.map(m=>`<details class="member searchable"><summary><img src="img/${m[0]}-1.jpg" alt="${m[1]}"><div class="in"><b>${m[1]}</b>${m[6]?'<span class="badge">已退团</span>':''}<span>${m[2]} · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：${m[3]}<br>身高：${m[4]}（公开资料约数）<br>代表梗：${m[5]}</span></div></details>`).join('');
+const MV=[["Bite Me","ENHYPEN","jungwon"],["Drunk-Dazed","ENHYPEN","jay"],["Fever","ENHYPEN","jake"],["Given-Taken","ENHYPEN","sunghoon"],["Sweet Venom","ENHYPEN","sunoo"]];
+document.getElementById('ranklist').innerHTML=MV.map((v,i)=>`<div class="row searchable"><div class="no">${i+1}${i===0?'👑':''}</div><img src="img/${v[2]}-2.jpg" alt=""><div><b>${v[0]}</b><span>${v[1]}</span></div><div class="up">▲ 本站榜</div></div>`).join('');
+const B=[["梁祯元","jungwon",2,9],["朴综星","jay",4,20],["沈载伦","jake",11,15],["朴成训","sunghoon",12,8],["金善禹","sunoo",6,24],["西村力","niki",12,9],["李羲承（已退团）","heeseung",10,15]];
 const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
-let list=B.map(([n,m,d])=>{let t=new Date(now.getFullYear(),m-1,d);if(t<today)t=new Date(now.getFullYear()+1,m-1,d);return{n,m,d,days:Math.round((t-today)/864e5)}}).sort((a,b)=>a.days-b.days);
-document.getElementById('bday').innerHTML=list[0].days===0?('🎉 今天是 <b>'+list[0].n+'</b> 的生日！'):('下一个生日：<b>'+list[0].n+'</b>（'+list[0].m+'月'+list[0].d+'日），还有 <b>'+list[0].days+'</b> 天<br>再下一个：'+list[1].n+'，还有 '+list[1].days+' 天');
+let list=B.map(([n,id,m,d])=>{let t=new Date(now.getFullYear(),m-1,d);if(t<today)t=new Date(now.getFullYear()+1,m-1,d);return{n,id,m,d,days:Math.round((t-today)/864e5)}}).sort((a,b)=>a.days-b.days);
+document.getElementById('bimg').src='img/'+list[0].id+'-1.jpg';
+document.getElementById('bday').innerHTML=list[0].days===0?`<p><b>${list[0].n}</b></p><div class="d">🎉 今天生日</div>`:`<p><b>${list[0].n}</b> · ${list[0].m}月${list[0].d}日</p><div class="d">D-${list[0].days}</div><p>再下一个：${list[1].n}，还有 ${list[1].days} 天</p>`;
+function doSearch(){const q=document.getElementById('q').value.trim().toLowerCase(),msg=document.getElementById('qmsg');if(!q){msg.textContent='';document.querySelectorAll('.searchable').forEach(e=>e.style.display='');return}let n=0;document.querySelectorAll('.searchable').forEach(e=>{const hit=e.textContent.toLowerCase().includes(q);e.style.display=hit?'':'none';if(hit)n++});msg.textContent=n?('找到 '+n+' 条（清空恢复全部）'):'没找到，换成员名/游戏名/歌名试试';}
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});
+document.getElementById('q').addEventListener('input',e=>{if(!e.target.value.trim())doSearch()});
 </script></body></html>
