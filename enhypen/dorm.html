@@ -1,58 +1,116 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ENHYPEN 3D宿舍 · 星梦Kpop</title>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ENHYPEN虚拟宿舍 · 星梦Kpop</title>
 <style>
-*{box-sizing:border-box}body{font-family:system-ui,-apple-system;background:linear-gradient(180deg,#1b1035,#3b1854 55%,#ff8fb3);margin:0;padding:14px;color:#fff;min-height:100vh}
-a{color:#ffd6e7}h1{font-size:24px;margin:8px 0;text-shadow:0 2px 12px #0008}.sub{opacity:.92}
-button{background:#ff5c8a;color:#fff;border:0;border-radius:999px;padding:8px 14px;margin:4px;font-weight:700;box-shadow:0 6px 18px #ff5c8a66;touch-action:manipulation}
-.house-wrap{perspective:1100px;margin:18px auto;max-width:980px}
-.roof{height:54px;background:linear-gradient(90deg,#5b2a86,#8b3dff,#5b2a86);clip-path:polygon(6% 100%,50% 0,94% 100%);filter:drop-shadow(0 10px 14px #0007);display:flex;align-items:flex-end;justify-content:center;font-weight:900;letter-spacing:.2em;padding-bottom:6px}
-.house{transform:rotateX(7deg);transform-style:preserve-3d;background:linear-gradient(180deg,#fff7fb,#ffe9f2);border-radius:18px;padding:12px;box-shadow:0 30px 60px #0009, inset 0 0 0 4px #fff}
-.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.room{position:relative;min-height:168px;border-radius:14px;padding:10px;overflow:hidden;box-shadow:inset 0 -28px 0 #00000014, inset 0 0 0 2px #ffffffaa;transform:translateZ(18px)}
-.room:before{content:"";position:absolute;left:0;right:0;bottom:0;height:42px;background:repeating-linear-gradient(90deg,#b7794c 0 34px,#a96a3f 34px 68px);opacity:.85}
-.room h3{margin:0 0 4px;color:#3a1c44;font-size:16px;position:relative;z-index:2}.furn{font-size:30px;position:absolute;right:8px;top:28px;filter:drop-shadow(0 4px 4px #0003)}
-.actors{position:absolute;left:8px;right:8px;bottom:8px;display:flex;gap:6px;flex-wrap:wrap;z-index:3}
-.actor{width:74px;text-align:center;color:#331633;font-size:11px;font-weight:700;cursor:pointer;animation:bob 2.2s ease-in-out infinite alternate}
-.actor svg{width:58px;height:58px;filter:drop-shadow(0 8px 6px #0004)}
-.bubble{background:#fff;border-radius:12px;padding:4px 6px;box-shadow:0 4px 12px #0002;margin-top:-4px}
-@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-6px)}}
-@media(max-width:640px){.rooms{grid-template-columns:repeat(2,1fr)}.room{min-height:150px}.actor{width:64px}}
-.panel{background:#ffffffee;color:#331633;border-radius:18px;padding:14px;max-width:980px;margin:14px auto;box-shadow:0 16px 40px #0006}
-.bar{height:8px;background:#ffe3ec;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#ff5c8a}
-footer{text-align:center;opacity:.85;padding:20px;font-size:13px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;font-family:system-ui,-apple-system,"PingFang SC",sans-serif;background:linear-gradient(180deg,#160b2e,#2b1245 45%,#57204d);color:#fff;min-height:100vh;overflow-x:hidden}
+header{position:sticky;top:0;z-index:50;background:#160b2ecc;backdrop-filter:blur(12px);padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+h1{font-size:19px;margin:0}.clock{font-size:13px;background:#ffffff22;padding:6px 10px;border-radius:999px;white-space:nowrap}
+.bar{display:flex;gap:6px;padding:8px 12px;flex-wrap:wrap}button{background:#ff5c8a;color:#fff;border:0;border-radius:999px;padding:8px 13px;font-weight:700;touch-action:manipulation;box-shadow:0 4px 14px #ff5c8a55}button.ghost{background:#ffffff26;box-shadow:none}button:active{transform:scale(.96)}
+.wrap{perspective:1200px;padding:6px 10px 90px;max-width:980px;margin:auto}
+.roof{height:56px;background:linear-gradient(90deg,#6d2b8f,#ff5c8a,#6d2b8f);clip-path:polygon(4% 100%,50% 0,96% 100%);display:flex;align-items:flex-end;justify-content:center;font-weight:900;letter-spacing:.25em;padding-bottom:7px;filter:drop-shadow(0 10px 14px #0008)}
+.house{transform:rotateX(4deg);transform-style:preserve-3d;background:linear-gradient(180deg,#fff8fc,#ffe7f1);border-radius:20px;padding:10px;box-shadow:0 34px 70px #000a,inset 0 0 0 4px #fff}
+.floor{margin-bottom:10px}.floor h2{color:#4a1d55;font-size:14px;margin:4px 2px 6px}
+.rooms{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.room{position:relative;min-height:150px;border-radius:15px;padding:8px;overflow:hidden;cursor:pointer;box-shadow:inset 0 -30px 0 #00000016,inset 0 0 0 2px #ffffffb0;transition:outline .2s}
+.room.focus{outline:3px solid #ff5c8a}
+.room:before{content:"";position:absolute;left:0;right:0;bottom:0;height:38px;background:repeating-linear-gradient(90deg,#c98a5a 0 30px,#b57647 30px 60px)}
+.room h3{margin:0;color:#3a1c44;font-size:14px;position:relative;z-index:2}.furn{font-size:27px;position:absolute;right:6px;top:24px;filter:drop-shadow(0 4px 4px #0003)}
+.actors{position:absolute;left:4px;right:4px;bottom:4px;display:flex;gap:4px;flex-wrap:wrap;z-index:3;align-items:flex-end}
+.actor{width:62px;text-align:center;color:#331633;font-size:10px;font-weight:800;cursor:pointer;animation:bob 1.8s ease-in-out infinite alternate;transition:transform .6s}
+.actor .face{font-size:34px;line-height:1.05;filter:drop-shadow(0 5px 5px #0004)}.actor .act{background:#fffdf5e8;border-radius:8px;padding:2px 3px;margin-top:2px;box-shadow:0 2px 6px #0002}
+.bubble{position:absolute;top:-4px;left:50%;transform:translateX(-50%);background:#fff;color:#333;border-radius:10px;padding:2px 6px;font-size:10px;white-space:nowrap;box-shadow:0 3px 8px #0003;z-index:5}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-5px)}}
+.panel{position:fixed;left:10px;right:10px;bottom:10px;z-index:60;background:#fff;color:#331633;border-radius:18px;padding:14px;box-shadow:0 20px 50px #0009;display:none;max-height:55vh;overflow:auto}
+.panel.show{display:block}.panel h3{margin:0 0 6px}.stat{display:flex;gap:8px;flex-wrap:wrap;font-size:13px}.chip{background:#ffe7f1;border-radius:999px;padding:4px 9px}
+.log{max-width:980px;margin:0 auto;padding:0 12px 20px}.log div{background:#ffffff1c;border-radius:12px;padding:8px 11px;margin:6px 0;font-size:13px}
+.meter{height:8px;background:#eee;border-radius:99px;overflow:hidden}.meter i{display:block;height:100%;background:linear-gradient(90deg,#ff5c8a,#ffb35c)}
+@media(max-width:560px){.rooms{grid-template-columns:repeat(2,1fr)}.room{min-height:138px}.actor{width:56px}}
 </style></head><body>
-<a href="../index.html#/games">← 星梦Kpop 游戏中心</a>
-<h1>🏠 ENHYPEN 3D大宿舍</h1><p class="sub">官方ENCHIN形象（同人绘制，非官方图片）· 真房子分房间 · 实时活动 <b id="clock"></b> · 点角色互动</p>
-<p>金币 <b id="coins"></b> · <span id="user"></span> <button onclick="login()">登录/切换账号</button><button onclick="nextDay()">🌙 过一天</button><button onclick="shuffleLife()">🔄 换活动</button></p>
-<div class="house-wrap"><div class="roof">ENHYPEN HOUSE</div><div class="house"><div class="rooms" id="rooms"></div></div></div>
-<div class="panel" id="panel">点房子里的角色，看他在干什么、喂食/玩耍/休息。</div>
-<footer>星梦Kpop · 粉丝同人站，非官方 · © 2026</footer>
+<div id="cover" style="position:fixed;inset:0;z-index:99;background:linear-gradient(180deg,#160b2e,#57204d);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px"><div style="font-size:64px">🏠🐱🐶🦊</div><h1 style="font-size:30px">ENHYPEN 虚拟宿舍</h1><p>3D大房子 · 7人动物塑 · 自主生活<br>看他们在干什么，还能喂饭</p><button style="font-size:20px;padding:14px 42px" onclick="document.getElementById('cover').style.display='none'">▶ 开始游戏</button></div><header><h1>🏠 ENHYPEN 虚拟宿舍</h1><div class="clock" id="clock">--</div></header>
+<div class="bar">
+<button onclick="speed()">⏩ 时间加速</button><button class="ghost" onclick="focusRoom(null)">🏡 看全屋</button>
+<button class="ghost" onclick="login()">👤 账号登录</button><span id="acct" style="align-self:center;font-size:13px"></span>
+<a href="../index.html" style="color:#ffd6e7;align-self:center">← 星梦Kpop</a></div>
+<div class="wrap"><div class="roof">ENHYPEN HOUSE</div><div class="house" id="house"></div></div>
+<div class="log"><h3>📖 宿舍动态</h3><div id="log"></div></div>
+<div class="panel" id="panel"></div>
 <script>
-const MEM=[
-["梁祯元","WONCHU 黄白猫","jungwon","#ffd95e","#fff3c4","cat","🐾"],
-["朴综星","NoxStar 灰猫吉他","jay","#8b93a7","#e8ebf2","cat","🎸"],
-["沈载伦","JAKEY 小狗棒球帽","jake","#d9a066","#fff0dd","dog","🧢"],
-["朴成训","SnoWe 白色毛茸茸","sunghoon","#fff","#eaf6ff","bear","❄️"],
-["金善禹","KISHU 白狐爱心尾","sunoo","#fff","#ffe3ee","fox","💗"],
-["西村力","PU-NI 黄鸟墨镜","niki","#ffd23e","#fff6c9","bird","🕶️"],
-["李羲承·已退团","无官方ENCHIN 同人鹿","heeseung","#c9a27a","#f3e6d3","deer","🦌"]];
-const ROOMS=[["🛋️ 客厅","#ffe3ee","🛋️📺"],["🍳 厨房","#fff3c4","🍳🧁"],["🎮 游戏房","#dbeafe","🎮🕹️"],["🎤 练习室","#e9d5ff","🎤🪩"],["🛏️ 卧室","#dbeafe","🛏️🌙"],["🌿 阳台","#dcfce7","🌿☀️"]];
-const ACT=[["在沙发看电视","客厅"],["在厨房做草莓蛋糕","厨房"],["打游戏连赢","游戏房"],["练舞复盘动作","练习室"],["抱枕头休息","卧室"],["阳台晒太阳喝奶茶","阳台"],["弹吉他哼歌","客厅"],["偷吃布丁","厨房"],["直播和ENGENE聊天","游戏房"],["练新歌高音","练习室"],["整理小卡","卧室"],["给花浇水","阳台"]];
-function chibi(m){const c=m[3],b=m[4],t=m[5];let ears=t==='cat'||t==='fox'?`<path d="M25 38 L18 12 L42 26 M75 38 L82 12 L58 26" fill="${c}" stroke="#333" stroke-width="3" stroke-linejoin="round"/>`:t==='dog'?`<ellipse cx="18" cy="48" rx="12" ry="22" fill="#a96f3f"/><ellipse cx="82" cy="48" rx="12" ry="22" fill="#a96f3f"/>`:t==='bear'?`<circle cx="24" cy="26" r="13" fill="${c}" stroke="#bcd"/><circle cx="76" cy="26" r="13" fill="${c}" stroke="#bcd"/>`:t==='deer'?`<path d="M28 24 q-12-18-4-24 M72 24 q12-18 4-24" stroke="#8a5a33" stroke-width="5" fill="none" stroke-linecap="round"/>`:`<path d="M50 16 q6-14 18-12 q-8 10-18 12" fill="#ff9f1c"/>`;
-let extra=m[6]==='🧢'?`<path d="M24 34 a26 18 0 0 1 52 0z" fill="#3a86ff"/><rect x="58" y="30" width="30" height="8" rx="4" fill="#265cb8"/>`:m[6]==='🕶️'?`<rect x="24" y="44" width="52" height="14" rx="7" fill="#111"/>`:'';
-return `<svg viewBox="0 0 100 100"><circle cx="50" cy="52" r="46" fill="${b}"/>${ears}<ellipse cx="50" cy="56" rx="34" ry="32" fill="${c}" stroke="rgba(0,0,0,.15)"/><ellipse cx="50" cy="68" rx="17" ry="13" fill="#fff" opacity=".9"/><circle cx="38" cy="52" r="4" fill="#222"/><circle cx="62" cy="52" r="4" fill="#222"/><ellipse cx="50" cy="63" rx="5" ry="4" fill="#ff7aa2"/><path d="M42 72 q8 7 16 0" stroke="#333" fill="none" stroke-width="3" stroke-linecap="round"/><circle cx="30" cy="64" r="6" fill="#ffb3c7"/><circle cx="70" cy="64" r="6" fill="#ffb3c7"/>${extra}<text x="6" y="94" font-size="18">${m[6]}</text></svg>`}
-let user=localStorage.getItem('xm_user')||'游客',key='xm_dorm_'+user;
-let st=JSON.parse(localStorage.getItem(key)||'null')||{coins:200,day:1,pet:MEM.map(()=>({love:0,full:60,energy:60}))};
-let life=MEM.map((_,i)=>i%ACT.length),sel=0;
-const isRae=()=>user==='Rae',save=()=>localStorage.setItem(key,JSON.stringify(st));
-function roomIdx(name){return ROOMS.findIndex(r=>r[0].includes(name))}
-function render(){coins.textContent=isRae()?'∞':st.coins;document.getElementById('user').textContent=user+(isRae()?'（开发者·无限）':'')+' · 第'+st.day+'天';
-rooms.innerHTML=ROOMS.map((r,ri)=>`<section class="room" style="background:${r[1]}"><h3>${r[0]}</h3><div class="furn">${r[2]}</div><div class="actors">${MEM.map((m,i)=>roomIdx(ACT[life[i]][1])===ri?`<div class="actor" onclick="pick(${i})">${chibi(m)}<div>${m[0]}</div><div class="bubble">${ACT[life[i]][0]}</div></div>`:'').join('')||'<span style="color:#7a5a7a;font-size:12px">暂时没人</span>'}</div></section>`).join('');
-const m=MEM[sel],p=st.pet[sel];panel.innerHTML=`<b>${m[0]}</b> · ${m[1]}<br>现在：${ACT[life[sel]][0]}（${ACT[life[sel]][1]}）<br>亲密度 ${isRae()?'∞':p.love} · 饱腹 ${p.full} · 精力 ${p.energy}<div class="bar"><i style="width:${p.full}%"></i></div><button onclick="act('feed')">🍰 喂食</button><button onclick="act('play')">🎮 一起玩</button><button onclick="act('rest')">😴 休息</button>`}
-window.pick=i=>{sel=i;render()};
-window.act=t=>{const p=st.pet[sel];if(t==='feed'&&!isRae()){if(st.coins<10)return alert('金币不足');st.coins-=10;p.full=Math.min(100,p.full+25);p.love+=2}if(t==='feed'&&isRae()){p.full=100;p.love+=2}if(t==='play'){p.energy=Math.max(0,p.energy-15);p.love+=3}if(t==='rest'){p.energy=Math.min(100,p.energy+30);p.love+=1}save();render()};
-window.nextDay=()=>{st.day++;st.coins+=50;shuffleLife();save();render()};
-window.shuffleLife=()=>{life=MEM.map(()=>Math.floor(Math.random()*ACT.length));render()};
-window.login=()=>{const n=prompt('账号名（Rae为开发者）',user);if(!n)return;user=n;localStorage.setItem('xm_user',user);key='xm_dorm_'+user;st=JSON.parse(localStorage.getItem(key)||'null')||{coins:200,day:1,pet:MEM.map(()=>({love:0,full:60,energy:60}))};render()};
-function tick(){const d=new Date();clock.textContent=d.toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit',second:'2-digit'})}
-tick();setInterval(tick,1000);setInterval(()=>{life[Math.floor(Math.random()*MEM.length)]=Math.floor(Math.random()*ACT.length);render()},20000);render();
+const ROOMS=[
+{f:3,id:'bed1',n:'梁祯元卧室',e:'🛏️',c:'#ffe3ec'},{f:3,id:'bed2',n:'朴综星卧室',e:'🎸',c:'#e3f0ff'},{f:3,id:'bed3',n:'沈载伦卧室',e:'🐶',c:'#fff3d6'},
+{f:3,id:'bed4',n:'朴成训卧室',e:'⛸️',c:'#e6fbff'},{f:3,id:'bed5',n:'金善禹卧室',e:'🦊',c:'#ffe9d6'},{f:3,id:'bed6',n:'西村力卧室',e:'🕺',c:'#eee3ff'},
+{f:2,id:'living',n:'客厅',e:'🛋️',c:'#fff0f5'},{f:2,id:'game',n:'游戏室',e:'🎮',c:'#e8e3ff'},{f:2,id:'music',n:'音乐室',e:'🎹',c:'#ffe3f3'},
+{f:2,id:'study',n:'书房',e:'📚',c:'#f3ead8'},{f:2,id:'movie',n:'影音室',e:'🎬',c:'#dfe6ff'},{f:2,id:'rest',n:'休息室',e:'🧘',c:'#e3fff0'},
+{f:1,id:'kitchen',n:'厨房',e:'🍳',c:'#fff3d6'},{f:1,id:'dining',n:'餐厅',e:'🍽️',c:'#ffe7d6'},{f:1,id:'bath',n:'浴室',e:'🛁',c:'#dff6ff'},
+{f:1,id:'balcony',n:'阳台',e:'🌇',c:'#ffe3c2'},{f:1,id:'garden',n:'花园',e:'🌸',c:'#dcffd8'},{f:1,id:'bed7',n:'李羲承卧室·已退团',e:'🦌',c:'#ececec'}];
+const ACT={living:['看电视','聊天','发呆','玩手机'],kitchen:['做饭','偷吃零食','煮拉面'],dining:['吃饭','喝果汁','聊天'],game:['打游戏','练舞步','看比赛'],music:['弹琴','唱歌','写歌'],study:['看书','学习','写日记'],movie:['看电影','看MV'],rest:['午睡','冥想','拉伸'],bath:['洗澡','刷牙','护肤'],balcony:['看夕阳','吹风','拍照'],garden:['浇花','散步','逗猫'],bed:['睡觉','躺平','玩手机','整理房间']};
+const M=[
+{id:'jungwon',n:'梁祯元',a:'🐱',animal:'猫',p:'沉稳队长',like:'游戏·薄荷巧克力',habit:'早起整理',wake:7,bed:'bed1',fav:['game','living','study'],say:['今天也要加油','大家吃饭了吗','我来整理一下']},
+{id:'jay',n:'朴综星',a:'🦅',animal:'鹰/黑猫',p:'热血厨师',like:'做饭·吉他',habit:'夜猫子做夜宵',wake:9,bed:'bed2',fav:['kitchen','music','dining'],say:['我来做饭！','尝尝这个','吉他时间']},
+{id:'jake',n:'沈载伦',a:'🐶',animal:'狗',p:'阳光大狗狗',like:'足球·Layla',habit:'爱去花园',wake:8,bed:'bed3',fav:['garden','living','game'],say:['Layla呢？','一起玩吧！','好开心']},
+{id:'sunghoon',n:'朴成训',a:'🐧',animal:'企鹅',p:'安静冰王子',like:'花滑·咖啡',habit:'早睡早起',wake:7,bed:'bed4',fav:['rest','study','balcony'],say:['安静一会儿','咖啡不错','嗯']},
+{id:'sunoo',n:'金善禹',a:'🦊',animal:'狐狸',p:'撒娇小太阳',like:'薄荷巧克力·自拍',habit:'爱护肤',wake:9,bed:'bed5',fav:['bath','living','dining'],say:['我可爱吗？','想吃甜的','一起拍照！']},
+{id:'niki',n:'西村力',a:'🐆',animal:'美洲狮',p:'舞蹈机器忙内',like:'跳舞·游戏',habit:'半夜练舞',wake:10,bed:'bed6',fav:['game','music','living'],say:['再练一遍','这个舞步帅吧','饿了']},
+{id:'heeseung',n:'李羲承',a:'🦌',animal:'鹿/仓鼠',p:'全能ACE·已退团',like:'唱歌·拉面',habit:'深夜写歌',wake:10,bed:'bed7',fav:['music','kitchen','study'],say:['哼一段旋律','拉面好了','回忆篇'],gone:1}];
+let S=JSON.parse(localStorage.getItem('dorm2')||'null')||{coins:200,food:10,aff:{},rel:{},mem:[]};
+let dev=localStorage.getItem('xm_user')==='Rae';
+M.forEach(m=>{m.room=m.fav[0];m.act='刚起床';m.hunger=40+Math.random()*40;m.energy=60+Math.random()*40;m.mood=60+Math.random()*40;S.aff[m.id]=S.aff[m.id]||0});
+let mins=8*60,rate=1,focused=null,sel=null;
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem('dorm2',JSON.stringify(S))}
+function phase(h){return h<6?'🌙 夜晚':h<9?'🌅 早晨':h<12?'☀️ 上午':h<14?'🍚 中午':h<18?'🌤️ 下午':h<21?'🌇 傍晚':'🌙 夜晚'}
+function roomName(id){let r=ROOMS.find(r=>r.id==id);return r?r.n:id}
+function log(t){S.mem.unshift(new Date().toLocaleTimeString('zh-CN',{hour:'2-digit',minute:'2-digit'})+' '+t);S.mem=S.mem.slice(0,30);save();renderLog()}
+function renderLog(){$('log').innerHTML=S.mem.map(x=>'<div>'+x+'</div>').join('')||'<div>宿舍安安静静…</div>'}
+function render(){
+ let h=Math.floor(mins/60)%24,mm=mins%60;
+ $('clock').textContent=phase(h)+' '+String(h).padStart(2,'0')+':'+String(mm).padStart(2,'0')+(dev?' · 👑Rae无限':' · 🪙'+S.coins+' 🍱'+S.food);
+ $('acct').textContent=localStorage.getItem('xm_user')?('已登录 '+localStorage.getItem('xm_user')):'未登录';
+ let html='';
+ [3,2,1].forEach(f=>{html+='<div class="floor"><h2>'+f+'F</h2><div class="rooms">';
+  ROOMS.filter(r=>r.f==f).forEach(r=>{
+   if(focused&&focused!=r.id)return;
+   let here=M.filter(m=>m.room==r.id);
+   html+='<div class="room'+(focused==r.id?' focus':'')+'" style="background:'+r.c+'" onclick="focusRoom(\''+r.id+'\')"><h3>'+r.n+'</h3><div class="furn">'+r.e+'</div><div class="actors">'
+   +here.map(m=>'<div class="actor" onclick="event.stopPropagation();pick(\''+m.id+'\')"><div class="face">'+m.a+'</div>'+m.n+(m.gone?'·已退团':'')+'<div class="act">'+m.act+'</div></div>').join('')
+   +'</div></div>'});
+  html+='</div></div>'});
+ $('house').innerHTML=html;
+}
+function focusRoom(id){focused=(focused==id?null:id);render();if(id)log('你走进了'+roomName(id))}
+function pick(id){sel=M.find(m=>m.id==id);let m=sel;
+ $('panel').className='panel show';
+ $('panel').innerHTML='<h3>'+m.a+' '+m.n+'（'+m.animal+'塑）'+(m.gone?' · 已退团':'')+'</h3>'
+ +'<div class="stat"><span class="chip">'+m.p+'</span><span class="chip">喜欢 '+m.like+'</span><span class="chip">'+m.habit+'</span><span class="chip">📍'+roomName(m.room)+' · '+m.act+'</span><span class="chip">❤️亲密度 '+S.aff[m.id]+'</span></div>'
+ +'<p>饱腹</p><div class="meter"><i style="width:'+m.hunger+'%"></i></div><p>精力</p><div class="meter"><i style="width:'+m.energy+'%"></i></div><p>心情</p><div class="meter"><i style="width:'+m.mood+'%"></i></div>'
+ +'<p><button onclick="feed()">🍱 喂饭</button><button onclick="chat()">💬 聊天</button><button onclick="gift()">🎁 送礼</button><button class="ghost" style="background:#eee;color:#333" onclick="document.getElementById(\'panel\').className=\'panel\'">关闭</button></p>'
+ +'<p style="font-size:13px">关系：'+M.filter(x=>x.id!=m.id).map(x=>x.n+' '+(S.rel[m.id+'_'+x.id]||0)).join(' · ')+'</p>';
+}
+function feed(){if(!dev&&S.food<=0){alert('没食物了，去商店买或登录Rae无限');return}if(!dev)S.food--;sel.hunger=Math.min(100,sel.hunger+35);sel.mood=Math.min(100,sel.mood+10);S.aff[sel.id]+=2;sel.act='吃你喂的饭';log('你给'+sel.n+'喂饭，他吃得很开心 ❤️+2');save();render();pick(sel.id)}
+function chat(){S.aff[sel.id]+=1;sel.mood=Math.min(100,sel.mood+6);log(sel.n+'：「'+sel.say[Math.floor(Math.random()*sel.say.length)]+'」');save();render();pick(sel.id)}
+function gift(){if(!dev&&S.coins<20){alert('金币不够');return}if(!dev)S.coins-=20;S.aff[sel.id]+=5;sel.mood=100;log('你送'+sel.n+'礼物 ❤️+5');save();render();pick(sel.id)}
+function speed(){rate=rate>=8?1:rate*2;log('时间速度 x'+rate)}
+async function login(){let u=prompt('账号（和所有游戏通用）');if(!u)return;let p=prompt('密码');if(u==='Rae'){let buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode('Rae:'+p));let hex=[...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');if(hex!=='df8fef8fa94722613add6397d96c979443aa438e7a3c5c9bd41607670b724e92'){alert('密码错误');return}dev=true}localStorage.setItem('xm_user',u);log(u+' 登录宿舍');render()}
+function decide(m){
+ let h=Math.floor(mins/60)%24;
+ m.hunger=Math.max(0,m.hunger-4);m.energy=Math.max(0,m.energy-3);
+ let pool;
+ if(h>=23||h<m.wake-2)pool=[m.bed];
+ else if(m.hunger<25)pool=['kitchen','dining'];
+ else if(m.energy<25)pool=[m.bed,'rest'];
+ else if(h==12||h==18)pool=['dining','kitchen'];
+ else pool=m.fav.concat(['living','garden','balcony','movie','study']);
+ // 找朋友：30%去有人的房间
+ if(Math.random()<.3){let others=M.filter(x=>x.id!=m.id);let o=others[Math.floor(Math.random()*others.length)];pool=[o.room]}
+ m.room=pool[Math.floor(Math.random()*pool.length)];
+ let key=m.room.startsWith('bed')?'bed':m.room;
+ let acts=ACT[key]||ACT.living;
+ m.act=acts[Math.floor(Math.random()*acts.length)];
+ if(m.room=='dining'||m.room=='kitchen')m.hunger=Math.min(100,m.hunger+30);
+ if(m.act=='睡觉'||m.act=='午睡')m.energy=Math.min(100,m.energy+40);
+ // 交流
+ let here=M.filter(x=>x.room==m.room&&x.id!=m.id);
+ if(here.length&&Math.random()<.6){let o=here[0];let k=m.id+'_'+o.id;S.rel[k]=(S.rel[k]||0)+1;S.rel[o.id+'_'+m.id]=(S.rel[o.id+'_'+m.id]||0)+1;
+  if(Math.random()<.4)log(m.n+' 和 '+o.n+' 在'+roomName(m.room)+'一起'+m.act+'，关系+1')}
+ else if(Math.random()<.25)log(m.n+' 去'+roomName(m.room)+' '+m.act);
+}
+setInterval(()=>{mins=(mins+rate)%1440;M.forEach(m=>{if(Math.random()<.55)decide(m)});save();render();if(sel&&$('panel').className.includes('show'))pick(sel.id)},4000);
+render();renderLog();log('宿舍新的一天开始了');
 </script></body></html>
