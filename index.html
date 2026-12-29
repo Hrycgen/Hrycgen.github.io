@@ -45,30 +45,174 @@ button,.cta{box-shadow:none;font-weight:700}
 h1,h2,h3{letter-spacing:.02em}
 img{border-radius:14px}
 </style>
+
+<style id="ui-polish-0712">
+/* 星梦Kpop UI精修 2026-12-30 浅粉精致版 */
+html{overflow-x:hidden}
+body{background:linear-gradient(180deg,#fff5f9 0%,#fdf2f7 42%,#f7f0ff 100%)!important;padding-bottom:calc(96px + env(safe-area-inset-bottom))!important;overflow-x:hidden}
+.wrap{max-width:760px;padding:16px 16px 28px}
+img{max-width:100%}
+a{-webkit-tap-highlight-color:transparent}
+/* 顶部 */
+.logo{font-size:27px!important;color:#221428}
+.logo small{color:#d6336c!important}
+.search{margin:16px 0 12px!important;gap:10px!important}
+.search input{border:1.5px solid #f6c9dc!important;box-shadow:0 6px 20px rgba(214,51,108,.10);padding:13px 18px!important;font-size:14.5px!important;min-width:0}
+.search button{background:linear-gradient(135deg,#2a1538,#4a1c5c)!important;padding:13px 26px!important;box-shadow:0 8px 20px rgba(42,21,56,.25);flex:none}
+.nav{background:rgba(255,255,255,.75);border:1px solid #f8dce9;border-radius:999px;padding:5px!important;box-shadow:0 6px 18px rgba(214,51,108,.08);scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{padding:8px 16px!important;font-size:14.5px!important}
+.nav a.on{background:linear-gradient(135deg,#2a1538,#571f63)!important;box-shadow:0 6px 16px rgba(42,21,56,.28)}
+/* 区标题 */
+.sec{margin:26px 2px 14px!important}
+.sec h2{font-size:20px!important;letter-spacing:.02em}
+.sec .en{background:#ffe0ee;color:#d6336c;border-radius:999px;padding:3px 9px;font-weight:800}
+.sec>a{color:#d6336c!important;font-weight:800;background:#fff;border:1px solid #f6c9dc;border-radius:999px;padding:6px 12px;box-shadow:0 4px 12px rgba(214,51,108,.08);white-space:nowrap}
+/* 信息区卡片化，去蓝色下划线 */
+.card{border-radius:24px!important;border:1px solid rgba(255,92,158,.16)!important;box-shadow:0 12px 32px rgba(122,28,92,.10)!important;padding:20px!important}
+section[data-page="home"] .card:first-of-type{background:linear-gradient(135deg,#ffffff,#fff0f6 55%,#f3eaff)!important}
+.card h3{font-size:18px}
+.card a,.note a{color:#d6336c!important;text-decoration:none!important;font-weight:800}
+.card .note a{display:inline-block;background:linear-gradient(135deg,#ff5c9e,#e64980);color:#fff!important;border-radius:999px;padding:7px 14px;margin:6px 4px 0 0;box-shadow:0 8px 18px rgba(230,73,128,.30);font-size:13px}
+.card .note{line-height:2!important;color:#8a6d8f}
+/* 生日+日历 */
+.duo{gap:14px!important}
+.birth{background:linear-gradient(135deg,#ffd9ea,#e9dcff)!important;border-radius:24px!important;padding:18px!important;box-shadow:0 14px 34px rgba(214,51,108,.16);min-width:0}
+.birth img{width:96px!important;height:96px!important;flex:none;box-shadow:0 10px 24px rgba(122,28,92,.22)}
+.birth h3{font-size:17px;white-space:nowrap}
+.birth .d{font-size:27px!important;line-height:1.25;word-break:keep-all}
+.birth p{line-height:1.6}
+.topic{background:linear-gradient(150deg,#2a1538,#571f63)!important;border-radius:24px!important;padding:18px!important;box-shadow:0 14px 34px rgba(42,21,56,.28);min-width:0}
+.topic p,.topic div{line-height:1.7}
+/* 游戏区大卡 */
+.gamebanner{border-radius:26px!important;box-shadow:0 18px 42px rgba(42,15,61,.32);padding:24px!important}
+.gamebanner h3{font-size:23px!important}
+.cta{background:linear-gradient(135deg,#ff6aa9,#e64980)!important;box-shadow:0 10px 24px rgba(230,73,128,.42);padding:12px 24px!important}
+.gamecards{grid-template-columns:repeat(auto-fit,minmax(158px,1fr))!important;gap:14px!important}
+.gcard{border-radius:22px!important;border:1px solid rgba(255,92,158,.14);box-shadow:0 12px 30px rgba(122,28,92,.12)!important;overflow:hidden}
+.gcard img{height:132px!important;border-radius:0!important}
+.gcard div{padding:13px 14px 15px!important;background:linear-gradient(180deg,#fff,#fff7fb)}
+.gcard b{font-size:16px;margin-bottom:3px}
+.gcard span{line-height:1.55;display:block}
+.gcard div::after{content:"开始游戏 ▶";display:inline-block;margin-top:10px;background:linear-gradient(135deg,#ff5c9e,#e64980);color:#fff;font-size:12.5px;font-weight:900;border-radius:999px;padding:7px 14px;box-shadow:0 8px 18px rgba(230,73,128,.30)}
+/* 底部导航不遮挡 */
+.bottomnav{padding:10px 6px calc(12px + env(safe-area-inset-bottom))!important;background:rgba(255,255,255,.97)!important;box-shadow:0 -8px 28px rgba(122,28,92,.12);backdrop-filter:blur(10px)}
+.bottomnav a{font-size:13px!important;padding:4px 0}
+.bottomnav a.on{color:#d6336c!important}
+/* 窄屏 */
+@media(max-width:560px){
+ .wrap{padding:14px 14px 26px}
+ .logo{font-size:25px!important}
+ .search button{padding:12px 20px!important}
+ .nav a{padding:8px 13px!important;font-size:14px!important}
+ .sec h2{font-size:18px!important}
+ .birth{gap:12px!important;padding:16px!important}
+ .birth img{width:82px!important;height:82px!important}
+ .birth .d{font-size:23px!important}
+ .gamecards{grid-template-columns:1fr 1fr!important;gap:12px!important}
+ .gcard img{height:112px!important}
+ .gamebanner .in{max-width:72%}
+}
+</style>
+
+<style id="space-replica-0721">
+/* 空间阅览图复刻层 2026-12-30：照两大区图+游戏中心图 */
+:root{--ink:#241332;--pink:#ff5c9e;--pink2:#e64980;--vio:#8b5cf6;--mut:#9a7ba8;--line:#f6dce9}
+body{background:linear-gradient(180deg,#fff7fb 0,#fdf3f8 34%,#f6f0ff 100%)!important;color:var(--ink)!important;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif!important}
+.wrap{max-width:760px!important;padding:18px 16px 30px!important}
+/* 顶部 logo：星光+渐变字 */
+.top{align-items:flex-start!important}
+.logo{font-size:31px!important;font-weight:900!important;letter-spacing:1px!important;line-height:1.05}
+.logo::before{content:"✦";color:var(--vio);font-size:26px;margin-right:6px;text-shadow:0 0 14px rgba(255,92,158,.65)}
+.logo .grad{background:linear-gradient(92deg,#241332 18%,#7c3aed 55%,#ff5c9e 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{font-size:10px!important;letter-spacing:4px!important;color:#c05a8a!important;margin-top:5px;font-weight:700}
+.logo .sub{display:block;font-size:11px;letter-spacing:3px;color:var(--mut);margin-top:4px;font-weight:600}
+.icons span{width:42px!important;height:42px!important;font-size:18px;color:#5b3a6e;box-shadow:0 6px 18px rgba(214,51,108,.12)!important;border:1px solid var(--line)}
+.back{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;box-shadow:0 6px 16px rgba(214,51,108,.10)}
+/* 搜索：白胶囊+粉紫渐变按钮 */
+.search{margin:18px 0 14px!important;background:#fff;border:1.5px solid #f3cfe0;border-radius:999px;padding:5px;box-shadow:0 10px 26px rgba(214,51,108,.12);gap:6px!important}
+.search input{border:0!important;box-shadow:none!important;background:transparent!important;padding:11px 16px!important}
+.search input::placeholder{color:#b79ac0}
+.search button{background:linear-gradient(135deg,#c084fc,#ff5c9e)!important;border-radius:999px!important;padding:11px 28px!important;box-shadow:0 8px 20px rgba(230,73,128,.35)!important}
+/* 顶部导航胶囊 */
+.nav{background:rgba(255,255,255,.82)!important}
+.nav a{color:#5b3a6e!important}
+.nav a.on{background:linear-gradient(135deg,#2a1538,#6d28d9)!important;color:#fff!important}
+/* 区标题：✦+中文+英文小字+更多 */
+.sec{margin:28px 2px 14px!important;align-items:baseline!important}
+.sec h2{font-size:21px!important;font-weight:900!important}
+.sec h2::before{content:"✦ ";color:var(--pink);font-size:17px}
+.sec .en{background:none!important;color:#b18ac2!important;font-size:11px!important;letter-spacing:2.5px!important;padding:0!important;margin-left:2px}
+.sec>a{background:none!important;border:0!important;box-shadow:none!important;color:#8a6d8f!important;font-size:13px!important;padding:4px 2px!important}
+/* 信息区：热点卡/榜单/圆形团体 */
+.card{border-radius:22px!important}
+.rank{border-radius:22px!important;padding:8px 16px!important;box-shadow:0 12px 30px rgba(122,28,92,.09)!important}
+.rank .no{font-style:italic;font-size:25px!important}
+.rank .row:nth-child(1) .no{color:#ff5c9e}.rank .row:nth-child(2) .no{color:#fb923c}.rank .row:nth-child(3) .no{color:#f59e0b}.rank .row:nth-child(n+4) .no{color:#b18ac2}
+.hotcard{border-radius:22px!important;box-shadow:0 16px 36px rgba(122,28,92,.16)!important}
+.hotcard .tag{background:rgba(255,255,255,.92)!important;color:#7a1c5c!important;font-weight:800}
+.groups{gap:20px!important;padding:6px 2px 10px!important}
+.group{min-width:80px!important}
+.group img{width:76px!important;height:76px!important;border:3px solid transparent!important;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,#ff5c9e,#8b5cf6) border-box;box-shadow:0 10px 22px rgba(214,51,108,.18)}
+.gitem .ava{border:3px solid transparent;background:linear-gradient(#fff0f6,#f3eaff) padding-box,linear-gradient(135deg,#ff5c9e,#8b5cf6) border-box!important;width:72px!important;height:72px!important}
+.filters button.on{background:linear-gradient(135deg,#2a1538,#6d28d9)!important}
+/* 游戏区：城堡横幅 */
+.gamebanner,.cover{background:linear-gradient(115deg,#1e1b4b 0%,#4c1d95 42%,#9333ea 72%,#db2777 115%)!important;border-radius:24px!important;min-height:240px!important;box-shadow:0 20px 44px rgba(76,29,149,.38)!important}
+.gamebanner::before,.cover::before{content:"✦ ☾ ✦";position:absolute;top:16px;right:22px;color:rgba(255,255,255,.85);letter-spacing:8px;font-size:15px;z-index:1}
+.gamebanner h3,.cover h1{font-family:"Songti SC","STSong",serif!important;font-size:30px!important;letter-spacing:2px}
+.gamebanner p,.cover p{color:#f5d0fe!important}
+.cta{background:#fff!important;color:#7c3aed!important;box-shadow:0 10px 24px rgba(0,0,0,.25)!important;padding:12px 26px!important}
+/* 双列游戏卡：图+标签+热度+开始玩 */
+.gamecards{grid-template-columns:1fr 1fr!important;gap:14px!important}
+.gcard{border-radius:20px!important;position:relative}
+.gcard img{height:118px!important}
+.gcard div::after{content:"开始玩 ›"!important;background:linear-gradient(135deg,#ff5c9e,#c084fc)!important}
+.func{border-radius:20px!important;box-shadow:0 14px 30px rgba(76,29,149,.22)}
+.mcard{border-radius:20px!important;box-shadow:0 12px 28px rgba(122,28,92,.11)!important}
+.mcard .ph{height:160px!important}
+.acct{background:linear-gradient(135deg,#2a0f3d,#6d28d9)!important;border-radius:22px!important;box-shadow:0 16px 36px rgba(76,29,149,.30)}
+/* 底部五导航：图标+文字，选中粉紫 */
+.bottomnav{border-top:1px solid var(--line)!important;padding:8px 4px calc(10px + env(safe-area-inset-bottom))!important}
+.bottomnav a{display:flex!important;flex-direction:column;align-items:center;gap:2px;font-size:12px!important;color:#7a5c86!important}
+.bottomnav a::before{font-size:19px;line-height:1}
+.bottomnav a:nth-child(1)::before{content:"⌂"}
+.bottomnav a:nth-child(2)::before{content:"♪"}
+.bottomnav a:nth-child(3)::before{content:"✦"}
+.bottomnav a:nth-child(4)::before{content:"♡"}
+.bottomnav a:nth-child(5)::before{content:"○"}
+.bottomnav a.on{color:var(--pink2)!important}
+.bottomnav a.on::before{color:var(--vio)}
+@media(max-width:560px){
+ .logo{font-size:27px!important}.sec h2{font-size:19px!important}
+ .gamebanner h3,.cover h1{font-size:25px!important}
+ .gcard img{height:104px!important}.mcard .ph{height:140px!important}
+ .search button{padding:11px 22px!important}
+}
+</style>
 </head><body><div class="wrap">
-<div class="top"><div class="logo">星梦Kpop <small>XINGMENG KPOP</small></div></div>
-<div class="search"><input id="q" placeholder="搜索团体、成员、游戏、歌名"><button onclick="doSearch()">搜索</button></div><p class="note" id="qmsg"></p>
+<div class="top"><div class="logo"><span class="grad">星梦Kpop</span><small>STAR DREAM KPOP</small><span class="sub">— 追星 · 游戏 · 小宇宙 —</span></div><div class="icons"><span>♪</span><span>☰</span></div></div>
+<div class="search"><input id="q" placeholder="搜索团体、歌曲、游戏..."><button onclick="doSearch()">搜索</button></div><p class="note" id="qmsg"></p>
 <nav class="nav"><a class="on" href="#/home" data-page="home">首页</a><a href="#/news" data-page="news">新闻</a><a href="#/groups" data-page="groups">团体</a><a href="#/rank" data-page="rank">榜单</a><a href="#/games" data-page="games">游戏</a><a href="#/my" data-page="my">社区·我的</a></nav>
 
 <section class="page" data-page="home">
-<div class="sec"><h2>信息区 · 今日Kpop</h2><span class="en">INFO</span><a href="#/news">热点新闻 ›</a></div>
+<div class="sec"><h2>信息区 · 今日Kpop</h2><span class="en">KPOP INFO</span><a href="#/news">热点新闻 ›</a></div>
 <div class="card" style="margin-top:0"><h3>今日热点</h3><p>今日生日：BTS V &amp; SEVENTEEN Joshua（12月30日）· Joshua 生日单曲〈24hours〉今日上线</p><p class="note">数据更新时间：2026-12-30 · <a href="#/news">看全部热点</a> · <a href="#/rank">MV榜单/新歌</a> · <a href="#/groups">31团档案</a></p></div>
 <div class="duo" style="margin-top:0"><div class="birth"><img id="bimg" loading="lazy" decoding="async" src="img/jungwon-1.jpg" alt=""><div><h3>生日倒计时</h3><div class="d" id="bday">—</div><p>ENHYPEN 成员下一个生日</p></div></div>
 <div class="topic"><h3>回归 / 生日日历</h3><div id="comeback"><span>加载中</span></div></div></div>
-<div class="sec"><h2>游戏区 · 七团同人游戏</h2><span class="en">GAME</span><a href="#/games">全部游戏 ›</a></div>
+<div class="sec"><h2>游戏区 · 七团同人游戏</h2><span class="en">GAME ZONE</span><a href="#/games">全部游戏 ›</a></div>
 <div class="gamebanner"><img loading="lazy" decoding="async" src="img/sunghoon-1.jpg" alt=""><div class="in"><h3>月之城堡 · 心动攻略</h3><p>恋爱攻略 · 好感90恋爱，99结婚生子</p><a class="cta" href="enhypen/romance.html">开始游戏 ▶</a></div></div>
 <div class="gamecards">
 <a class="gcard" href="#/games"><img loading="lazy" decoding="async" src="img/jungwon-1.jpg" alt=""><div><b>虚拟宿舍 · 即将开放</b><span>暂停中，敬请期待</span></div></a>
 <a class="gcard" href="enhypen/yang.html"><img loading="lazy" decoding="async" src="img/sunoo-1.jpg" alt=""><div><b>羊了个羊</b><span>每日关卡 · 赢五张小卡</span></div></a>
 <a class="gcard" href="#/games"><img loading="lazy" decoding="async" src="img/jay-1.jpg" alt=""><div><b>猜歌 / 猜成员</b><span>小游戏合集</span></div></a>
 </div>
-<div class="sec"><h2>六团专属页 · 已开放</h2><span class="en">NEW</span></div><div class="gamecards">
-<a class="gcard searchable" href="groups/newjeans.html"><img loading="lazy" src="groups/img/newjeans/minji-0.jpg" alt="NewJeans Minji"><div><b>NewJeans</b><span>双模式 · 飞行游戏 · 五人</span></div></a>
-<a class="gcard searchable" href="groups/aespa.html"><img loading="lazy" src="groups/img/aespa/karina-0.jpg" alt="aespa KARINA"><div><b>aespa</b><span>双模式 · KWANGYA</span></div></a>
-<a class="gcard searchable" href="groups/bts.html"><img loading="lazy" src="groups/img/bts/rm-0.jpg" alt="BTS RM"><div><b>BTS</b><span>紫色约定 · 七人</span></div></a>
-<a class="gcard searchable" href="groups/riize.html"><img loading="lazy" src="groups/img/riize/shotaro-0.jpg" alt="RIIZE Shotaro"><div><b>RIIZE</b><span>六个人的夏天</span></div></a>
-<a class="gcard searchable" href="groups/exo.html"><img loading="lazy" src="groups/img/exo/suho-0.jpg" alt="EXO Suho"><div><b>EXO</b><span>现9人+退团三人【已退团】</span></div></a>
-<a class="gcard searchable" href="groups/nctwish.html"><img loading="lazy" src="groups/img/nctwish/sion-0.jpg" alt="NCT WISH Sion"><div><b>NCT WISH</b><span>星光愿望 · 六人</span></div></a>
+<div class="sec"><h2>六团专属页 · 已开放</h2><span class="en">ALL GAMES</span></div><div class="gamecards">
+<a class="gcard searchable" href="groups/newjeans.html"><img loading="lazy" src="groups/img/newjeans/minji-0.jpg" alt="NewJeans Minji"><div><b>NewJeans</b><span>Bunnies · 双模式 · 飞行游戏</span></div></a>
+<a class="gcard searchable" href="groups/aespa.html"><img loading="lazy" src="groups/img/aespa/karina-0.jpg" alt="aespa KARINA"><div><b>aespa</b><span>MY · 双模式 · KWANGYA</span></div></a>
+<a class="gcard searchable" href="groups/bts.html"><img loading="lazy" src="groups/img/bts/rm-0.jpg" alt="BTS RM"><div><b>BTS</b><span>ARMY · 紫色约定 · 七人</span></div></a>
+<a class="gcard searchable" href="groups/riize.html"><img loading="lazy" src="groups/img/riize/shotaro-0.jpg" alt="RIIZE Shotaro"><div><b>RIIZE</b><span>BRIIZE · 六个人的夏天</span></div></a>
+<a class="gcard searchable" href="groups/exo.html"><img loading="lazy" src="groups/img/exo/suho-0.jpg" alt="EXO Suho"><div><b>EXO</b><span>EXO-L · 现9人+退团三人【已退团】</span></div></a>
+<a class="gcard searchable" href="groups/nctwish.html"><img loading="lazy" src="groups/img/nctwish/sion-0.jpg" alt="NCT WISH Sion"><div><b>NCT WISH</b><span>NCTzen WISH · 星光愿望</span></div></a>
 </div>
 </section><section class="page" data-page="news"><p class="note" id="updatedAt">数据更新时间：2026-12-30（热点/榜单/新歌以此日期为准，非实时）</p><div class="sec" id="hot"><h2>今日Kpop热点新闻 <span class="en">HOT</span></h2></div>
 <div class="hot">
@@ -98,12 +242,12 @@ img{border-radius:14px}
 
 
 <div class="sec"><h2>六团专属页（剧情/抽卡/签售/约会/羊了个羊/猜歌/猜成员/飞行）</h2></div><div class="gamecards">
-<a class="gcard searchable" href="groups/newjeans.html"><img loading="lazy" src="groups/img/newjeans/minji-0.jpg" alt="NewJeans Minji"><div><b>NewJeans</b><span>双模式 · 飞行游戏 · 五人</span></div></a>
-<a class="gcard searchable" href="groups/aespa.html"><img loading="lazy" src="groups/img/aespa/karina-0.jpg" alt="aespa KARINA"><div><b>aespa</b><span>双模式 · KWANGYA</span></div></a>
-<a class="gcard searchable" href="groups/bts.html"><img loading="lazy" src="groups/img/bts/rm-0.jpg" alt="BTS RM"><div><b>BTS</b><span>紫色约定 · 七人</span></div></a>
-<a class="gcard searchable" href="groups/riize.html"><img loading="lazy" src="groups/img/riize/shotaro-0.jpg" alt="RIIZE Shotaro"><div><b>RIIZE</b><span>六个人的夏天</span></div></a>
-<a class="gcard searchable" href="groups/exo.html"><img loading="lazy" src="groups/img/exo/suho-0.jpg" alt="EXO Suho"><div><b>EXO</b><span>现9人+退团三人【已退团】</span></div></a>
-<a class="gcard searchable" href="groups/nctwish.html"><img loading="lazy" src="groups/img/nctwish/sion-0.jpg" alt="NCT WISH Sion"><div><b>NCT WISH</b><span>星光愿望 · 六人</span></div></a>
+<a class="gcard searchable" href="groups/newjeans.html"><img loading="lazy" src="groups/img/newjeans/minji-0.jpg" alt="NewJeans Minji"><div><b>NewJeans</b><span>Bunnies · 双模式 · 飞行游戏</span></div></a>
+<a class="gcard searchable" href="groups/aespa.html"><img loading="lazy" src="groups/img/aespa/karina-0.jpg" alt="aespa KARINA"><div><b>aespa</b><span>MY · 双模式 · KWANGYA</span></div></a>
+<a class="gcard searchable" href="groups/bts.html"><img loading="lazy" src="groups/img/bts/rm-0.jpg" alt="BTS RM"><div><b>BTS</b><span>ARMY · 紫色约定 · 七人</span></div></a>
+<a class="gcard searchable" href="groups/riize.html"><img loading="lazy" src="groups/img/riize/shotaro-0.jpg" alt="RIIZE Shotaro"><div><b>RIIZE</b><span>BRIIZE · 六个人的夏天</span></div></a>
+<a class="gcard searchable" href="groups/exo.html"><img loading="lazy" src="groups/img/exo/suho-0.jpg" alt="EXO Suho"><div><b>EXO</b><span>EXO-L · 现9人+退团三人【已退团】</span></div></a>
+<a class="gcard searchable" href="groups/nctwish.html"><img loading="lazy" src="groups/img/nctwish/sion-0.jpg" alt="NCT WISH Sion"><div><b>NCT WISH</b><span>NCTzen WISH · 星光愿望</span></div></a>
 </div>
 <div class="card"><h3>猜歌挑战</h3><p id="songq">听提示猜歌名</p><div id="songopts"></div><p id="songscore"></p></div>
 <div class="card"><h3>猜成员</h3><img id="memberimg" loading="lazy" decoding="async" style="width:120px;height:120px;object-fit:cover;border-radius:16px" alt="成员照片"><div id="memberopts"></div><p id="memberscore"></p></div>
