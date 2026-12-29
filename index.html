@@ -21,7 +21,7 @@
 .note{color:#a583a8;font-size:12px;line-height:1.7}
 .page{display:none}.page.on{display:block}.bottomnav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid #f3dbe8;display:flex;justify-content:space-around;padding:10px 0 14px;z-index:9}.bottomnav a{color:#6b4a70;text-decoration:none;font-size:12px;text-align:center;font-weight:700}.bottomnav a.on{color:#d6336c}
 .comm input,.comm textarea,.comm select{width:100%;border:1.5px solid #f0c9dc;border-radius:12px;padding:11px 13px;margin:6px 0;font:inherit;background:#fff}.comm button{background:#221428;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;margin:6px 6px 6px 0}.comm button.pink{background:#ff5c9e}.comm .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.comm .row2{grid-template-columns:1fr}}.post,.msg,.trade{border:1px solid #f7e6ef;border-radius:14px;padding:12px;margin:10px 0;background:#fffafc}.msg.me{background:#ffe3f0;text-align:right}.chip{display:inline-block;background:#ffd6e8;border-radius:999px;padding:3px 10px;margin:3px;font-size:12px;font-weight:700}
-</style></head><body><div class="wrap">
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.gitem{background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 16px #f3dbe8;cursor:pointer;text-align:center}.gitem .ava{width:64px;height:64px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;background:linear-gradient(135deg,#ffd6e8,#c9b8ff);font-weight:900;color:#7a1c5c;font-size:18px;overflow:hidden}.gitem .ava img{width:100%;height:100%;object-fit:cover;object-position:top}.gitem b{display:block}.gitem span{color:#8a6d8f;font-size:12px;line-height:1.6}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.filters button{border:1.5px solid #f0c9dc;background:#fff;border-radius:999px;padding:7px 13px;font-weight:700;cursor:pointer}.filters button.on{background:#221428;color:#fff}</style></head><body><div class="wrap">
 <div class="top"><div class="logo">✦ 星梦Kpop <span class="pill">资料热点 · 同人游戏</span><small>XINGMENG KPOP</small></div><div class="icons"><span>🔔</span><span>🌙</span></div></div>
 <div class="search"><input id="q" type="search" placeholder="搜索团体 / 成员 / 歌曲 / MV…"><button onclick="doSearch()">搜索</button></div>
 <nav class="nav"><a class="on" href="#/home" data-page="home">首页</a><a href="#/news" data-page="news">新闻</a><a href="#/groups" data-page="groups">团体</a><a href="#/rank" data-page="rank">榜单</a><a href="#/rank" data-page="rank">新歌</a><a href="#/games" data-page="games">游戏</a><a href="#/groups" data-page="groups">档案</a><a href="#/my" data-page="my">社区</a><a href="#/my" data-page="my">我的</a></nav>
@@ -49,13 +49,9 @@
 <div class="release searchable" style="margin-top:10px"><img src="img/sunghoon-2.jpg" alt=""><div><h3>26 / STRANGE / Gravity</h3><p>裴珍映 12.29 · WOOAH 12.29 · THE BOYZ 12.28</p><p>来源：年末发行表 eight-count / Melon</p></div></div>
 
 </section><section class="page" data-page="groups"><div class="sec" id="groups"><h2>👥 全Kpop团体档案 · IP分组 <span class="en">ARTIST</span></h2><a href="#/groups">全部档案 ›</a></div>
-<div class="groups">
-<div class="group searchable"><img src="img/jungwon-1.jpg" alt=""><span>ENHYPEN<br><small>第一个IP分组</small></span></div>
-<div class="group soon"><img alt="＋"><span>更多IP</span></div>
-<div class="group soon"><img alt="＋"><span>敬请期待</span></div>
-</div>
-<div class="card searchable"><h3>🗂 ENHYPEN 团体档案（第一个IP分组）</h3><p>出道 2020.11.30 · BELIFT LAB（HYBE）· 粉丝名 ENGENE · 现役 6 人（羲承已退团，游戏保留七人回忆）· 世界观 DARK MOON 月之神坛。团名来自连字号 hyphen：连接、发现、共同成长。</p></div>
-
+<div class="filters" id="gfilters"></div>
+<div class="ggrid" id="grouplist"></div>
+<div class="card searchable" id="groupdetail"><h3>🗂 点开任意团体看档案</h3><p>共 30 个团体数据库，与星梦Kpop空间同步。ENHYPEN 为第一个同人游戏IP分组。</p></div>
 </section><section class="page" data-page="games"><div class="sec" id="games"><h2>👑 同人游戏专区 <span class="en">MAIN</span></h2><a href="#/games">进入游戏中心 ›</a></div>
 <div class="gamebanner"><img src="img/sunghoon-1.jpg" alt=""><div class="in"><h2>同人游戏专区 👑</h2><p>所有Kpop的同人 · 沉浸式互动专区（当前：ENHYPEN分组）</p><h3>与TA的心动日常 ♡<br>恋爱攻略游戏</h3><p>选择你的TA · 剧情 / 约会 / 甜蜜互动，好感90恋爱，99结婚生子。</p><a class="cta" href="enhypen/romance.html">开始心动之旅 ♡</a></div></div>
 <div class="gamecards">
@@ -175,6 +171,50 @@ fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{
  if(d.hot){document.querySelectorAll('.hotcard').forEach((el,i)=>{if(d.hot[i]){el.querySelector('.tag').textContent=d.hot[i].tag;el.querySelector('.cap b').textContent=d.hot[i].title;el.querySelector('.cap span').textContent=d.hot[i].meta}})}
  if(d.mvRank){document.querySelectorAll('#ranklist .row').forEach((el,i)=>{if(d.mvRank[i]){el.querySelector('b').textContent=d.mvRank[i].title;el.querySelector('span').textContent=d.mvRank[i].artist}})}
 }).catch(()=>{});
+
+
+const GROUPS=[
+["BTS","防弹少年团","男团","3代","HYBE","2013.6.13","ARMY","RM·Jin·SUGA·j-hope·Jimin·V·Jung Kook"],
+["BLACKPINK","粉墨","女团","3代","YG","2016.8.8","BLINK","Jisoo·Jennie·Rosé·Lisa"],
+["TWICE","","女团","3代","JYP","2015.10.20","ONCE","娜琏·定延·Momo·Sana·志效·Mina·多贤·彩瑛·子瑜"],
+["SEVENTEEN","","男团","3代","HYBE","2015.5.26","CARAT","13人：S.COUPS·净汉·Joshua·Jun·Hoshi·圆佑·Woozi·DK·珉奎·The8·胜宽·Vernon·Dino"],
+["Stray Kids","","男团","4代","JYP","2018.3.25","STAY","方灿·Lee Know·彰彬·铉辰·Han·Felix·昇玟·I.N"],
+["ENHYPEN","","男团","4代","HYBE","2020.11.30","ENGENE","梁祯元·朴综星·沈载伦·朴成训·金善禹·西村力；李羲承已退团（游戏保留七人）"],
+["TOMORROW X TOGETHER","TXT","男团","4代","HYBE","2019.3.4","MOA","秀彬·然竣·杋圭·太显·休宁凯"],
+["NCT 127","","男团","3代","SM","2016.7.7","NCTzen","泰一·Johnny·泰容·悠太·道英·在玹·廷祐·Mark·楷灿"],
+["NCT DREAM","","男团","3代","SM","2016.8.25","NCTzen","Mark·仁俊·Jeno·楷灿·渽民·辰乐·志晟"],
+["aespa","","女团","4代","SM","2020.11.17","MY","Karina·Giselle·Winter·Ningning"],
+["IVE","","女团","4代","STARSHIP","2021.12.1","DIVE","安兪真·秋天·Rei·张员瑛·Liz·李瑞"],
+["LE SSERAFIM","","女团","4代","HYBE","2022.5.2","FEARNOT","金采源·宫脇咲良·许允真·中村一叶·洪恩採"],
+["NewJeans","","女团","4代","HYBE","2022.7.22","Bunnies","Minji·Hanni·Danielle·Haerin·Hyein"],
+["(G)I-DLE","","女团","4代","CUBE","2018.5.2","Neverland","薇娟·Minnie·小娟·雨琦·舒华"],
+["ITZY","","女团","4代","JYP","2019.2.12","MIDZY","礼志·Lia·留真·彩领·有娜"],
+["Red Velvet","","女团","3代","SM","2014.8.1","ReVeluv","Irene·瑟琪·Wendy·Joy·Yeri"],
+["EXO","","男团","3代","SM","2012.4.8","EXO-L","Xiumin·Suho·Lay·伯贤·Chen·灿烈·D.O.·Kai·世勋"],
+["SHINee","","男团","2代","SM","2008.5.25","SHINee World","温流·Key·珉豪·泰民（钟铉2017年离世）"],
+["Super Junior","","男团","2代","SM","2005.11.6","E.L.F.","利特·希澈·艺声·神童·银赫·始源·东海·厉旭·圭贤"],
+["Girls' Generation","少女时代","女团","2代","SM","2007.8.5","SONE","泰妍·Sunny·Tiffany·孝渊·俞利·秀英·允儿·徐贤"],
+["BIGBANG","","男团","2代","YG","2006.8.19","V.I.P","G-Dragon·太阳·大声"],
+["2NE1","","女团","2代","YG","2009.5.17","Blackjack","CL·朴春·Dara·Minzy"],
+["Wonder Girls","","女团","2代","JYP","2007.2.10","Wonderful","俞斌·誉恩·宣美·惠林（2017年解散）"],
+["KARA","","女团","2代","DSP","2007.3.29","Kamilia","奎利·胜妍·妮可·知英·龄智"],
+["ATEEZ","","男团","4代","KQ","2018.10.24","ATINY","弘中·星化·润浩·吕尚·San·旼琦·友荣·钟浩"],
+["THE BOYZ","","男团","4代","IST","2017.12.6","THE B","上渊·Jacob·泳勋·贤在·柱延·Kevin·New·Q·周鹤年·善旴·Eric"],
+["ZEROBASEONE","ZB1","男团","5代","WAKEONE","2023.7.10","ZEROSE","成韩彬·金地雄·章昊·石马修·金泰来·Ricky·金奎彬·朴乾旭·韩维辰"],
+["RIIZE","","男团","5代","SM","2023.9.4","BRIIZE","将太郎·恩奭·成灿·元彬·昭熙·Anton"],
+["ILLIT","","女团","5代","HYBE","2024.3.25","GLLIT","玧我·Minju·Moka·沅禧·iroha"],
+["BABYMONSTER","","女团","5代","YG","2024.4.1","MONSTIEZ","Ruka·Pharita·Asa·Ahyeon·Rami·Rora·Chiquita"]];
+let gfilter='全部';
+const GF=['全部','男团','女团','2代','3代','4代','5代','HYBE','SM','JYP','YG'];
+function renderGroups(){
+ document.getElementById('gfilters').innerHTML=GF.map(f=>`<button class="${f===gfilter?'on':''}" onclick="gfilter='${f}';renderGroups()">${f}</button>`).join('');
+ const list=GROUPS.filter(g=>gfilter==='全部'||g[2]===gfilter||g[3]===gfilter||g[4]===gfilter);
+ document.getElementById('grouplist').innerHTML=list.map(g=>{const i=GROUPS.indexOf(g);const ava=g[0]==='ENHYPEN'?'<img src="img/jungwon-1.jpg" alt="ENHYPEN梁祯元">':g[0].replace(/[^A-Za-z]/g,'').slice(0,2).toUpperCase();
+ return `<div class="gitem searchable" onclick="showGroup(${i})"><div class="ava">${ava}</div><b>${g[0]}${g[1]?' '+g[1]:''}</b><span>${g[2]} · ${g[3]} · ${g[4]}<br>出道 ${g[5]}</span></div>`}).join('')||'<p class="note">没有符合的团体</p>';
+}
+function showGroup(i){const g=GROUPS[i];document.getElementById('groupdetail').innerHTML=`<h3>🗂 ${g[0]}${g[1]?'（'+g[1]+'）':''} 团体档案</h3><p>${g[2]} · ${g[3]} · ${g[4]}<br>出道：${g[5]} · 粉丝名：${g[6]}<br>成员：${g[7]}</p>${g[0]==='ENHYPEN'?'<p>第一个同人游戏IP分组：<a href="enhypen/romance.html">恋爱攻略</a> · <a href="enhypen/yang.html">羊了个羊</a></p>':'<p class="note">同人游戏分组筹备中</p>'}`;
+ document.getElementById('groupdetail').scrollIntoView({behavior:'smooth',block:'nearest'})}
+renderGroups();
 
 // 独立页面导航：每板块一页，点击直接跳转显示，不纵向滚动
 const PAGES=['home','news','groups','rank','games','my'];
