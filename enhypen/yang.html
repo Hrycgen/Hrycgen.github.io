@@ -23,7 +23,7 @@ small{color:#b7a3cc}.toast{position:fixed;left:50%;bottom:26px;transform:transla
 <div class="top"><a href="../index.html">← 同人游戏站</a><b>ENHYPEN 羊了个羊</b></div>
 <div class="wrap" id="app"></div><div class="toast" id="toast"></div>
 <script>
-const M=[["jungwon","梁祯元"],["heeseung","李羲承"],["jay","朴综星"],["jake","沈载伦"],["sunghoon","朴成训"],["sunoo","金善禹"],["niki","西村力"]];
+const M=[["jungwon","梁祯元"],["jay","朴综星"],["jake","沈载伦"],["sunghoon","朴成训"],["sunoo","金善禹"],["niki","西村力"],["heeseung","李羲承（已退团）"]];
 const ICONS=["🌙","🌹","🦇","🎤","💡","⭐","🕯️"];
 const TYPES=[...M.map(m=>({k:m[0],img:`../img/${m[0]}-1.jpg`})),...ICONS.map((e,i)=>({k:"icon"+i,emoji:e}))];
 let S=JSON.parse(localStorage.getItem("yangSave")||"null")||{cards:[],claimed:"",streak:0,lastWin:""};
