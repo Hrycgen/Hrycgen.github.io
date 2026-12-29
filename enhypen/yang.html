@@ -1,89 +1,273 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ENHYPEN 羊了个羊</title><style>
-*{box-sizing:border-box}body{margin:0;background:#0a0612;color:#fff;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-tap-highlight-color:transparent}
-a{color:#e8b4d8}.top{display:flex;align-items:center;gap:10px;padding:12px 16px}
-.wrap{max-width:560px;margin:0 auto;padding:10px 14px 30px}
-.hero{text-align:center;padding:26px 14px;border-radius:20px;background:radial-gradient(420px 200px at 50% -40px,#8a1226,transparent),linear-gradient(160deg,#1d1030,#0d0718);border:1px solid #3a2455}
-button{background:#e91e4c;color:#fff;border:0;border-radius:999px;padding:10px 20px;font-weight:700;cursor:pointer;font-size:15px}
-button.ghost{background:#241239;border:1px solid #4a2f6e}button:disabled{opacity:.45}
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>ENHYPEN 羊了个羊 · 红月城堡</title><meta name="description" content="ENHYPEN 同人三消小游戏：每日关卡两关制，过关选五张小卡，收藏进图鉴。"><style>
+:root{color-scheme:dark;--bg:#0b0a0e;--surface:#17141c;--surface2:#211b2b;--text:#ece7f0;--dim:#9a8fa8;--border:#322a42;--accent:#e0113a;--accent2:#ff4d6d;--gold:#e8b34b;--violet:#a855f7;--pink:#f472b6}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;-webkit-tap-highlight-color:transparent;touch-action:manipulation;-webkit-touch-callout:none}
+/* 红月城堡静态场景：纯渐变+SVG剪影，无常驻动画，流畅优先 */
+.scene{position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(1.5px 1.5px at 12% 18%,#fff9,transparent 60%),radial-gradient(1px 1px at 78% 12%,#fffc,transparent 60%),
+ radial-gradient(1.5px 1.5px at 88% 32%,#fff8,transparent 60%),radial-gradient(1px 1px at 30% 8%,#fffa,transparent 60%),
+ radial-gradient(1px 1px at 55% 22%,#fff7,transparent 60%),radial-gradient(1.5px 1.5px at 5% 42%,#fff6,transparent 60%),
+ radial-gradient(340px 340px at 82% -70px,#c40f2e 0,#7a0a20 42%,transparent 68%),
+ radial-gradient(720px 420px at 50% -120px,#3b1030 0,transparent 65%),
+ linear-gradient(180deg,#14101f 0,#0b0a0e 46%,#120a18 100%)}
+.scene svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:190px;opacity:.5}
+a{color:#f0a6c0;text-decoration:none}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:10px;padding:11px 16px;background:rgba(11,10,14,.88);backdrop-filter:blur(10px);border-bottom:1px solid #ffffff14}
+.top b{font-size:16px;letter-spacing:.5px}.top .en{font-size:10px;letter-spacing:3px;color:var(--dim);display:block}
+.top .sp{flex:1}.pill{background:var(--surface2);border:1px solid var(--border);border-radius:999px;padding:5px 11px;font-size:12px;color:#d8cfe4;white-space:nowrap}
+.pill b{color:var(--gold)}
+.wrap{max-width:560px;margin:0 auto;padding:14px 14px 96px}
+.serif{font-family:"Noto Serif SC","Songti SC","SimSun",serif}
+small{color:var(--dim)}
+button{font:inherit;background:linear-gradient(135deg,var(--accent),#b30d2e);color:#fff;border:0;border-radius:999px;padding:11px 22px;font-weight:700;cursor:pointer;font-size:15px;box-shadow:0 6px 18px #e0113a40}
+button:active{transform:scale(.97)}button.ghost{background:var(--surface2);border:1px solid var(--border);box-shadow:none;color:var(--text)}
+button:disabled{opacity:.4;cursor:default;transform:none}
 .row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0}
-#board{position:relative;height:430px;margin:14px auto;max-width:420px}
-.tile{position:absolute;width:56px;height:72px;border-radius:10px;overflow:hidden;border:2px solid #6b4a8f;background:#241239;cursor:pointer;padding:0;transition:transform .12s}
+/* 封面卡 */
+.cover{position:relative;border-radius:24px;overflow:hidden;border:1px solid #ffffff22;background:linear-gradient(165deg,#2a1230,#150c22 58%,#0d0718);box-shadow:0 18px 44px #000a}
+.cover .moon{position:absolute;top:-64px;right:-40px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 38% 36%,#ff5a4e,#c40f2e 55%,#6e081b);box-shadow:0 0 70px #e0113a66}
+.cover .in{position:relative;padding:26px 20px 18px}
+.kicker{font-size:10px;letter-spacing:4px;color:#ffb3c9;font-weight:700}
+.cover h1{margin:6px 0 2px;font-size:34px;letter-spacing:2px;line-height:1.15}
+.cover .sub{color:#cbb8d8;font-size:13px;margin:4px 0 0}
+.stats{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 4px}
+.stat{background:#ffffff10;border:1px solid #ffffff1c;border-radius:14px;padding:8px 12px;font-size:12px;color:var(--dim)}
+.stat b{display:block;font-size:16px;color:#fff}
+.stat b.gold{color:var(--gold)}
+/* 成员横排 */
+.members{display:flex;gap:10px;overflow-x:auto;padding:16px 4px 6px;scrollbar-width:none}
+.members::-webkit-scrollbar{display:none}
+.mem{flex:none;text-align:center;width:64px}
+.mem .ava{position:relative;width:60px;height:60px;margin:0 auto;border-radius:50%;padding:2px;background:linear-gradient(140deg,var(--gold),var(--pink),var(--violet))}
+.mem img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:top;display:block;border:2px solid #150c22}
+.mem .nm{font-size:12px;margin-top:5px;font-weight:600}
+.mem .en2{font-size:8px;letter-spacing:1px;color:var(--dim)}
+.badge{display:inline-block;background:#3a0d18;border:1px solid #e0113a88;color:#ff8fa8;font-size:10px;font-weight:700;border-radius:999px;padding:1px 7px;vertical-align:2px}
+.mem .badge{position:absolute;left:50%;bottom:-7px;transform:translateX(-50%);white-space:nowrap;padding:0 6px}
+/* 入口卡 */
+.entries{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}
+.entry{text-align:left;border-radius:20px;padding:18px 16px;border:1px solid var(--border);background:linear-gradient(160deg,var(--surface2),var(--surface));color:var(--text);box-shadow:none;font-weight:400}
+.entry .ic{width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:#e0113a22;border:1px solid #e0113a55;font-size:19px;margin-bottom:10px}
+.entry b{font-size:17px;display:block}.entry small{display:block;margin-top:4px;line-height:1.55}
+.entry.daily{border-color:#e0113a66;background:linear-gradient(160deg,#33101f,#1a0f22)}
+.how{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--border);border-radius:999px;padding:7px 12px;font-size:12px;color:#d8cfe4}
+/* 游戏区 */
+.ghead{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ghead h2{margin:0;font-size:19px}
+.dots{display:flex;gap:5px}.dots i{width:22px;height:6px;border-radius:99px;background:var(--surface2);border:1px solid var(--border)}
+.dots i.on{background:linear-gradient(90deg,var(--accent),var(--accent2));border-color:transparent}
+.progress{height:8px;background:var(--surface2);border:1px solid var(--border);border-radius:99px;overflow:hidden;margin:12px 0 4px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--accent2));transition:width .25s}
+.props{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0 2px}
+.prop{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:10px 6px;color:var(--text);box-shadow:none;font-size:13px;font-weight:600}
+.prop .ic{font-size:19px;display:block;margin-bottom:3px}
+.prop .cnt{color:var(--gold);font-size:11px}
+#board{position:relative;width:392px;height:408px;margin:10px auto 4px}
+.tile{position:absolute;width:56px;height:72px;border-radius:11px;overflow:hidden;border:2px solid #6b4a8f;background:var(--surface2);cursor:pointer;padding:0;box-shadow:0 4px 10px #0008;transition:transform .1s}
 .tile img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;pointer-events:none}
-.tile.icon{display:flex;align-items:center;justify-content:center;font-size:30px;background:linear-gradient(160deg,#2c1a45,#170d28)}
-.tile.blocked{filter:brightness(.45);cursor:default}
-.tile:active{transform:scale(.94)}
-#tray{display:flex;gap:6px;justify-content:center;min-height:76px;background:#170d28;border:1px dashed #4a2f6e;border-radius:14px;padding:8px;max-width:480px;margin:0 auto}
-#tray .tile{position:static;flex:none}
-.panel{background:#170d28;border:1px solid #3a2455;border-radius:18px;padding:16px;margin-top:14px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}
-.gcard{border-radius:12px;overflow:hidden;border:2px solid #4a2f6e}.gcard img{width:100%;height:120px;object-fit:cover;object-position:top;display:block}
-.gcard div{padding:5px 7px;font-size:12px}.SSR{border-color:#f5c542}.SR{border-color:#b06ee8}
-small{color:#b7a3cc}.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#241239;border:1px solid #6b4a8f;padding:10px 18px;border-radius:999px;z-index:9;display:none}
+.tile.icon{display:flex;align-items:center;justify-content:center;font-size:29px;background:linear-gradient(160deg,#33204f,#1a0f2c)}
+.tile.blocked{filter:brightness(.42) saturate(.7);cursor:default}
+.tile:active{transform:scale(.93)}
+@media(max-width:430px){#board{transform:scale(.92);margin:-16px auto -32px}}
+@media(max-width:390px){#board{transform:scale(.85);margin:-30px auto -60px}}
+@media(max-width:355px){#board{transform:scale(.79);margin:-42px auto -84px}}
+#tray{display:flex;gap:6px;justify-content:center;align-items:center;min-height:74px;background:rgba(23,20,28,.92);border:1px solid var(--border);border-radius:18px;padding:9px;max-width:430px;margin:8px auto 0}
+#tray.danger{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.slot{width:44px;height:56px;flex:none;border-radius:9px;border:1.5px dashed #ffffff26}
+#tray .tile{position:static;flex:none;width:44px;height:56px;cursor:default}
+#tray .tile.icon{font-size:23px}
+.panel{background:rgba(23,20,28,.94);border:1px solid var(--border);border-radius:22px;padding:20px 16px;margin-top:14px;box-shadow:0 14px 36px #0008}
+.panel h2,.panel h3{margin:0 0 6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:11px;margin-top:14px}
+.gcard{border-radius:14px;overflow:hidden;border:2px solid var(--border);background:var(--surface2);text-align:left;padding:0;color:var(--text);box-shadow:none;font-weight:400}
+.gcard img{width:100%;height:122px;object-fit:cover;object-position:top;display:block}
+.gcard .meta{padding:6px 8px;font-size:12px;line-height:1.5}
+.gcard .rar{font-weight:800;letter-spacing:1px}
+.SSR{border-color:var(--gold);box-shadow:0 0 0 1px #e8b34b55,0 8px 20px #e8b34b22}.SSR .rar{color:var(--gold)}
+.SR{border-color:var(--violet)}.SR .rar{color:#c99aff}.R .rar{color:#aeb8c6}
+.pick{cursor:pointer}.pick:active{transform:scale(.97)}
+.reveal{animation:reveal .5s cubic-bezier(.2,.9,.3,1.15) both}
+@keyframes reveal{from{transform:rotateY(80deg) scale(.88);opacity:0}to{transform:none;opacity:1}}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.fbtn{background:var(--surface2);border:1px solid var(--border);color:var(--text);box-shadow:none;padding:7px 13px;font-size:13px}
+.fbtn.on{background:linear-gradient(135deg,var(--accent),#b30d2e);border-color:transparent;color:#fff}
+.empty{text-align:center;padding:34px 10px;color:var(--dim)}
+.empty .big{font-size:40px;margin-bottom:8px}
+/* 底部导航 */
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;background:rgba(13,11,18,.94);backdrop-filter:blur(12px);border-top:1px solid #ffffff16;padding-bottom:env(safe-area-inset-bottom)}
+.bnav .inner{display:grid;grid-template-columns:repeat(4,1fr);width:100%;max-width:560px}
+.bnav button{background:none;box-shadow:none;border-radius:0;padding:9px 0 8px;color:var(--dim);font-size:11px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:3px}
+.bnav button svg{width:21px;height:21px}
+.bnav button.on{color:#ff8fa8}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--surface2);border:1px solid #6b4a8f;padding:10px 18px;border-radius:999px;z-index:40;display:none;white-space:nowrap;box-shadow:0 10px 26px #000a}
+.modal{position:fixed;inset:0;z-index:50;background:#060409cc;display:flex;align-items:center;justify-content:center;padding:20px}
+.modal .box{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:26px 22px;max-width:360px;width:100%;text-align:center}
+.modal .big{font-size:42px}.modal h3{margin:8px 0 6px;font-size:20px}.modal p{color:var(--dim);font-size:14px;line-height:1.6;margin:0}
 </style></head><body>
-<div class="top"><a href="../index.html">← 同人游戏站</a><b>ENHYPEN 羊了个羊</b></div>
-<div class="wrap" id="app"></div><div class="toast" id="toast"></div>
+<div class="scene" aria-hidden="true"><svg viewBox="0 0 1440 190" preserveAspectRatio="none"><path fill="#08050f" d="M0 190V150h90v-34h26v34h54V96h14V70h18v26h16v54h70v-40h30v-22h16v22h30v40h86V84h16V54h20v30h16v66h92v-36h28v-20h16v20h28v36h96V92h14V62h20v30h14v58h84v-42h30v-22h16v22h30v42h88V96h16V68h18v28h16v54h72v-34h26v34h64v40z"/></svg></div>
+<div class="top"><a href="../index.html" aria-label="返回同人游戏站">←</a><div><b>羊了个羊</b><span class="en">ENHYPEN · RED MOON CASTLE</span></div><span class="sp"></span><span class="pill" id="topPill"></span></div>
+<div class="wrap" id="app"></div><div class="toast" id="toast"></div><div id="modal"></div>
+<nav class="bnav" aria-label="主导航"><div class="inner" id="bnav"></div></nav>
 <script>
-const M=[["jungwon","梁祯元"],["jay","朴综星"],["jake","沈载伦"],["sunghoon","朴成训"],["sunoo","金善禹"],["niki","西村力"],["heeseung","李羲承（已退团）"]];
-const ICONS=["🌙","🌹","🦇","🎤","💡","⭐","🕯️"];
-const TYPES=[...M.map(m=>({k:m[0],img:`../img/${m[0]}-1.jpg`})),...ICONS.map((e,i)=>({k:"icon"+i,emoji:e}))];
-let S=JSON.parse(localStorage.getItem("yangSave")||"null")||{cards:[],claimed:"",streak:0,lastWin:""};
-const save=()=>localStorage.setItem("yangSave",JSON.stringify(S));
-const $=s=>document.querySelector(s);const app=$("#app");
-function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";setTimeout(()=>e.style.display="none",2400)}
-function today(){const d=new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
-function seedRand(seed){let s=seed;return()=>{s=(s*1103515245+12345)%2147483648;return s/2147483648}}
-function home(){const left=86400-Math.floor((Date.now()-new Date().setHours(0,0,0,0))/1000);
- app.innerHTML=`<div class="hero"><h1 style="margin:4px 0">🌙 ENHYPEN 羊了个羊</h1>
- <p><small>每日关卡 0点刷新 · 距刷新 ${Math.floor(left/3600)}小时${Math.floor(left%3600/60)}分 · 连续过关 ${S.streak} 天</small></p>
- <div class="row"><button onclick="start(1,true)">▶ 今日关卡</button><button class="ghost" onclick="start(1,false)">练习关</button><button class="ghost" onclick="album()">🃏 小卡图鉴 (${S.cards.length})</button></div>
- <small>两关制：第一关热身，第二关决战。过关任意选一位成员的五张小卡。</small></div>`}
-let G=null;
-function start(level,daily){const rnd=daily?seedRand([...today()].reduce((a,c)=>a+c.charCodeAt(0)*7,level*131)):Math.random;
- const nTypes=level===1?8:12,per=level===1?3:6,total=nTypes*per;
+const M=[
+ {id:"jungwon",en:"JUNGWON",cn:"梁祯元"},{id:"jay",en:"JAY",cn:"朴综星"},
+ {id:"jake",en:"JAKE",cn:"沈载伦"},{id:"sunghoon",en:"SUNGHOON",cn:"朴成训"},
+ {id:"sunoo",en:"SUNOO",cn:"金善禹"},{id:"niki",en:"NI-KI",cn:"西村力"},
+ {id:"heeseung",en:"HEESEUNG",cn:"李羲承",departed:true}];
+const ICONS=[["🌙","红月"],["🌹","玫瑰"],["🦇","蝙蝠"],["🎤","麦克风"],["💡","应援棒"],["⭐","星星"],["🕯️","烛光"]];
+const TYPES=[...M.map(m=>({k:m.id,img:"../img/"+m.id+"-1.jpg",label:m.cn,departed:!!m.departed})),
+ ...ICONS.map((e,i)=>({k:"icon"+i,emoji:e[0],label:e[1]}))];
+let S;try{S=JSON.parse(localStorage.getItem("yangSave")||"null")}catch(e){S=null}
+S=S||{cards:[],claimed:"",streak:0,lastWin:""};
+const save=()=>{try{localStorage.setItem("yangSave",JSON.stringify(S))}catch(e){}};
+const $=s=>document.querySelector(s),app=$("#app");
+let VIEW="home",G=null,albumFilter="all";
+const NAV=[["home","首页","M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7h-6v7H4a1 1 0 0 1-1-1z"],
+ ["daily","今日关卡","M12 3a9 9 0 1 0 9 9h-3a6 6 0 1 1-6-6zM17 3l.9 2.1L20 6l-2.1.9L17 9l-.9-2.1L14 6l2.1-.9z"],
+ ["practice","练习关","M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z"],
+ ["album","小卡图鉴","M5 3h11l3 3v15H5zM8 8h8M8 12h8M8 16h5"]];
+function renderNav(){$("#bnav").innerHTML=NAV.map(n=>
+ `<button class="${VIEW===n[0]?"on":""}" onclick="go('${n[0]}')" aria-label="${n[1]}">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="${n[2]}"/></svg>${n[1]}</button>`).join("");
+ $("#topPill").innerHTML=`🔥 连胜 <b>${S.streak}</b> 天 · 🃏 <b>${S.cards.length}</b>`}
+function go(v){if(v==="daily")return start(1,true);if(v==="practice")return start(1,false);
+ if(v==="album")return album();home()}
+let toastTimer;function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";
+ clearTimeout(toastTimer);toastTimer=setTimeout(()=>e.style.display="none",2400)}
+function fmt(d){return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
+const today=()=>fmt(new Date()),yesterday=()=>fmt(new Date(Date.now()-864e5));
+function seedRand(seed){let s=seed%2147483648;if(s<=0)s+=2147483647;
+ return()=>{s=(s*1103515245+12345)%2147483648;return s/2147483648}}
+function refreshLeft(){const left=86400-Math.floor((Date.now()-new Date().setHours(0,0,0,0))/1000);
+ return Math.floor(left/3600)+"小时"+String(Math.floor(left%3600/60)).padStart(2,"0")+"分"}
+function memberRow(){return `<div class="members">${M.map(m=>`
+ <div class="mem"><div class="ava"><img src="../img/${m.id}-1.jpg" alt="${m.cn}${m.departed?"（已退团）":""}" loading="lazy" decoding="async">${m.departed?'<span class="badge">已退团</span>':""}</div>
+ <div class="nm">${m.cn}</div><div class="en2">${m.en}</div></div>`).join("")}</div>`}
+function home(){VIEW="home";G=null;renderNav();const claimed=S.claimed===today();
+ app.innerHTML=`<section class="cover"><div class="moon"></div><div class="in">
+  <div class="kicker">ENHYPEN FAN GAME · DAILY PUZZLE</div>
+  <h1 class="serif">红月城堡<br>羊了个羊</h1>
+  <p class="sub">在红月升起的城堡里，把成员牌三张一组消除。两关全过，任选一位成员领走他的五张小卡。</p>
+  <div class="stats">
+   <div class="stat"><b>${claimed?"已领取 ✓":"待挑战"}</b>今日小卡</div>
+   <div class="stat"><b class="gold">🔥 ${S.streak} 天</b>连续过关</div>
+   <div class="stat"><b>🃏 ${S.cards.length} 张</b>图鉴收藏</div>
+   <div class="stat"><b>🌙 ${refreshLeft()}</b>距0点刷新</div>
+  </div>${memberRow()}</div></section>
+ <div class="entries">
+  <button class="entry daily" onclick="start(1,true)"><span class="ic">🌙</span><b>今日关卡</b>
+   <small>每日0点刷新 · 两关制<br>${claimed?"今天的小卡已领，明天再来":"过关选五张小卡进图鉴"}</small></button>
+  <button class="entry" onclick="start(1,false)"><span class="ic">⭐</span><b>练习关</b>
+   <small>随机牌面 · 随时开练<br>过关同样可以领小卡</small></button>
+ </div>
+ <div class="how">
+  <span class="chip">🃏 点牌进槽位</span><span class="chip">✨ 三张相同消除</span>
+  <span class="chip">⚠️ 槽位7格满了就输</span><span class="chip">🏰 第一关热身 · 第二关决战</span>
+  <span class="chip">🎁 过关选一位成员的五张小卡</span>
+ </div>
+ <div class="row" style="margin-top:18px"><button onclick="start(1,true)">▶ 开始今日关卡</button>
+ <button class="ghost" onclick="album()">🃏 小卡图鉴 (${S.cards.length})</button></div>
+ <p style="text-align:center"><small>同人粉丝作品 · 羲承为已退团成员，保留在最末尾纪念</small></p>`;
+ window.scrollTo(0,0)}
+function start(level,daily){VIEW=daily?"daily":"practice";renderNav();
+ const rnd=daily?seedRand([...today()].reduce((a,c)=>a+c.charCodeAt(0)*7,level*131)):Math.random;
+ const nTypes=level===1?8:12,per=level===1?3:6;
  let bag=[];for(let i=0;i<nTypes;i++)for(let j=0;j<per;j++)bag.push(i);
  for(let i=bag.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[bag[i],bag[j]]=[bag[j],bag[i]]}
  const cols=6,tiles=bag.map((t,i)=>{const layer=Math.floor(i/(cols*4)),pos=i%(cols*4);
   return{id:i,type:t,x:(pos%cols)*62+(layer%2)*26,y:Math.floor(pos/cols)*80+(layer%2)*30,z:layer,gone:false}});
- G={level,daily,tiles,tray:[],props:{undo:1,out:1,shuffle:1},history:[]};render()}
-function blocked(t){return G.tiles.some(o=>!o.gone&&o.z>t.z&&Math.abs(o.x-t.x)<50&&Math.abs(o.y-t.y)<64)}
-function render(){const left=G.tiles.filter(t=>!t.gone).length;
- app.innerHTML=`<div class="row"><b>${G.daily?"今日关卡":"练习关"} · 第${G.level}关</b><span>剩余 ${left} 张</span>
- <button class="ghost" onclick="undo()" ${G.props.undo?"":"disabled"}>↩ 撤回</button>
- <button class="ghost" onclick="moveOut()" ${G.props.out?"":"disabled"}>📤 移出3张</button>
- <button class="ghost" onclick="shuffle()" ${G.props.shuffle?"":"disabled"}>🔀 洗牌</button>
- <button class="ghost" onclick="home()">退出</button></div>
- <div id="board">${G.tiles.filter(t=>!t.gone).map(t=>{const ty=TYPES[t.type];
-  return `<button class="tile ${ty.emoji?"icon":""} ${blocked(t)?"blocked":""}" style="left:${t.x}px;top:${t.y}px;z-index:${t.z}" onclick="pick(${t.id})">${ty.emoji||`<img src="${ty.img}" loading="lazy">`}</button>`}).join("")}</div>
- <div id="tray">${G.tray.map(t=>{const ty=TYPES[t.type];return `<div class="tile ${ty.emoji?"icon":""}">${ty.emoji||`<img src="${ty.img}">`}</div>`}).join("")}</div>
- <p style="text-align:center"><small>点牌进槽位，三张相同消除，槽位7格满了就输</small></p>`}
-function pick(id){const t=G.tiles.find(x=>x.id===id);if(!t||t.gone||blocked(t))return;
+ G={level,daily,tiles,tray:[],props:localStorage.getItem('xmk_dev')==='1'?{undo:99,out:99,shuffle:99}:{undo:1,out:1,shuffle:1},history:[],revived:false,total:tiles.length};
+ render();window.scrollTo(0,0)}
+function blockedSet(){const alive=G.tiles.filter(t=>!t.gone),set=new Set();
+ for(const t of alive)for(const o of alive)
+  if(o.z>t.z&&Math.abs(o.x-t.x)<50&&Math.abs(o.y-t.y)<64){set.add(t.id);break}
+ return set}
+const isBlocked=t=>blockedSetCache.has(t.id);let blockedSetCache=new Set();
+function tileHTML(t,blocked){const ty=TYPES[t.type];
+ return `<button class="tile ${ty.emoji?"icon":""} ${blocked?"blocked":""}" style="left:${t.x}px;top:${t.y}px;z-index:${t.z}"
+  onclick="pick(${t.id})" aria-label="${ty.label}${ty.departed?"（已退团）":""}牌${blocked?"（被压住）":""}">
+  ${ty.emoji||`<img src="${ty.img}" alt="" decoding="async">`}</button>`}
+function trayHTML(){const cells=G.tray.map(t=>{const ty=TYPES[t.type];
+  return `<div class="tile ${ty.emoji?"icon":""}" aria-label="${ty.label}">${ty.emoji||`<img src="${ty.img}" alt="">`}</div>`});
+ while(cells.length<7)cells.push('<div class="slot"></div>');return cells.join("")}
+function render(){blockedSetCache=blockedSet();
+ const left=G.tiles.filter(t=>!t.gone).length,pct=Math.round((G.total-left)/G.total*100);
+ app.innerHTML=`<div class="ghead"><h2 class="serif">${G.daily?"🌙 今日关卡":"⭐ 练习关"}</h2>
+  <span class="pill">第 ${G.level} / 2 关${G.level===1?" · 热身":" · 决战"}</span>
+  <span class="dots"><i class="on"></i><i class="${G.level===2?"on":""}"></i></span>
+  <span class="sp" style="flex:1"></span><span class="pill">剩余 <b>${left}</b> 张</span></div>
+ <div class="progress" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div>
+ <div class="props">
+  <button class="prop" onclick="undo()" ${G.props.undo&&G.history.length?"":"disabled"}><span class="ic">↩️</span>撤回 <span class="cnt">×${G.props.undo}</span></button>
+  <button class="prop" onclick="moveOut()" ${G.props.out&&G.tray.length>=3?"":"disabled"}><span class="ic">📤</span>移出3张 <span class="cnt">×${G.props.out}</span></button>
+  <button class="prop" onclick="shuffle()" ${G.props.shuffle?"":"disabled"}><span class="ic">🔀</span>洗牌 <span class="cnt">×${G.props.shuffle}</span></button>
+ </div>
+ <div id="board">${G.tiles.filter(t=>!t.gone).map(t=>tileHTML(t,isBlocked(t))).join("")}</div>
+ <div id="tray" class="${G.tray.length>=6?"danger":""}">${trayHTML()}</div>
+ <p style="text-align:center;margin:10px 0 0"><small>点牌进槽位 · 三张相同消除 · 槽位 ${G.tray.length}/7${G.tray.length>=6?" · ⚠️ 快满了":""}</small></p>
+ <div class="row"><button class="ghost" onclick="home()">退出本关</button></div>`}
+function pick(id){const t=G.tiles.find(x=>x.id===id);
+ if(!t||t.gone)return;if(isBlocked(t)){toast("这张被压住了，先拿上面的");return}
  t.gone=true;G.history.push(id);G.tray.push(t);
- const same=G.tray.filter(x=>x.type===t.type);
- if(same.length===3)G.tray=G.tray.filter(x=>x.type!==t.type);
+ if(G.tray.filter(x=>x.type===t.type).length===3){
+  G.tray=G.tray.filter(x=>x.type!==t.type);toast("✨ 三张消除！")}
  if(G.tiles.every(x=>x.gone))return win();
- if(G.tray.length>=7){render();setTimeout(()=>{if(confirm("槽位满了！免费复活一次？")){G.tray=G.tray.slice(0,4);render()}else home()},50);return}
- render()}
+ if(G.tray.length>=7){render();return lose()}render()}
+function lose(){const canRevive=localStorage.getItem('xmk_dev')==='1'||!G.revived;
+ $("#modal").innerHTML=`<div class="modal"><div class="box"><div class="big">🌑</div>
+  <h3 class="serif">槽位满了</h3><p>${canRevive?"红月还没落下——免费复活一次，清空槽位前4张继续挑战。":"这一关没能过，回到城堡门口再试一次吧。"}</p>
+  <div class="row">${canRevive?'<button onclick="revive()">免费复活</button>':""}
+  <button class="ghost" onclick="closeModal();home()">回主页</button>
+  <button class="ghost" onclick="closeModal();start(1,${G.daily})">重开</button></div></div></div>`}
+function revive(){G.revived=true;G.tray=G.tray.slice(4);closeModal();render();toast("🌙 复活成功，继续！")}
+function closeModal(){$("#modal").innerHTML=""}
 function undo(){if(!G.props.undo||!G.history.length)return;G.props.undo--;
- const id=G.history.pop(),t=G.tiles.find(x=>x.id===id);t.gone=false;G.tray=G.tray.filter(x=>x.id!==id);render()}
+ const id=G.history.pop(),t=G.tiles.find(x=>x.id===id);t.gone=false;
+ G.tray=G.tray.filter(x=>x.id!==id);render()}
 function moveOut(){if(!G.props.out||G.tray.length<3)return;G.props.out--;
- G.tray.slice(0,3).forEach((t,i)=>{t.gone=false;t.z=99;t.x=i*62;t.y=350});G.tray=G.tray.slice(3);render()}
+ G.tray.slice(0,3).forEach((t,i)=>{t.gone=false;t.z=99;t.x=i*62+31;t.y=330});
+ G.tray=G.tray.slice(3);render();toast("📤 已移出3张到牌面")}
 function shuffle(){if(!G.props.shuffle)return;G.props.shuffle--;
  const alive=G.tiles.filter(t=>!t.gone),types=alive.map(t=>t.type);
  for(let i=types.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[types[i],types[j]]=[types[j],types[i]]}
- alive.forEach((t,i)=>t.type=types[i]);render()}
-function win(){if(G.level===1){toast("第一关过啦，进入决战！");start(2,G.daily);return}
+ alive.forEach((t,i)=>t.type=types[i]);render();toast("🔀 牌面已洗牌")}
+function win(){if(G.level===1){toast("🏰 第一关过啦，进入决战！");return start(2,G.daily)}
  if(G.daily&&S.lastWin!==today()){S.streak=S.lastWin===yesterday()?S.streak+1:1;S.lastWin=today();save()}
- if(G.daily&&S.claimed===today()){app.innerHTML=`<div class="panel" style="text-align:center"><h2>🎉 过关！</h2><p>今天的小卡已经领过了，明天0点再来。</p><button onclick="home()">回主页</button></div>`;return}
- app.innerHTML=`<div class="panel"><h2 style="text-align:center">🎉 过关！选一位成员，领他的五张小卡</h2>
- <div class="cards">${M.map(m=>`<div class="gcard" onclick="claim('${m[0]}')" style="cursor:pointer"><img src="../img/${m[0]}-2.jpg"><div>${m[1]}</div></div>`).join("")}</div></div>`}
-function yesterday(){const d=new Date(Date.now()-864e5);return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()}
-function claim(id){const rar=["R","R","SR","SR","SSR"];const got=rar.map((r,i)=>[id,i+1,r]);
- S.cards.push(...got);if(G.daily)S.claimed=today();save();
- app.innerHTML=`<div class="panel"><h2 style="text-align:center">🃏 领取成功</h2><div class="cards">
- ${got.map(c=>`<div class="gcard ${c[2]}"><img src="../img/${c[0]}-${c[1]}.jpg"><div>${c[2]} · ${M.find(m=>m[0]===c[0])[1]}</div></div>`).join("")}
- </div><div class="row"><button onclick="home()">回主页</button><button class="ghost" onclick="album()">看图鉴</button></div></div>`}
-function album(){app.innerHTML=`<div class="panel"><h3>🃏 小卡图鉴（${S.cards.length}张）</h3>
- <div class="cards">${S.cards.map(c=>`<div class="gcard ${c[2]}"><img src="../img/${c[0]}-${c[1]}.jpg" loading="lazy"><div>${c[2]} · ${M.find(m=>m[0]===c[0])[1]}</div></div>`).join("")||"<small>还没有小卡，过关来领</small>"}</div>
- <div class="row"><button onclick="home()">返回</button></div></div>`}
+ renderNav();
+ if(G.daily&&S.claimed===today()){VIEW="home";renderNav();
+  app.innerHTML=`<div class="panel" style="text-align:center"><div style="font-size:44px">🎉</div>
+   <h2 class="serif">过关！</h2><p><small>今天的小卡已经领过了，明天0点刷新后再来。<br>连续过关 ${S.streak} 天 🔥</small></p>
+   <div class="row"><button onclick="home()">回主页</button><button class="ghost" onclick="album()">看图鉴</button></div></div>`;return}
+ app.innerHTML=`<div class="panel"><div style="text-align:center"><div style="font-size:44px">🎉</div>
+  <h2 class="serif">两关全过！</h2><p><small>选一位成员，领走他的五张小卡（R / R / SR / SR / SSR）</small></p></div>
+  <div class="cards">${M.map(m=>`<button class="gcard pick" onclick="claim('${m.id}')"
+    aria-label="选择${m.cn}${m.departed?"（已退团）":""}的五张小卡">
+    <img src="../img/${m.id}-2.jpg" alt="${m.cn}" loading="lazy" decoding="async">
+    <div class="meta"><b>${m.cn}</b> ${m.departed?'<span class="badge">已退团</span>':""}<br><small>${m.en} · 五张小卡</small></div></button>`).join("")}
+  </div></div>`;window.scrollTo(0,0)}
+function claim(id){const rar=["R","R","SR","SR","SSR"],got=rar.map((r,i)=>[id,i+1,r]);
+ S.cards.push(...got);if(G.daily)S.claimed=today();save();renderNav();
+ const m=M.find(x=>x.id===id);
+ app.innerHTML=`<div class="panel"><div style="text-align:center"><div style="font-size:40px">🃏</div>
+  <h2 class="serif">领取成功</h2><p><small>${m.cn}${m.departed?"（已退团）":""}的五张小卡已收入图鉴 · 共 ${S.cards.length} 张</small></p></div>
+  <div class="cards">${got.map((c,i)=>`<div class="gcard ${c[2]} reveal" style="animation-delay:${i*90}ms">
+   <img src="../img/${c[0]}-${c[1]}.jpg" alt="${m.cn} ${c[2]}小卡" decoding="async">
+   <div class="meta"><span class="rar">${c[2]}</span> · ${m.cn}${m.departed?' <span class="badge">已退团</span>':""}</div></div>`).join("")}
+  </div><div class="row"><button onclick="home()">回主页</button>
+  <button class="ghost" onclick="album()">去图鉴看收藏</button></div></div>`;window.scrollTo(0,0)}
+function album(f){VIEW="album";if(f!==undefined)albumFilter=f;renderNav();
+ const list=S.cards.filter(c=>albumFilter==="all"||c[0]===albumFilter);
+ const cnt=id=>S.cards.filter(c=>c[0]===id).length;
+ app.innerHTML=`<div class="panel"><h2 class="serif">🃏 小卡图鉴</h2>
+  <small>共 ${S.cards.length} 张 · 每日过关选一位成员领五张（R/R/SR/SR/SSR）</small>
+  <div class="filters"><button class="fbtn ${albumFilter==="all"?"on":""}" onclick="album('all')">全部 ${S.cards.length}</button>
+  ${M.map(m=>`<button class="fbtn ${albumFilter===m.id?"on":""}" onclick="album('${m.id}')">${m.cn}${m.departed?" · 已退团":""} ${cnt(m.id)}</button>`).join("")}</div>
+  ${list.length?`<div class="cards">${list.map(c=>{const m=M.find(x=>x.id===c[0]);
+    return `<div class="gcard ${c[2]}"><img src="../img/${c[0]}-${c[1]}.jpg" alt="${m.cn} ${c[2]}小卡" loading="lazy" decoding="async">
+    <div class="meta"><span class="rar">${c[2]}</span> · ${m.cn}${m.departed?' <span class="badge">已退团</span>':""}<br><small>${m.en}</small></div></div>`}).join("")}</div>`
+  :`<div class="empty"><div class="big">🌙</div>还没有小卡<br><small>过关后选一位成员，就能领他的五张小卡</small>
+    <div class="row"><button onclick="start(1,true)">▶ 去打今日关卡</button></div></div>`}
+ </div>`;window.scrollTo(0,0)}
 home();
 </script></body></html>
