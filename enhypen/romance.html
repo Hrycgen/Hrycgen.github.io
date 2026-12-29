@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>月之城堡 · 心动攻略</title><style>
+*{box-sizing:border-box}body{margin:0;background:#0a0612;color:#fff;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:#e8b4d8}.top{display:flex;align-items:center;gap:10px;padding:12px 16px;position:sticky;top:0;background:rgba(10,6,18,.92);z-index:5}
+.top b{font-size:17px}.top .sp{flex:1}.pill{background:#241239;border:1px solid #3a2455;border-radius:999px;padding:6px 12px;font-size:13px}
+.wrap{max-width:920px;margin:0 auto;padding:14px}
+.hero{border-radius:22px;padding:34px 20px;text-align:center;background:radial-gradient(560px 260px at 50% -40px,#8a1226,transparent),linear-gradient(160deg,#1d1030,#0d0718);border:1px solid #3a2455}
+.hero h1{margin:6px 0;font-size:32px;letter-spacing:2px}.hero p{color:#cbb8d8;margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}
+.mcard{background:#170d28;border:1px solid #3a2455;border-radius:16px;overflow:hidden}
+.mcard img{width:100%;height:190px;object-fit:cover;object-position:top;display:block}
+.mcard .in{padding:10px}.mcard b{font-size:16px}.mcard small{color:#b7a3cc;display:block;line-height:1.5}
+.bar{height:7px;background:#2c1a45;border-radius:99px;margin:7px 0;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#e91e4c,#ff7aa2)}
+button{background:#e91e4c;color:#fff;border:0;border-radius:999px;padding:9px 16px;font-weight:700;cursor:pointer;font-size:14px}
+button.ghost{background:#241239;border:1px solid #4a2f6e}button:disabled{opacity:.45}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.panel{background:#170d28;border:1px solid #3a2455;border-radius:18px;padding:16px;margin-top:14px}
+input,select{background:#0d0718;color:#fff;border:1px solid #4a2f6e;border-radius:10px;padding:9px 12px;font-size:15px}
+.vn{position:relative;border-radius:20px;overflow:hidden;border:1px solid #3a2455;min-height:520px;background:#120a20}
+.vn img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;filter:brightness(.82)}
+.vn .dlg{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(8,4,16,.88);border:1px solid #6b4a8f;border-radius:16px;padding:16px;line-height:1.75;font-size:16px}
+.vn .who{color:#ffb3c9;font-weight:800;margin-bottom:4px}
+.choices{display:grid;gap:8px;margin-top:10px}.choices button{text-align:left;background:#241239;border:1px solid #4a2f6e}
+.chat{display:flex;flex-direction:column;gap:8px;max-height:46vh;overflow:auto;padding:4px}
+.bub{max-width:80%;padding:9px 13px;border-radius:16px;line-height:1.55;background:#241239;align-self:flex-start}
+.bub.me{background:#e91e4c;align-self:flex-end}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.gcard{border-radius:14px;overflow:hidden;border:2px solid #4a2f6e;background:#170d28}.gcard img{width:100%;height:140px;object-fit:cover;object-position:top;display:block}
+.gcard div{padding:6px 8px;font-size:12px}.SSR{border-color:#f5c542}.SR{border-color:#b06ee8}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%);background:#241239;border:1px solid #6b4a8f;padding:10px 18px;border-radius:999px;z-index:9;display:none}
+small.note{color:#9a86b3}
+</style></head><body>
+<div class="top"><a href="../index.html">← 同人游戏站</a><b>月之城堡 · 心动攻略</b><span class="sp"></span><span class="pill" id="coins"></span><span class="pill" id="who"></span></div>
+<div class="wrap" id="app"></div><div class="toast" id="toast"></div>
+<script>
+const M=[
+{id:"jungwon",en:"JUNGWON",cn:"梁祯元",tag:"队长 · 猫系",cheat:3,cheatNote:"队长日程排满，还要照顾 Maeumi，根本没空",trait:"冷静可靠，嘴上不说但都记得",meme:"Maeumi",lines:["嗯，我在听。","别担心，有我在。","你今天……状态不错。","计划之外的事情，因为是你，我可以接受。"]},
+{id:"heeseung",en:"HEESEUNG",cn:"李羲承",tag:"回忆篇 · 大哥",cheat:6,cheatNote:"温柔得对谁都好，所以更要盯紧",trait:"温柔天才，唱歌时最认真",meme:"高音",lines:["想听我唱一段吗？只唱给你。","慢慢来，我陪你。","你笑起来的时候，我会忘记歌词。","这首歌的下一句，我想写你的名字。"]},
+{id:"jay",en:"JAY",cn:"朴综星",tag:"吉他 · 厨房",cheat:5,cheatNote:"对吉他和厨房的忠诚度，远超对人类",trait:"直球浪漫，行动派",meme:"厨房",lines:["饿了吗？我给你做。","这首歌是写给你的，听好。","别躲，看着我。","我的吉他和厨房，以后都归你管。"]},
+{id:"jake",en:"JAKE",cn:"沈载伦",tag:"澳洲小狗 · Layla的爸爸",cheat:2,cheatNote:"小狗只认一个主人，Layla 全程监督",trait:"阳光粘人，笑起来像太阳",meme:"Layla",lines:["Layla 好像很喜欢你！我也是。","今天天气这么好，不出去走走吗？","你一来，我尾巴都要摇起来了。","以后遛 Layla 的位置，留给你。"]},
+{id:"sunghoon",en:"SUNGHOON",cn:"朴成训",tag:"冰上王子 · 企鹅本鹅",cheat:8,cheatNote:"冰上王子 aura 太强总被搭讪，本人憨憨无感",trait:"清冷外表，憨憨内里",meme:"企鹅",lines:["……嗯。","手给我，不会让你摔。","我不太会说话，但我都记着。","冰场上我最稳，见到你就不稳了。"]},
+{id:"sunoo",en:"SUNOO",cn:"金善禹",tag:"薄荷同盟 · 撒娇担当",cheat:4,cheatNote:"撒娇是天赋，专一是选择",trait:"撒娇明亮，认真起来很反差",meme:"薄荷巧克力",lines:["姐姐/哥哥~ 今天也想我了吗？","薄荷巧克力派，集合！","别只看别人，看我嘛。","我把最甜的那份，留给你了。"]},
+{id:"niki",en:"NI-KI",cn:"西村力",tag:"舞蹈机器 · 草莓少年",cheat:7,cheatNote:"舞台上太耀眼，台下只想吃草莓",trait:"舞台王者，私下孩子气",meme:"热草莓",lines:["看我跳这段，帅不帅？","草莓……热的也好吃的。","别把我当小孩。","下一支舞，我想跳给你一个人看。"]}];
+const SONGS=[["Bite Me","https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/9f/e3/e89fe360-6090-7678-0960-cb0b026c19ad/mzaf_9495917859370982012.plus.aac.p.m4a"],["Drunk-Dazed","https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/56/42/3c/56423c53-f9e5-6f2c-25b8-9d8432238815/mzaf_4569738009026504165.plus.aac.p.m4a"],["FEVER","https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/a9/9c/91a99c87-4bb6-befa-8c16-7efddc9b7ad2/mzaf_12546267096188727623.plus.aac.p.m4a"],["Polaroid Love","https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/56/b8/b356b849-f147-87c3-c128-a302f8e5399f/mzaf_3512061673350983873.plus.aac.p.m4a"],["Future Perfect (Pass the MIC)","https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/0c/5e/e70c5ece-b2c8-d73d-1860-708b961708a8/mzaf_1352187109398880584.plus.aac.p.m4a"],["Sweet Venom","https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/f1/2b/6ff12b6f-61c0-c11a-e6b4-db3ca126721f/mzaf_9354569963934308387.plus.aac.p.m4a"],["XO (Only If You Say Yes)","https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/67/e1/0367e19c-00be-22c0-77e0-50395fa347fa/mzaf_5914760408694089352.plus.aac.p.m4a"],["No Doubt","https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/9f/61/159f61b2-1253-9555-f81d-065d31930507/mzaf_3733756114863038963.plus.aac.p.m4a"]];
+const photo=(id,n)=>`../img/${id}-${(n%6)+1}.jpg`;
+const rndPhoto=id=>photo(id,Math.floor(Math.random()*6));
+let S=JSON.parse(localStorage.getItem("romanceSave")||"null")||{name:"ENGENE",coins:300,aff:{},love:{},married:{},kids:{},cards:[],chat:{},sign:"",user:""};
+M.forEach(m=>{S.aff[m.id]=S.aff[m.id]||0;S.love[m.id]=S.love[m.id]||0});
+const save=()=>localStorage.setItem("romanceSave",JSON.stringify(S));
+const $=s=>document.querySelector(s);const app=$("#app");
+function toast(t){const e=$("#toast");e.textContent=t;e.style.display="block";setTimeout(()=>e.style.display="none",2200)}
+function head(){$("#coins").textContent="🪙 "+S.coins;$("#who").textContent=S.user?("👤 "+S.user):S.name}
+function gain(id,a,l=0){S.aff[id]=Math.min(100,S.aff[id]+a);if(S.aff[id]>=90)S.love[id]=Math.min(100,S.love[id]+l);save();head();
+ if(S.aff[id]>=90&&a>0)toast("💗 好感90！恋爱模式已开启"); }
+function home(){head();app.innerHTML=`
+<div class="hero"><div style="color:#e8b45a;letter-spacing:4px">ONE, TWO, CONNECT!</div><h1>月之城堡 · 心动攻略</h1><p>七位少年，七段心动。${S.name}，你的心跳为谁加速？</p>
+<div class="row" style="justify-content:center"><button onclick="signIn()">📅 每日签到</button><button class="ghost" onclick="account()">🔐 账号 / 存档</button><button class="ghost" onclick="setName()">✏️ 改名字</button></div>
+<small class="note">好感90开启恋爱模式 · 恋爱感情99可以结婚生子 · 存档保存在本机浏览器</small></div>
+<div class="grid">${M.map(m=>`<div class="mcard"><img src="${rndPhoto(m.id)}" loading="lazy"><div class="in"><b>${m.cn}</b> <small>${m.en} · ${m.tag}</small>
+<small>好感 ${S.aff[m.id]}/100 ${S.aff[m.id]>=90?"· 💗恋爱中 感情"+S.love[m.id]+"/100":""} ${S.married[m.id]?"· 💍已婚":""} ${S.kids[m.id]?"· 👶"+S.kids[m.id].name+" "+S.kids[m.id].age+"岁":""}</small>
+<div class="bar"><i style="width:${S.aff[m.id]}%"></i></div>
+<small>💔 出轨概率 ${m.cheat}%（同人虚构）· ${m.cheatNote}</small>
+<div class="row"><button onclick="story('${m.id}')">个人线 →</button><button class="ghost" onclick="chatUI('${m.id}')">💬 私信</button></div>
+${S.aff[m.id]>=90?`<button class="ghost" onclick="dateUI('${m.id}')">💗 恋爱模式</button>`:`<button class="ghost" disabled>🔒 恋爱模式（好感 ${S.aff[m.id]}/90）</button>`}
+</div></div>`).join("")}</div>
+<div class="panel"><h3>🎡 游乐场</h3><div class="row">
+<button class="ghost" onclick="parallel()">🌌 平行时空</button><button class="ghost" onclick="gacha()">🃏 心动抽卡</button>
+<button class="ghost" onclick="guessSong()">🎵 猜歌大挑战</button><button class="ghost" onclick="fansign()">✍️ 签售会</button>
+<button class="ghost" onclick="quiz()">❓ 粉丝梗问答</button><a href="yang.html"><button class="ghost">🐑 羊了个羊</button></a></div></div>`}
+function signIn(){const t=new Date().toDateString();if(S.sign===t)return toast("今天已签到");S.sign=t;S.coins+=100;save();home();toast("签到成功 +100金币")}
+function setName(){const n=prompt("你的名字（剧情里这样称呼你）",S.name);if(n){S.name=n;save();home()}}
+function account(){app.innerHTML=`<div class="panel"><h3>🔐 账号 / 存档</h3><p><small class="note">站内版用本机账号：自己设账号密码，存档保存在这台设备的浏览器里，两个游戏共用同一套账号密码。与 Muse 版存档不互通。</small></p>
+<div class="row"><input id="u" placeholder="账号" value="${S.user||""}"><input id="p" type="password" placeholder="密码"></div>
+<div class="row"><button onclick="doLogin()">登录 / 注册</button><button class="ghost" onclick="home()">返回</button></div></div>`}
+function doLogin(){const u=$("#u").value.trim(),p=$("#p").value;if(!u||!p)return toast("填账号和密码");
+ const key="acct_"+u,old=localStorage.getItem(key);
+ if(old&&old!==p)return toast("密码不对");
+ localStorage.setItem(key,p);S.user=u;save();toast(old?"登录成功":"注册成功，存档已绑定本机账号");home()}
+const SCENES=[["城堡大厅","血月升起，城堡的烛火一盏盏亮起来。"],["练习室","镜子里的他停下动作，回头看你。"],["公园","风把花瓣吹到你们中间。"],["夜街","霓虹落在他肩上，他放慢脚步等你。"],["厨房","锅里咕嘟咕嘟，他回头冲你笑。"],["海边","浪声盖不住心跳声。"]];
+const SURPRISE=["突然停电！黑暗里他下意识护住你。","暴雨被困，他把外套披到你头上。","信鸽送错了信，信里写着你的名字。","他吃醋了，闷闷地问：刚才那个人是谁？","一只小猫窜出来，他蹲下哄猫的样子被你看个正着。"];
+function story(id,step=0){const m=M.find(x=>x.id===id);const sc=SCENES[step%SCENES.length];
+ const surprise=step>0&&Math.random()<.35;
+ const text=step===0?`${sc[1]} ${m.cn}站在你面前：「${m.lines[0]}」`:(surprise?SURPRISE[Math.floor(Math.random()*SURPRISE.length)]+" 他看着你：「"+m.lines[step%m.lines.length]+"」":`${sc[1]} 他轻声说：「${m.lines[step%m.lines.length]}」 ${m.trait}的他，今天格外认真。`);
+ app.innerHTML=`<div class="vn"><img class="bg" src="${photo(id,step)}"><div class="dlg"><div class="who">${m.cn} · ${sc[0]} · 第${step+1}幕</div>${text}
+ <div class="choices"><button onclick="gain('${id}',4,2);story('${id}',${step+1})">💗 认真回应他（好感+4）</button>
+ <button onclick="gain('${id}',2,1);story('${id}',${step+1})">😊 笑着陪他聊 ${m.meme} 的梗（好感+2）</button>
+ <button onclick="home()">先回城堡大厅</button></div>
+ <small class="note">好感 ${S.aff[id]}/100${S.aff[id]>=90?" · 恋爱感情 "+S.love[id]+"/100":""}</small></div></div>`;head()}
+function dateUI(id){const m=M.find(x=>x.id===id);
+ if(S.love[id]>=99&&!S.married[id]){app.innerHTML=`<div class="vn"><img class="bg" src="${photo(id,3)}"><div class="dlg"><div class="who">${m.cn}</div>他单膝跪下，拿出戒指：「${S.name}，嫁给我，好吗？」<div class="choices"><button onclick="marry('${id}')">💍 我愿意</button><button onclick="home()">再想想</button></div></div></div>`;return}
+ app.innerHTML=`<div class="panel"><h3>💗 与${m.cn}的恋爱日常</h3><p>感情 ${S.love[id]}/100 ${S.married[id]?"· 💍已婚":""} ${S.kids[id]?`· 👶${S.kids[id].name} ${S.kids[id].age}岁（${S.kids[id].trait}）`:""}</p>
+ <div class="row"><button onclick="gain('${id}',1,3);dateUI('${id}')">🌹 约会（感情+3）</button>
+ <button class="ghost" onclick="gain('${id}',1,2);toast('他：${m.lines[Math.floor(Math.random()*4)]}');dateUI('${id}')">🏠 家庭日常（感情+2）</button>
+ ${S.married[id]&&!S.kids[id]?`<button onclick="baby('${id}')">👶 迎接宝宝</button>`:""}
+ ${S.kids[id]?`<button class="ghost" onclick="grow('${id}')">⏳ 推进一年（孩子长大）</button>`:""}
+ <button class="ghost" onclick="home()">返回</button></div>
+ <small class="note">${S.love[id]<99?"感情到99他会求婚":""}</small></div>`}
+function marry(id){S.married[id]=1;save();toast("💍 结婚啦！");dateUI(id)}
+function baby(id){const n=prompt("给宝宝取个名字","小月亮");if(!n)return;S.kids[id]={name:n,age:0,trait:["爱笑","安静","活泼","黏人"][Math.floor(Math.random()*4)]};save();dateUI(id)}
+function grow(id){S.kids[id].age++;save();toast(S.kids[id].name+" "+S.kids[id].age+"岁了");dateUI(id)}
+function chatUI(id){const m=M.find(x=>x.id===id);S.chat[id]=S.chat[id]||[];
+ app.innerHTML=`<div class="panel"><h3>💬 ${m.cn} <small class="note">好感 ${S.aff[id]}/100 · 站内版为性格模拟陪聊</small></h3>
+ <div class="chat" id="chat">${S.chat[id].map(c=>`<div class="bub ${c[0]?"me":""}">${c[1]}</div>`).join("")||`<div class="bub">${m.lines[0]}</div>`}</div>
+ <div class="row"><input id="msg" style="flex:1" placeholder="和他说点什么…" onkeydown="if(event.key==='Enter')sendMsg('${id}')">
+ <button onclick="sendMsg('${id}')">发送</button><button class="ghost" onclick="home()">返回</button></div></div>`;
+ const c=$("#chat");c.scrollTop=c.scrollHeight}
+function sendMsg(id){const m=M.find(x=>x.id===id),v=$("#msg").value.trim();if(!v)return;
+ S.chat[id].push([1,v]);
+ let r=m.lines[Math.floor(Math.random()*m.lines.length)];
+ if(/想你|喜欢|爱/.test(v)){r="……我也是。别突然说这种话，我会心跳加速。";gain(id,3,3)}
+ else if(/累|难过|哭/.test(v)){r="靠过来。什么都不用说，我陪你。";gain(id,3,2)}
+ else if(v.includes(m.meme)){r="哈哈你还记得"+m.meme+"！懂我。";gain(id,2,1)}
+ else gain(id,1,1);
+ S.chat[id].push([0,r]);save();chatUI(id)}
+function parallel(){app.innerHTML=`<div class="panel"><h3>🌌 平行时空</h3><p><small class="note">选一条人生线，慢慢恋爱养成，也能结婚生子（好感与主线同步）。</small></p>
+ ${["🏫 校园时光 · 同桌养成","🌸 青梅竹马","🏙️ 都市恋人"].map(t=>`<h4>${t}</h4><div class="row">${M.map(m=>`<button class="ghost" onclick="story('${m.id}')">${m.cn}</button>`).join("")}</div>`).join("")}
+ <button onclick="home()">返回</button></div>`}
+function gacha(){app.innerHTML=`<div class="panel"><h3>🃏 心动抽卡 <small class="note">单抽30金币 · 每张卡独属照片</small></h3>
+ <div class="row"><button onclick="draw(1)">单抽 30</button><button onclick="draw(10)">十连 270</button><button class="ghost" onclick="home()">返回</button></div>
+ <div class="cards" id="gc">${S.cards.slice(-20).reverse().map(c=>cardHTML(c)).join("")}</div></div>`;head()}
+function cardHTML(c){const m=M.find(x=>x.id===c[0]);return `<div class="gcard ${c[2]}"><img src="${photo(c[0],c[1])}" loading="lazy"><div>${c[2]} · ${m.cn}</div></div>`}
+function draw(n){const cost=n===1?30:270;if(S.coins<cost)return toast("金币不够，去签到/猜歌赚");
+ S.coins-=cost;const got=[];
+ for(let i=0;i<n;i++){const m=M[Math.floor(Math.random()*7)];const r=Math.random();const rare=r<.08?"SSR":r<.35?"SR":"R";
+  const c=[m.id,Math.floor(Math.random()*6),rare];S.cards.push(c);got.push(c)}
+ save();gacha();$("#gc").innerHTML=got.map(cardHTML).join("")}
+let curSong=null;
+function guessSong(){const opts=[...SONGS].sort(()=>Math.random()-.5).slice(0,4);curSong=opts[Math.floor(Math.random()*4)];
+ app.innerHTML=`<div class="panel"><h3>🎵 猜歌大挑战</h3><p>听官方试听片段，猜是哪首热门主打：</p>
+ <audio controls src="${curSong[1]}" style="width:100%"></audio>
+ <div class="choices">${opts.map(o=>`<button onclick="ansSong('${o[0].replace(/'/g,"")}')">${o[0]}</button>`).join("")}</div>
+ <div class="row"><button class="ghost" onclick="home()">返回</button></div></div>`}
+function ansSong(t){if(t===curSong[0]){S.coins+=50;save();toast("🎉 猜对了 +50金币")}else toast("是《"+curSong[0]+"》");guessSong()}
+function fansign(){const m=M[Math.floor(Math.random()*7)];
+ app.innerHTML=`<div class="panel"><h3>✍️ 签售会 · 排队号 ${Math.floor(Math.random()*90+10)}</h3>
+ <img src="${rndPhoto(m.id)}" style="width:100%;max-height:380px;object-fit:cover;object-position:top;border-radius:14px">
+ <p>${m.cn}抬头看你：「${m.lines[Math.floor(Math.random()*4)]}」工作人员开始掐表了！</p>
+ <div class="row"><button onclick="gain('${m.id}',3,2);fansign()">💗 心动对话（好感+3）</button>
+ <button class="ghost" onclick="fansign()">下一位</button><button class="ghost" onclick="home()">返回</button></div></div>`}
+const QUIZ=[["谁是薄荷巧克力派的代表？","金善禹",["金善禹","朴成训","西村力"]],["Layla 是谁的狗狗？","沈载伦",["梁祯元","沈载伦","朴综星"]],["谁被叫企鹅本鹅？","朴成训",["李羲承","朴成训","金善禹"]],["Maeumi 是谁的狗狗？","梁祯元",["梁祯元","沈载伦","西村力"]],["谁爱吃热草莓？","西村力",["朴综星","西村力","李羲承"]]];
+function quiz(){const q=QUIZ[Math.floor(Math.random()*QUIZ.length)];
+ app.innerHTML=`<div class="panel"><h3>❓ 粉丝梗问答</h3><p>${q[0]}</p><div class="choices">
+ ${q[2].map(o=>`<button onclick="ansQuiz('${o}','${q[1]}')">${o}</button>`).join("")}</div>
+ <div class="row"><button class="ghost" onclick="home()">返回</button></div></div>`}
+function ansQuiz(o,a){if(o===a){S.coins+=30;save();toast("答对 +30金币")}else toast("答案是"+a);quiz()}
+home();
+</script></body></html>
