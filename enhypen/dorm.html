@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ENHYPEN 宿舍养成 · 星梦Kpop</title>
+<style>body{font-family:system-ui;background:#fff5f8;margin:0;padding:16px;color:#2b1a2b}h1{font-size:22px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}.card{background:#fff;border-radius:18px;padding:14px;box-shadow:0 4px 16px rgba(0,0,0,.06);text-align:center}.animal{font-size:56px}button{background:#ff5c8a;color:#fff;border:0;border-radius:999px;padding:8px 14px;margin:4px;touch-action:manipulation}img{width:72px;height:72px;object-fit:cover;border-radius:50%}.bar{height:8px;background:#ffe3ec;border-radius:99px;overflow:hidden}.bar i{display:block;height:100%;background:#ff5c8a}footer{text-align:center;color:#8a7a8a;font-size:13px;padding:24px}</style>
+<style id="perf-upgrade">*,*::before,*::after{animation-iteration-count:1!important}img{content-visibility:auto}</style>
+<style id="premium">
+body{letter-spacing:.01em}
+.card{border:1px solid rgba(255,92,138,.14);box-shadow:0 10px 30px rgba(120,40,80,.08);border-radius:22px}
+button,.cta{box-shadow:0 6px 18px rgba(255,92,138,.28);font-weight:700}
+h1,h2,h3{letter-spacing:.02em}
+img{border-radius:14px}
+</style>
+</head><body>
+<a href="../index.html#/games">← 星梦Kpop 游戏中心</a>
+<h1>🏠 ENHYPEN 宿舍养成</h1><p>动物塑宿舍日常：喂食、玩耍、休息，提升亲密度。账号与星梦Kpop绑定（本机存档），Rae 开发者全部无限。</p>
+<p>金币 <b id="coins"></b> · <span id="user"></span> <button onclick="login()">登录/切换账号</button> <button onclick="nextDay()">🌙 过一天</button></p>
+<div class="grid" id="grid"></div>
+<footer>星梦Kpop · 粉丝同人站，非官方 · © 2026</footer>
+<script>
+const MEM=[["梁祯元","🐱 猫","jungwon"],["朴综星","🦅 鹰","jay"],["沈载伦","🐶 金毛犬","jake"],["朴成训","🐧 企鹅","sunghoon"],["金善禹","🦊 狐狸","sunoo"],["西村力","🐆 豹","niki"],["李羲承（已退团）","🦌 鹿","heeseung"]];
+let user=localStorage.getItem('xm_user')||'游客';
+let key='xm_dorm_'+user;
+let st=JSON.parse(localStorage.getItem(key)||'null')||{coins:200,day:1,pet:MEM.map(()=>({love:0,full:60,energy:60}))};
+function save(){localStorage.setItem(key,JSON.stringify(st))}
+function isRae(){return user==='Rae'}
+function render(){document.getElementById('coins').textContent=isRae()?'∞':st.coins;document.getElementById('user').textContent=user+(isRae()?'（开发者·无限）':'')+' · 第'+st.day+'天';
+document.getElementById('grid').innerHTML=MEM.map((m,i)=>{const p=st.pet[i];return `<div class="card"><img loading="lazy" decoding="async" src="../img/${m[2]}-1.jpg" alt="${m[0]}"><div class="animal">${m[1].split(' ')[0]}</div><b>${m[0]}</b><div>${m[1]}</div><p>亲密度 ${isRae()?'∞':p.love}</p><div class="bar"><i style="width:${Math.min(100,p.full)}%"></i></div><p>饱腹 ${p.full} · 精力 ${p.energy}</p><button onclick="act(${i},'feed')">🍰 喂食</button><button onclick="act(${i},'play')">🎮 玩耍</button><button onclick="act(${i},'rest')">😴 休息</button></div>`}).join('')}
+window.act=function(i,t){const p=st.pet[i];if(!isRae()&&t==='feed'){if(st.coins<10){alert('金币不足');return}st.coins-=10}
+if(t==='feed'){p.full=Math.min(100,p.full+25);p.love+=2}if(t==='play'){p.energy=Math.max(0,p.energy-15);p.full=Math.max(0,p.full-10);p.love+=3}if(t==='rest'){p.energy=Math.min(100,p.energy+30);p.love+=1}save();render()};
+window.nextDay=function(){st.day++;st.coins+=50;st.pet.forEach(p=>{p.full=Math.max(0,p.full-20);p.energy=80});save();render()};
+window.login=function(){const n=prompt('账号名（与星梦Kpop同一账号，Rae为开发者）',user);if(!n)return;user=n;localStorage.setItem('xm_user',user);key='xm_dorm_'+user;st=JSON.parse(localStorage.getItem(key)||'null')||{coins:200,day:1,pet:MEM.map(()=>({love:0,full:60,energy:60}))};save();render()};
+render();
+</script></body></html>

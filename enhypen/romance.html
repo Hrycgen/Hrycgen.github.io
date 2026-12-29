@@ -104,7 +104,7 @@ input:focus{border-color:var(--pink)}
 .vn .vtop .back{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:rgba(11,7,16,.62);border:1px solid rgba(255,214,232,.4);color:#fff;font-size:17px;box-shadow:none;padding:0}
 .vn .vchip{background:rgba(11,7,16,.62);border:1px solid rgba(255,214,232,.35);border-radius:999px;padding:6px 11px;font-size:12px;font-weight:800}
 .vn .vchip.aff{margin-left:auto;color:var(--pinksoft)}
-.petal{position:absolute;top:-4%;z-index:1;font-size:14px;opacity:0;animation:fall linear infinite;pointer-events:none}
+.petal{position:absolute;top:-4%;z-index:1;font-size:14px;opacity:0;animation:fall linear  1;pointer-events:none}
 @keyframes fall{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}12%{opacity:.85}100%{transform:translate3d(-7vw,110%,0) translateY(560px) rotate(300deg);opacity:.1}}
 .vn .dlg{position:absolute;left:12px;right:12px;bottom:12px;z-index:3;background:rgba(10,5,18,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,122,162,.45);border-radius:18px;padding:20px 16px 14px;box-shadow:0 16px 40px rgba(0,0,0,.55)}
 .vn .who{position:absolute;top:-14px;left:14px;background:linear-gradient(135deg,var(--pink),#b3124f);color:#fff;font-weight:800;font-size:13.5px;letter-spacing:1px;border-radius:999px;padding:5px 14px;box-shadow:0 8px 18px rgba(255,46,122,.45)}
@@ -143,7 +143,7 @@ input:focus{border-color:var(--pink)}
 .gcard.SSR .rare{background:linear-gradient(110deg,#b8862e,#ffe9a8,#b8862e);color:#4a3205}
 .empty{text-align:center;color:var(--dim2);padding:26px 10px;font-size:13.5px;line-height:1.8}
 /* ---------- misc views ---------- */
-.disc{width:118px;height:118px;margin:8px auto 4px;border-radius:50%;background:radial-gradient(circle,#2a1845 0 26%,#17102a 27% 30%,#0d0718 31% 68%,#241437 69% 72%,#0d0718 73%);border:1px solid var(--line2);display:grid;place-items:center;font-size:30px;animation:spin 7s linear infinite;box-shadow:0 16px 36px rgba(0,0,0,.55)}
+.disc{width:118px;height:118px;margin:8px auto 4px;border-radius:50%;background:radial-gradient(circle,#2a1845 0 26%,#17102a 27% 30%,#0d0718 31% 68%,#241437 69% 72%,#0d0718 73%);border:1px solid var(--line2);display:grid;place-items:center;font-size:30px;animation:spin 7s linear  1;box-shadow:0 16px 36px rgba(0,0,0,.55)}
 @keyframes spin{to{transform:rotate(360deg)}}
 audio{width:100%;margin:12px 0 2px}
 .bigph{width:100%;max-height:400px;object-fit:cover;object-position:top;border-radius:18px;border:1px solid var(--line);display:block}
@@ -169,7 +169,26 @@ audio{width:100%;margin:12px 0 2px}
 .bnav button.on svg{filter:drop-shadow(0 0 7px rgba(255,46,122,.75))}
 .foot{text-align:center;color:var(--dim2);font-size:11.5px;line-height:1.8;margin:26px 10px 4px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style></head><body>
+</style>
+<style id="perf-upgrade">
+/* 流畅度升级：去常驻动画/GPU合成/减少重绘 */
+*,*::before,*::after{animation-iteration-count:1!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+img{content-visibility:auto}
+.card,section,article{content-visibility:auto;contain-intrinsic-size:auto 300px}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+html{scroll-behavior:auto}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeSpeed}
+</style>
+
+<style id="premium">
+body{letter-spacing:.01em}
+.card{border:1px solid rgba(255,92,138,.14);box-shadow:0 10px 30px rgba(120,40,80,.08);border-radius:22px}
+button,.cta{box-shadow:0 6px 18px rgba(255,92,138,.28);font-weight:700}
+h1,h2,h3{letter-spacing:.02em}
+img{border-radius:14px}
+</style>
+</head><body>
 <header class="top">
  <a class="logo" href="../index.html" aria-label="回同人游戏站"><span class="moon">🌙</span><span><b>月之城堡 · 心动攻略</b><small>ENHYPEN FAN GAME</small></span></a>
  <span class="sp"></span><span class="pill"><span class="ic">🪙</span><span id="coins">0</span></span><span class="pill" id="who">ENGENE</span>
@@ -220,7 +239,7 @@ function statusChips(m){
 function home(){head();setNav("home");
  app.innerHTML=`
  <section class="cover">
-  <div class="cover-media"><img src="${photo("jungwon",daySeed)}" alt="梁祯元"><img src="${photo("sunghoon",daySeed+2)}" alt="朴成训" loading="lazy"><img src="${photo("sunoo",daySeed+4)}" alt="金善禹" loading="lazy"></div>
+  <div class="cover-media"><img loading="lazy" decoding="async" src="${photo("jungwon",daySeed)}" alt="梁祯元"><img src="${photo("sunghoon",daySeed+2)}" alt="朴成训" loading="lazy"><img src="${photo("sunoo",daySeed+4)}" alt="金善禹" loading="lazy"></div>
   <div class="cover-in">
    <span class="badge">✦ ONE, TWO, CONNECT!</span>
    <h1 class="serif">月之城堡<br><span class="pink">心动攻略</span></h1>
@@ -288,7 +307,7 @@ const SCENES=[["城堡大厅","血月升起，城堡的烛火一盏盏亮起来�
 const SURPRISE=["突然停电！黑暗里他下意识护住你。","暴雨被困，他把外套披到你头上。","信鸽送错了信，信里写着你的名字。","他吃醋了，闷闷地问：刚才那个人是谁？","一只小猫窜出来，他蹲下哄猫的样子被你看个正着。"];
 function petals(){return [8,24,42,63,81,93].map((l,i)=>`<span class="petal" style="left:${l}%;animation-duration:${7+i*1.7}s;animation-delay:${i*1.3}s">${i%2?"✦":"🌸"}</span>`).join("")}
 function vnHTML(m,bg,scene,txt,choices){return `<div class="vn">
- <img class="bg" src="${bg}" alt="${m.cn}"><div class="shade"></div>${petals()}
+ <img loading="lazy" decoding="async" class="bg" src="${bg}" alt="${m.cn}"><div class="shade"></div>${petals()}
  <div class="vtop"><button class="back" onclick="home()" aria-label="回城堡">‹</button>
  <span class="vchip">${m.icon} ${scene}</span>
  <span class="vchip aff">♥ 好感 ${S.aff[m.id]}/100${S.aff[m.id]>=90?" · 感情 "+S.love[m.id]+"/100":""}</span></div>
@@ -307,7 +326,7 @@ function dateUI(id){const m=byId(id);setNav("members");top0();
   app.innerHTML=vnHTML(m,photo(id,3),"求婚之夜",`他单膝跪下，拿出戒指，眼眶微红：「${esc(S.name)}，嫁给我，好吗？」`,`
    <button onclick="marry('${id}')">💍 我愿意</button><button onclick="home()">再想想</button>`);return}
  app.innerHTML=`${phead("与"+m.cn+"的恋爱日常","Love Life",m.left?"回忆篇 · 已退团":"感情99他会求婚")}
- <div class="lifeph" style="margin-top:12px"><img src="${photo(id,daySeed+3)}" alt="${m.cn}">
+ <div class="lifeph" style="margin-top:12px"><img loading="lazy" decoding="async" src="${photo(id,daySeed+3)}" alt="${m.cn}">
   <div class="cap"><b>${m.icon} ${m.cn}</b><small>感情 ${S.love[id]}/100 ${S.married[id]?"· 💍 已婚":""} ${S.kids[id]?`· 👶 ${esc(S.kids[id].name)} ${S.kids[id].age}岁（${S.kids[id].trait}）`:""}</small>
   <div class="bar" style="margin:8px 0 2px"><i style="width:${S.love[id]}%"></i></div></div></div>
  <div class="panel"><div class="row" style="margin:0">
@@ -328,10 +347,10 @@ function chatList(){head();setNav("chat");top0();
   <small>${esc(last)}</small></span><span class="chev">›</span></button>`}).join("")}</div>`}
 function chatUI(id){const m=byId(id);setNav("chat");top0();S.chat[id]=S.chat[id]||[];
  app.innerHTML=`<div class="phead"><button class="back" onclick="chatList()" aria-label="返回私信列表">‹</button>
- <img src="${photo(id,daySeed)}" alt="${m.cn}" style="width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid rgba(255,122,162,.55)">
+ <img loading="lazy" decoding="async" src="${photo(id,daySeed)}" alt="${m.cn}" style="width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid rgba(255,122,162,.55)">
  <div><h2 style="font-size:18px">${m.cn} ${m.icon}</h2><small>好感 ${S.aff[id]}/100${S.aff[id]>=90?" · 感情 "+S.love[id]+"/100":""} · 性格模拟陪聊</small></div></div>
  <div class="panel" style="padding:14px">
- <div class="chat" id="chat">${S.chat[id].length?S.chat[id].map(c=>`<div class="msgrow ${c[0]?"me":""}">${c[0]?"":`<img src="${photo(id,daySeed)}" alt="">`}<div class="bub">${esc(c[1])}</div></div>`).join(""):`<div class="msgrow"><img src="${photo(id,daySeed)}" alt=""><div class="bub">${m.lines[0]}</div></div>`}</div>
+ <div class="chat" id="chat">${S.chat[id].length?S.chat[id].map(c=>`<div class="msgrow ${c[0]?"me":""}">${c[0]?"":`<img loading="lazy" decoding="async" src="${photo(id,daySeed)}" alt="">`}<div class="bub">${esc(c[1])}</div></div>`).join(""):`<div class="msgrow"><img loading="lazy" decoding="async" src="${photo(id,daySeed)}" alt=""><div class="bub">${m.lines[0]}</div></div>`}</div>
  <div class="chatbar"><input id="msg" placeholder="和他说点什么…" maxlength="120" onkeydown="if(event.key==='Enter')sendMsg('${id}')">
  <button onclick="sendMsg('${id}')">发送</button></div></div>`;
  const c=$("#chat");c.scrollTop=c.scrollHeight}
@@ -377,7 +396,7 @@ function ansSong(t){if(t===curSong[0]){S.coins+=50;save();head();toast("🎉 猜
 function fansign(){head();setNav("home");top0();const m=M[Math.floor(Math.random()*7)];
  app.innerHTML=`${phead("签售会","Fansign","排队号 "+Math.floor(Math.random()*90+10)+" · 工作人员开始掐表了")}
  <div class="panel">
- <img class="bigph" src="${rndPhoto(m.id)}" alt="${m.cn}">
+ <img loading="lazy" decoding="async" class="bigph" src="${rndPhoto(m.id)}" alt="${m.cn}">
  <p style="line-height:1.75">${m.cn}${m.left?"（回忆篇）":""}抬头看你：「${m.lines[Math.floor(Math.random()*4)]}」</p>
  <div class="row"><button onclick="gain('${m.id}',3,2);toast('💗 '+ '${m.cn}' +' 好感 +3');fansign()">💗 心动对话（好感+3）</button>
  <button class="ghost" onclick="fansign()">下一位 →</button></div></div>`}
@@ -388,4 +407,10 @@ function quiz(){head();setNav("home");top0();const q=QUIZ[Math.floor(Math.random
  ${q[2].map((o,i)=>`<button onclick="ansQuiz('${o}','${q[1]}')">${"ABC"[i]}. ${o}</button>`).join("")}</div></div>`}
 function ansQuiz(o,a){if(o===a){S.coins+=30;save();head();toast("🎉 答对 +30 金币")}else toast("答案是 "+a+"，下一题");quiz()}
 home();
-</script></body></html>
+</script>
+<footer style="padding:28px 18px 90px;text-align:center;color:#8a7a8a;font-size:13px;line-height:1.8">
+<div><b>星梦Kpop</b> · 粉丝同人站，非官方</div>
+<div><a href="#" onclick="alert('关于：星梦Kpop是粉丝自制站，汇集Kpop资料热点与同人游戏，与艺人及公司无关。');return false">关于我们</a> · <a href="#" onclick="alert('隐私：账号与存档保存在本机浏览器，不收集个人信息；清除浏览器数据会丢失存档。');return false">隐私说明</a> · <a href="#" onclick="alert('内容为粉丝整理，图片版权归原权利人，如有侵权请联系删除。');return false">版权声明</a></div>
+<div>© 2026 星梦Kpop</div></footer>
+<script>window.addEventListener('error',function(e){console.warn('已处理错误',e.message)});document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('img').forEach(function(i){i.onerror=function(){i.style.display='none'}})})</script>
+</body></html>

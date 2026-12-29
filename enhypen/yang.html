@@ -104,7 +104,26 @@ button:disabled{opacity:.4;cursor:default;transform:none}
 .modal{position:fixed;inset:0;z-index:50;background:#060409cc;display:flex;align-items:center;justify-content:center;padding:20px}
 .modal .box{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:26px 22px;max-width:360px;width:100%;text-align:center}
 .modal .big{font-size:42px}.modal h3{margin:8px 0 6px;font-size:20px}.modal p{color:var(--dim);font-size:14px;line-height:1.6;margin:0}
-</style></head><body>
+</style>
+<style id="perf-upgrade">
+/* 流畅度升级：去常驻动画/GPU合成/减少重绘 */
+*,*::before,*::after{animation-iteration-count:1!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+img{content-visibility:auto}
+.card,section,article{content-visibility:auto;contain-intrinsic-size:auto 300px}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+html{scroll-behavior:auto}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeSpeed}
+</style>
+
+<style id="premium">
+body{letter-spacing:.01em}
+.card{border:1px solid rgba(255,92,138,.14);box-shadow:0 10px 30px rgba(120,40,80,.08);border-radius:22px}
+button,.cta{box-shadow:0 6px 18px rgba(255,92,138,.28);font-weight:700}
+h1,h2,h3{letter-spacing:.02em}
+img{border-radius:14px}
+</style>
+</head><body>
 <div class="scene" aria-hidden="true"><svg viewBox="0 0 1440 190" preserveAspectRatio="none"><path fill="#08050f" d="M0 190V150h90v-34h26v34h54V96h14V70h18v26h16v54h70v-40h30v-22h16v22h30v40h86V84h16V54h20v30h16v66h92v-36h28v-20h16v20h28v36h96V92h14V62h20v30h14v58h84v-42h30v-22h16v22h30v42h88V96h16V68h18v28h16v54h72v-34h26v34h64v40z"/></svg></div>
 <div class="top"><a href="../index.html" aria-label="返回同人游戏站">←</a><div><b>羊了个羊</b><span class="en">ENHYPEN · RED MOON CASTLE</span></div><span class="sp"></span><span class="pill" id="topPill"></span></div>
 <div class="wrap" id="app"></div><div class="toast" id="toast"></div><div id="modal"></div>
@@ -187,9 +206,9 @@ const isBlocked=t=>blockedSetCache.has(t.id);let blockedSetCache=new Set();
 function tileHTML(t,blocked){const ty=TYPES[t.type];
  return `<button class="tile ${ty.emoji?"icon":""} ${blocked?"blocked":""}" style="left:${t.x}px;top:${t.y}px;z-index:${t.z}"
   onclick="pick(${t.id})" aria-label="${ty.label}${ty.departed?"（已退团）":""}牌${blocked?"（被压住）":""}">
-  ${ty.emoji||`<img src="${ty.img}" alt="" decoding="async">`}</button>`}
+  ${ty.emoji||`<img loading="lazy" decoding="async" src="${ty.img}" alt="" decoding="async">`}</button>`}
 function trayHTML(){const cells=G.tray.map(t=>{const ty=TYPES[t.type];
-  return `<div class="tile ${ty.emoji?"icon":""}" aria-label="${ty.label}">${ty.emoji||`<img src="${ty.img}" alt="">`}</div>`});
+  return `<div class="tile ${ty.emoji?"icon":""}" aria-label="${ty.label}">${ty.emoji||`<img loading="lazy" decoding="async" src="${ty.img}" alt="">`}</div>`});
  while(cells.length<7)cells.push('<div class="slot"></div>');return cells.join("")}
 function render(){blockedSetCache=blockedSet();
  const left=G.tiles.filter(t=>!t.gone).length,pct=Math.round((G.total-left)/G.total*100);
@@ -252,7 +271,7 @@ function claim(id){const rar=["R","R","SR","SR","SSR"],got=rar.map((r,i)=>[id,i+
  app.innerHTML=`<div class="panel"><div style="text-align:center"><div style="font-size:40px">🃏</div>
   <h2 class="serif">领取成功</h2><p><small>${m.cn}${m.departed?"（已退团）":""}的五张小卡已收入图鉴 · 共 ${S.cards.length} 张</small></p></div>
   <div class="cards">${got.map((c,i)=>`<div class="gcard ${c[2]} reveal" style="animation-delay:${i*90}ms">
-   <img src="../img/${c[0]}-${c[1]}.jpg" alt="${m.cn} ${c[2]}小卡" decoding="async">
+   <img loading="lazy" decoding="async" src="../img/${c[0]}-${c[1]}.jpg" alt="${m.cn} ${c[2]}小卡" decoding="async">
    <div class="meta"><span class="rar">${c[2]}</span> · ${m.cn}${m.departed?' <span class="badge">已退团</span>':""}</div></div>`).join("")}
   </div><div class="row"><button onclick="home()">回主页</button>
   <button class="ghost" onclick="album()">去图鉴看收藏</button></div></div>`;window.scrollTo(0,0)}
@@ -270,4 +289,10 @@ function album(f){VIEW="album";if(f!==undefined)albumFilter=f;renderNav();
     <div class="row"><button onclick="start(1,true)">▶ 去打今日关卡</button></div></div>`}
  </div>`;window.scrollTo(0,0)}
 home();
-</script></body></html>
+</script>
+<footer style="padding:28px 18px 90px;text-align:center;color:#8a7a8a;font-size:13px;line-height:1.8">
+<div><b>星梦Kpop</b> · 粉丝同人站，非官方</div>
+<div><a href="#" onclick="alert('关于：星梦Kpop是粉丝自制站，汇集Kpop资料热点与同人游戏，与艺人及公司无关。');return false">关于我们</a> · <a href="#" onclick="alert('隐私：账号与存档保存在本机浏览器，不收集个人信息；清除浏览器数据会丢失存档。');return false">隐私说明</a> · <a href="#" onclick="alert('内容为粉丝整理，图片版权归原权利人，如有侵权请联系删除。');return false">版权声明</a></div>
+<div>© 2026 星梦Kpop</div></footer>
+<script>window.addEventListener('error',function(e){console.warn('已处理错误',e.message)});document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('img').forEach(function(i){i.onerror=function(){i.style.display='none'}})})</script>
+<nav style="position:fixed;left:0;right:0;bottom:0;background:rgba(20,10,30,.95);display:flex;justify-content:space-around;padding:10px;z-index:99"><a style="color:#fff" href="../index.html#/home">⌂ 首页</a><a style="color:#fff" href="../index.html#/groups">👥 团体</a><a style="color:#ff5c8a" href="yang.html">🎮 羊了个羊</a><a style="color:#fff" href="romance.html">💗 攻略</a><a style="color:#fff" href="dorm.html">🏠 宿舍</a></nav></body></html>
