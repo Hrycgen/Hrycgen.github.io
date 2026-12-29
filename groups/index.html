@@ -1,0 +1,304 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星梦Kpop · 同人游戏</title><style>
+*{box-sizing:border-box}body{margin:0;background:#faf7f8;color:#221428;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding-bottom:78px}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.wrap{max-width:760px;margin:0 auto;padding:14px 16px}
+.top{display:flex;justify-content:space-between;align-items:center}.logo{font-size:22px;font-weight:900}.logo small{display:block;font-size:10px;letter-spacing:2px;color:#c05a8a}
+.back{color:#7a1c5c;text-decoration:none;font-weight:800}
+.cover{position:relative;border-radius:22px;overflow:hidden;color:#fff;padding:24px;min-height:230px;margin:14px 0}
+.cover img{position:absolute;right:0;top:0;height:100%;width:55%;object-fit:cover;object-position:top;mask-image:linear-gradient(90deg,transparent,#000 38%)}
+.cover .in{position:relative;max-width:64%}.cover h1{margin:0 0 6px;font-size:30px}.cover .slogan{letter-spacing:2px;font-size:11px;opacity:.9}.cover p{line-height:1.7;font-size:13.5px;color:#ffe9f3}
+.card{background:#fff;border:1px solid rgba(255,92,138,.14);border-radius:20px;padding:16px;margin:12px 0;box-shadow:0 2px 12px rgba(60,30,50,.06)}
+.card h3{margin:0 0 10px}.note{color:#a583a8;font-size:12.5px;line-height:1.7}
+.acct{background:linear-gradient(135deg,#2a0f3d,#4a1458);color:#fff;border-radius:20px;padding:16px;margin:12px 0}
+.acct b{font-size:17px}.acct .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.pill{background:rgba(255,255,255,.16);border-radius:999px;padding:5px 12px;font-size:12.5px}
+.sec{display:flex;align-items:center;gap:8px;margin:22px 0 12px}.sec h2{margin:0;font-size:19px}.sec .en{color:#e06a9a;font-size:10px;letter-spacing:2px}
+.funcs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.func{border:0;border-radius:18px;padding:18px 14px;text-align:left;color:#fff;cursor:pointer;font:inherit}
+.func b{display:block;font-size:17px;margin-bottom:5px}.func span{font-size:12.5px;opacity:.92;line-height:1.6}
+.members{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:420px){.members{grid-template-columns:1fr 1fr}}
+.mcard{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 10px rgba(60,30,50,.07)}
+.mcard .ph{height:150px;display:grid;place-items:center;font-size:34px;font-weight:900;color:#fff}
+.mcard .ph img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.mcard .in{padding:11px}.mcard b{font-size:15px}.badge{background:#d6336c;color:#fff;border-radius:999px;padding:1px 8px;font-size:11px;margin-left:5px}
+.bar{height:8px;background:#f3e0ec;border-radius:99px;overflow:hidden;margin:7px 0 3px}.bar i{display:block;height:100%;background:linear-gradient(90deg,#ff5c9e,#c05a8a)}
+.mbtns{display:grid;gap:6px;margin-top:9px}.mbtns button,.btn{background:#221428;color:#fff;border:0;border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer;font:inherit}
+.btn.pink{background:#ff5c9e}.btn.ghost{background:#fff;color:#7a1c5c;border:1.5px solid #f0c9dc}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{display:inline-block;background:#ffd6e8;color:#7a1c5c;border-radius:999px;padding:6px 12px;font-size:12.5px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font:inherit}
+.chip.on{background:#221428;color:#fff}
+.reader{position:relative;border-radius:22px;overflow:hidden;background:#1c0b26;color:#fff;min-height:560px}
+.reader .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.reader .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,5,25,.55),transparent 35%,transparent 55%,rgba(20,5,25,.88))}
+.reader .rhead{position:absolute;top:0;left:0;right:0;padding:14px;display:flex;justify-content:space-between;gap:8px;font-size:12.5px}
+.reader .rhead .t{background:rgba(0,0,0,.45);border-radius:12px;padding:7px 10px;line-height:1.6}
+.reader .box{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(24,8,32,.82);border-radius:18px;padding:16px;min-height:150px;cursor:pointer}
+.reader .scene{color:#ffb7d3;font-size:12.5px;font-weight:800;letter-spacing:1px}
+.reader .txt{font-size:16.5px;line-height:1.85;margin-top:7px;min-height:88px}
+.reader .next{text-align:right;color:#ffb7d3;font-size:12px}
+input,select{width:100%;border:1.5px solid #f0c9dc;border-radius:12px;padding:11px 13px;margin:6px 0;font:inherit;background:#fff}
+.msg{border:1px solid #f7e6ef;border-radius:14px;padding:11px;margin:9px 0;background:#fffafc;line-height:1.7}
+.msg.me{background:#ffe3f0;text-align:right}
+.gacha{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px}
+.gcard2{border-radius:16px;overflow:hidden;background:#2a0f3d;color:#fff;text-align:center}
+.gcard2 .ph{height:110px;display:grid;place-items:center;font-size:26px;font-weight:900}
+.gcard2 .ph img{width:100%;height:100%;object-fit:cover;object-position:top}
+.gcard2 div{padding:8px;font-size:12.5px;line-height:1.6}
+.rar-UR{outline:3px solid #ffd166}.rar-SSR{outline:3px solid #ff5c9e}.rar-SR{outline:2px solid #b388ff}.rar-R{outline:1px solid #8a6d8f}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:7px;max-width:430px;margin:0 auto}
+.tile{aspect-ratio:1;border-radius:12px;border:2px solid #f0c9dc;background:#fff;font-size:15px;font-weight:900;cursor:pointer;color:#7a1c5c}
+.tile.lock{opacity:.38}.tile.gone{visibility:hidden}
+.slot{display:flex;gap:6px;justify-content:center;margin:14px 0;min-height:48px}
+.slot span{width:46px;height:46px;border-radius:11px;background:#ffe3f0;display:grid;place-items:center;font-weight:900;color:#7a1c5c}
+canvas#fly{width:100%;border-radius:18px;background:linear-gradient(180deg,#ffe3f0,#e6dcff);display:block;touch-action:none}
+.bottomnav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.97);border-top:1px solid #f3dbe8;display:flex;padding:10px 0 14px;z-index:9}
+.bottomnav a{flex:1;color:#6b4a70;text-decoration:none;font-size:12px;text-align:center;font-weight:700}.bottomnav a.on{color:#d6336c}
+.feed div{padding:9px 0;border-bottom:1px solid #f7e6ef;font-size:13.5px;line-height:1.7}.feed div:last-child{border:0}
+</style></head><body><div class="wrap">
+<div class="top"><div class="logo">星梦Kpop<small>XINGMENG KPOP</small></div><a class="back" href="../index.html#/games">← 游戏专区</a></div>
+<div id="app"><p class="note">加载中…</p></div>
+</div>
+<nav class="bottomnav"><a href="../index.html#/home">首页</a><a href="../index.html#/news">新闻</a><a href="../index.html#/groups">团体</a><a class="on" href="../index.html#/games">游戏</a><a href="../index.html#/my">我的</a></nav>
+<script>
+const G={
+newjeans:{name:'NewJeans',cn:'',female:true,fly:true,fandom:'Bunnies',slogan:'ATTENTION · HYPE BOY',color:['#1b3a6b','#c05a8a'],intro:'清新Y2K兔子洞。闺蜜向与恋爱向双模式，亲密度与好感分开存。',members:[['minji','Minji','金玟池'],['hanni','Hanni','范玉欣'],['danielle','Danielle','牟智慧'],['haerin','Haerin','姜海粼'],['hyein','Hyein','李惠仁']],
+clues:{minji:'蓝眼黑长直，粉丝常用定位是队长',hanni:'粉红长发，越南裔澳洲成员',danielle:'双丸子头是经典造型，主唱',haerin:'安静猫系、话不多，主唱',hyein:'忙内，红长发紫眼造型出圈'},
+songs:[['Attention','出道曲，副歌洗脑'],['Hype Boy','出道EP主打之一'],['Ditto','冬日感大热曲'],['OMG','兔子洞世界观'],['Super Shy','夏日清新主打']],
+links:[['官网','https://newjeans.kr'],['Instagram','https://www.instagram.com/newjeans_official'],['YouTube','https://www.youtube.com/c/NewJeans_official'],['X','https://twitter.com/NewJeans_ADOR'],['TikTok','https://www.tiktok.com/@newjeans_official'],['Weverse','https://weverse.io/newjeansofficial']]},
+aespa:{name:'aespa',female:true,fandom:'MY',slogan:'KWANGYA · æ',color:['#123524','#7a1c5c'],intro:'KWANGYA世界观。闺蜜向与恋爱向双模式，亲密度与好感分开存。',members:[['karina','KARINA','柳智敏'],['giselle','GISELLE','内永枝利'],['winter','WINTER','金玟庭'],['ningning','NINGNING','宁艺卓']],
+clues:{karina:'队长，左眼下泪痣',giselle:'日韩英三语，Rapper',winter:'左颊酒窝，短发造型经典',ningning:'中国成员，主唱高音'},
+songs:[['Black Mamba','出道曲'],['Next Level','翻唱改编大热'],['Savage','迷你一辑主打'],['Drama','正规一辑主打'],['Whiplash','迷你五辑主打']],
+links:[['Instagram','https://www.instagram.com/aespa_official/'],['YouTube','https://www.youtube.com/@aespa'],['X','https://x.com/aespa_official'],['TikTok','https://www.tiktok.com/@aespa_official'],['Weverse','https://weverse.io/aespa']]},
+bts:{name:'BTS',cn:'防弹少年团',fandom:'ARMY',slogan:'MAGIC SHOP · 紫色',color:['#2a0f4d','#7b2d8b'],intro:'紫色Magic Shop。好感90恋爱，感情99求婚结婚生子，完整人生线。',members:[['rm','RM','金南俊'],['jin','Jin','金硕珍'],['suga','SUGA','闵玧其'],['jhope','j-hope','郑号锡'],['jimin','Jimin','朴智旻'],['v','V','金泰亨'],['jungkook','Jung Kook','田柾国']],
+clues:{rm:'队长，Rapper，爱读书看展',jin:'大哥，主唱/门面，Worldwide Handsome',suga:'制作人，冷淡话少',jhope:'主舞，阳光希望担当',jimin:'现代舞出身，细腻主舞',v:'低音炮，爱摄影，主唱/门面',jungkook:'忙内全能，有纹身'},
+songs:[['Dynamite','英文单曲全球大热'],['Butter','夏日英文单曲'],['Boy With Luv','与Halsey合作'],['Spring Day','长青抒情曲'],['Blood Sweat & Tears','花样年华时期主打']],
+links:[['官网','https://ibighit.com/bts'],['Instagram','https://www.instagram.com/bts.bighitofficial/'],['YouTube','https://www.youtube.com/user/BANGTANTV'],['X','https://x.com/bts_bighit'],['TikTok','https://www.tiktok.com/@bts_official_bighit'],['Weverse','https://weverse.io/bts/highlight']]},
+riize:{name:'RIIZE',fandom:'BRIIZE',slogan:'RISE & REALIZE',color:['#0f4d5c','#e06a9a'],intro:'清新青春。好感90恋爱，感情99求婚结婚生子。现6人。',members:[['shotaro','Shotaro','大崎将太郎'],['eunseok','Eunseok','宋银硕'],['sungchan','Sungchan','郑成灿'],['wonbin','Wonbin','朴元彬'],['sohee','Sohee','李炤熙'],['anton','Anton','李灿荣']],
+clues:{shotaro:'日本成员，主舞',eunseok:'安静冷幽默，粉丝常用定位门面',sungchan:'Rapper，高个子',wonbin:'会弹吉他，粉丝常用定位门面',sohee:'高音主唱，元气',anton:'忙内，大提琴，游泳选手出身'},
+songs:[['Get A Guitar','出道曲'],['Love 119','冬日抒情曲'],['Talk Saxy','迷你一辑收录'],['Boom Boom Bass','迷你一辑主打'],['Impossible','迷你一辑先行曲']],
+links:[['官网','https://www.riizeofficial.com'],['Instagram','https://www.instagram.com/riize_official'],['YouTube','https://youtube.com/@RIIZE_official'],['X','https://twitter.com/riize_official'],['TikTok','https://www.tiktok.com/@riize_official'],['Weverse','https://weverse.io/riize/']]},
+exo:{name:'EXO',fandom:'EXO-L',slogan:'WE ARE ONE',color:['#101828','#8b1e3f'],intro:'超能力WE ARE ONE。现9人加退团三人（末尾标注），路线全部可玩。好感90恋爱，99结婚生子。',members:[['xiumin','Xiumin','金珉锡'],['suho','Suho','金俊勉'],['lay','Lay','张艺兴'],['baekhyun','Baekhyun','边伯贤'],['chen','Chen','金钟大'],['chanyeol','Chanyeol','朴灿烈'],['do','D.O.','都暻秀'],['kai','Kai','金钟仁'],['sehun','Sehun','吴世勋'],['kris','Kris','吴亦凡',1],['luhan','Luhan','鹿晗',1],['tao','Tao','黄子韬',1]],
+clues:{xiumin:'大哥，童颜',suho:'总队长，守护担当',lay:'中国成员，治愈担当',baekhyun:'主唱，综艺感强',chen:'主唱，OST王子',chanyeol:'Rapper，会多种乐器',do:'主唱，也是演员、爱做饭',kai:'主舞，舞台表现力强',sehun:'忙内，Rapper',kris:'前EXO-M队长/主Rapper【已退团】',luhan:'前EXO-M主唱/门面【已退团】',tao:'前EXO-M Rapper，武术担当【已退团】'},
+songs:[['Growl','咆哮，2013年大热'],['Love Shot','正规五辑主打'],['Call Me Baby','正规二辑主打'],['Ko Ko Bop','夏日雷鬼风'],['Tempo','无伴奏和声段落出名']],
+links:[['日本官网','https://exo-jp.net/news/'],['Instagram','https://www.instagram.com/weareone.exo/'],['YouTube','https://www.youtube.com/weareoneEXO'],['X','https://twitter.com/weareoneEXO'],['TikTok','https://www.tiktok.com/@weareone.exo_official'],['Weverse','https://weverse.io/exo/']]},
+nctwish:{name:'NCT WISH',fandom:'NCTzen WISH',slogan:'WISH FOR OUR WISH',color:['#14532d','#0ea5a4'],intro:'清新愿望。好感90恋爱，感情99求婚结婚生子。',members:[['sion','Sion','吴是温'],['riku','Riku','前田陆'],['yushi','Yushi','得能勇志'],['jaehee','Jaehee','金栽禧'],['ryo','Ryo','广濑辽'],['sakuya','Sakuya','藤永咲哉']],
+clues:{sion:'队长，韩国成员',riku:'主舞/副唱，哥哥线、猫系，日本成员',yushi:'主唱，日本成员，安静',jaehee:'主唱，韩国成员、高音稳',ryo:'主舞/副唱，忙内线、元气，日本成员',sakuya:'最年少，Rapper，日本成员'},
+songs:[['WISH','出道曲'],['Songbird','迷你一辑主打'],['Steady','迷你一辑后续曲'],['poppop','迷你二辑主打'],['Dunk Shot','清新运动风收录曲']],
+links:[['日本官网','https://nct-jp.net/index.php'],['Instagram','https://www.instagram.com/nctwish_official/'],['YouTube','https://www.youtube.com/@NCTWISH'],['X','https://twitter.com/nctwishofficial'],['Weverse','https://weverse.io/nctwish/highlight']]}
+};
+const NUM={single:100,ten:900,rates:[['UR',3],['SSR',12],['SR',30],['R',55]],pity:80,dust:{R:5,SR:20,SSR:80,UR:300}};
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const me=()=>localStorage.getItem('xmk_session')||'';
+const isDev=()=>localStorage.getItem('xmk_dev')==='1';
+function wallet(){const k='xmk_wallet_'+(me()||'guest');let w=JSON.parse(localStorage.getItem(k)||'{"coins":1000,"dust":0}');return{get coins(){return isDev()?Infinity:w.coins},get dust(){return w.dust},add(n){w.coins+=n;localStorage.setItem(k,JSON.stringify(w))},addDust(n){w.dust+=n;localStorage.setItem(k,JSON.stringify(w))},spend(n){if(isDev())return true;if(w.coins<n)return false;w.coins-=n;localStorage.setItem(k,JSON.stringify(w));return true}}}
+const saveKey=s=>'xmk_save_'+s;
+function loadSave(s){try{return JSON.parse(localStorage.getItem(saveKey(s))||'{}')}catch(e){return{}}}
+function putSave(s,v){localStorage.setItem(saveKey(s),JSON.stringify(v))}
+let slug='newjeans',cfg=G.newjeans,data=null,view={name:'home'};
+function img(m,i){return `img/${slug}/${m}-${i%8}.jpg`}
+function ph(m,i,h){return `<div class="ph" style="background:linear-gradient(135deg,${cfg.color[0]},${cfg.color[1]})"><img src="${img(m,i)}" alt="" onerror="this.remove()"></div>`}
+function memberByName(n){if(!n)return null;const s=n.toLowerCase();return cfg.members.find(m=>s.includes(m[0])||s.includes(m[1].toLowerCase())||n.includes(m[2]))||null}
+function affOf(m){const sv=loadSave(slug);const mode=sv.mode||'friendship';const key=cfg.female?mode+'_'+m[0]:m[0];return (sv.aff&&sv.aff[key])||0}
+function route(){const h=location.hash.replace(/^#\/?/,'').split('/');if(h[0]==='group'&&G[h[1]]){slug=h[1];cfg=G[slug];view={name:h[2]||'home',arg:h[3],arg2:h[4]}}else{view={name:'home'}}
+ document.title='星梦Kpop · '+cfg.name;render()}
+async function ensureData(){if(data&&data._slug===slug)return data;const r=await fetch('data/'+slug+'.json');data=await r.json();data._slug=slug;return data}
+function acctCard(){const w=wallet();return `<div class="acct"><b>${me()?esc(me()):'未登录'}${isDev()?' 👑开发者无限':''}</b><div class="row"><span class="pill">金币 ${isDev()?'∞':w.coins}</span><span class="pill">星尘 ${w.dust}</span><span class="pill">统一账号 · 与所有游戏共用</span>${me()?'':'<a class="pill" style="color:#fff" href="../index.html#/my">去登录/注册</a>'}</div></div>`}
+function render(){const app=document.getElementById('app');
+ if(view.name==='story')return renderStory(app);
+ if(view.name==='gacha')return renderGacha(app);
+ if(view.name==='chat')return renderChat(app);
+ if(view.name==='games')return renderGames(app);
+ if(view.name==='yang')return renderYang(app);
+ if(view.name==='guess')return renderGuess(app);
+ if(view.name==='fly')return renderFly(app);
+ renderHome(app)}
+function renderHome(app){const sv=loadSave(slug);const mode=sv.mode||'friendship';
+ app.innerHTML=`
+ <div class="cover" style="background:linear-gradient(120deg,${cfg.color[0]},${cfg.color[1]})"><img src="${img(cfg.members[0][0],0)}" alt="" onerror="this.remove()"><div class="in"><div class="slogan">${cfg.slogan}</div><h1>${cfg.name}${cfg.cn?' '+cfg.cn:''}</h1><p>${cfg.intro}</p><p>粉丝名 ${cfg.fandom} · 同人虚构</p></div></div>
+ ${acctCard()}
+ <div class="sec"><h2>信息区</h2><span class="en">INFO</span></div>
+ <div class="card"><h3>官方账号</h3><div class="chips">${cfg.links.map(l=>`<a class="chip" target="_blank" rel="noopener" href="${l[1]}">${l[0]} ↗</a>`).join('')}</div>
+ <div class="feed" style="margin-top:8px">${cfg.members.slice(0,3).map((m,i)=>`<div><b>${m[1]} ${m[2]}</b>${m[3]?' <span class="badge">已退团</span>':''} · ${cfg.clues[m[0]]}</div>`).join('')}</div></div>
+ <div class="sec"><h2>游戏区</h2><span class="en">GAME</span></div>
+ ${cfg.female?`<div class="card"><h3>模式切换</h3><div class="chips"><button class="chip ${mode==='friendship'?'on':''}" onclick="setMode('friendship')">闺蜜向</button><button class="chip ${mode==='romance'?'on':''}" onclick="setMode('romance')">恋爱向</button></div><p class="note">两种模式存档与${mode==='friendship'?'亲密度':'好感'}分开。女团无结婚生子。</p></div>`:''}
+ <div class="funcs">
+  <button class="func" style="background:linear-gradient(135deg,#7a1c5c,#ff5c9e)" onclick="go('story')"><b>共通线 · 个人线</b><span>视觉小说剧情，点一下下一页，续玩上次进度</span></button>
+  <button class="func" style="background:linear-gradient(135deg,#2a0f3d,#6d28a8)" onclick="go('chat')"><b>AI 私信</b><span>本地模拟陪聊，同步${cfg.female?(mode==='friendship'?'亲密度':'好感'):'好感'}</span></button>
+  <button class="func" style="background:linear-gradient(135deg,#8b1e3f,#e06a9a)" onclick="go('gacha')"><b>抽小卡 · 图鉴</b><span>单抽100 / 十连900，UR保底80抽</span></button>
+  <button class="func" style="background:linear-gradient(135deg,#0f4d5c,#0ea5a4)" onclick="go('games')"><b>小游戏合集</b><span>羊了个羊 · 猜歌 · 猜成员${cfg.fly?' · 飞行游戏':''}</span></button>
+ </div>
+ <div class="sec"><h2>成员</h2><span class="en">MEMBERS</span></div>
+ <div class="members">${cfg.members.map((m,i)=>{const a=affOf(m);return `<div class="mcard">${ph(m[0],0)}<div class="in"><b>${m[1]} ${m[2]}</b>${m[3]?'<span class="badge">已退团</span>':''}<div class="note">${cfg.clues[m[0]]}</div><div class="bar"><i style="width:${Math.min(100,a)}%"></i></div><div class="note">${cfg.female?(mode==='friendship'?'亲密度':'好感'):'好感'} ${a}/100${cfg.female?'':(a>=99?' · 已结婚生子':a>=90?' · 恋爱中':'')}</div><div class="mbtns"><button onclick="go('story',${i+1})">个人线</button><button onclick="go('chat','${m[0]}')">私信</button><button onclick="go('gacha')">抽卡</button></div></div></div>`}).join('')}</div>
+ <p class="note" style="margin-top:14px">本站为粉丝同人作品，与所属公司官方无关。剧情为同人虚构。</p>`}
+window.go=(v,a)=>{location.hash='/group/'+slug+'/'+v+(a!==undefined?'/'+a:'')};
+window.setMode=m=>{const sv=loadSave(slug);sv.mode=m;putSave(slug,sv);render()};
+/* 剧情阅读器 */
+let R={ch:0,sc:0,pg:0,pages:[]};
+function splitPages(text){const parts=text.match(/[^。！？…]+[。！？…]?[」”]?/g)||[text];const pages=[];let cur='';
+ for(const p of parts){if((cur+p).length>52&&cur){pages.push(cur);cur=p}else cur+=p}if(cur)pages.push(cur);return pages.length?pages:[text]}
+async function renderStory(app){app.innerHTML='<p class="note">剧情加载中…</p>';await ensureData();
+ const sv=loadSave(slug);const mode=sv.mode||'friendship';
+ let ch=view.arg!==undefined?+view.arg:(sv.ch||0);if(!(ch>=0&&ch<data.chapters.length))ch=0;
+ if(R.ch!==ch||R.slug!==slug){R={ch,sc:(sv.ch===ch?sv.sc||0:0),pg:0,slug}}
+ const chap=data.chapters[R.ch];if(R.sc>=chap.scenes.length)R.sc=chap.scenes.length-1;
+ const scene=chap.scenes[R.sc];
+ let text=scene.text||'';if(cfg.female&&scene.modes&&scene.modes[mode])text+=scene.modes[mode];
+ R.pages=splitPages(text);if(R.pg>=R.pages.length)R.pg=R.pages.length-1;
+ const m=memberByName(chap.member)||cfg.members[R.sc%cfg.members.length];
+ const sceneName=String(scene.scene||scene.title||'').split('·')[0].trim();
+ const stage=scene.stage?`${scene.stage.label||''}${scene.stage.affection?' · 好感'+scene.stage.affection:''}`:'';
+ app.innerHTML=`<div class="sec"><h2>${cfg.name} 剧情</h2><span class="en">STORY</span></div>
+ ${cfg.female?`<div class="chips" style="margin-bottom:10px"><button class="chip ${mode==='friendship'?'on':''}" onclick="setMode('friendship')">闺蜜向</button><button class="chip ${mode==='romance'?'on':''}" onclick="setMode('romance')">恋爱向</button></div>`:''}
+ <div class="chips" style="margin-bottom:12px">${data.chapters.map((c,i)=>`<button class="chip ${i===R.ch?'on':''}" onclick="pickChapter(${i})">${esc(c.title)}${c.retired?'【已退团】':''}</button>`).join('')}</div>
+ <div class="reader"><img class="bg" src="${img(m[0],R.sc)}" alt="" onerror="this.remove()"><div class="shade"></div>
+ <div class="rhead"><div class="t"><b>${esc(chap.title)}</b><br>${esc(sceneName)}${stage?' · '+esc(stage):''}</div><div class="t">${R.sc+1}/${chap.scenes.length} 幕 · ${R.pg+1}/${R.pages.length} 页</div></div>
+ <div class="box" onclick="nextPage()"><div class="scene">${esc(sceneName)}${scene.appearance?' · '+esc(scene.appearance):''}</div><div class="txt">${esc(R.pages[R.pg])}</div><div class="next">点一下继续 ▾</div></div></div>
+ <div class="chips" style="margin-top:12px"><button class="chip" onclick="prevScene()">上一幕</button><button class="chip" onclick="nextScene()">下一幕</button><button class="chip" onclick="go('home')">回团主页</button></div>
+ <p class="note">进度自动保存，下次打开续玩。${cfg.female?'双模式结尾不同，存档分开。':'好感90恋爱，感情99求婚结婚生子。'}</p>`;
+ sv.ch=R.ch;sv.sc=R.sc;putSave(slug,sv)}
+window.pickChapter=i=>{const sv=loadSave(slug);sv.ch=i;sv.sc=0;putSave(slug,sv);R={ch:i,sc:0,pg:0,slug};location.hash='/group/'+slug+'/story/'+i;render()};
+window.nextPage=()=>{if(R.pg<R.pages.length-1){R.pg++;render()}else nextScene()};
+window.nextScene=()=>{const chap=data.chapters[R.ch];if(R.sc<chap.scenes.length-1){R.sc++;R.pg=0;gainAff(chap)}else if(R.ch<data.chapters.length-1){R.ch++;R.sc=0;R.pg=0}else{alert('本章读完啦，去抽卡或私信吧')}render()};
+window.prevScene=()=>{if(R.sc>0){R.sc--;R.pg=0;render()}};
+function gainAff(chap){const m=memberByName(chap.member);if(!m)return;const sv=loadSave(slug);sv.aff=sv.aff||{};const mode=sv.mode||'friendship';const key=cfg.female?mode+'_'+m[0]:m[0];
+ const scene=chap.scenes[R.sc];let target=scene&&scene.stage?scene.stage.affection:null;
+ if(target===null||target===undefined)target=Math.min(100,Math.round((R.sc+1)/chap.scenes.length*100));
+ sv.aff[key]=Math.max(sv.aff[key]||0,target);putSave(slug,sv)}
+/* 抽卡 */
+function renderGacha(app){const sv=loadSave(slug);const w=wallet();const coll=sv.cards||[];
+ app.innerHTML=`<div class="sec"><h2>${cfg.name} 抽小卡</h2><span class="en">GACHA</span></div>${acctCard()}
+ <div class="card"><h3>卡池公示</h3><p class="note">单抽 ${NUM.single} 金币 · 十连 ${NUM.ten} 金币（至少1张SR+，十连内不重复）<br>概率 R 55% / SR 30% / SSR 12% / UR 3% · UR硬保底 ${NUM.pity} 抽（本团已抽 ${sv.pity||0}/${NUM.pity}，不清零不跨团）<br>重复卡自动转星尘 R5/SR20/SSR80/UR300。星尘兑换即将开放，先累计。</p>
+ <button class="btn pink" onclick="draw(1)">单抽 100</button> <button class="btn" onclick="draw(10)">十连 900</button> <button class="btn ghost" onclick="go('home')">回团主页</button>
+ <div id="drawout" style="margin-top:14px"></div></div>
+ <div class="card"><h3>图鉴（${coll.length} 张）</h3><div class="gacha">${coll.map(c=>cardHtml(c)).join('')||'<p class="note">还没有小卡，抽一张吧。</p>'}</div></div>`}
+function cardHtml(c){const m=cfg.members.find(x=>x[0]===c.m)||cfg.members[0];return `<div class="gcard2 rar-${c.r}">${ph(m[0],c.i||0)}<div><b>${c.r}</b><br>${m[1]} ${m[2]}${m[3]?'<br>【已退团】':''}</div></div>`}
+window.draw=n=>{const w=wallet();const cost=n===1?NUM.single:NUM.ten;if(!w.spend(cost)){alert('金币不够，去玩小游戏/读剧情赚金币');return}
+ const sv=loadSave(slug);sv.cards=sv.cards||[];sv.pity=sv.pity||0;const out=[];const seen=new Set();
+ for(let k=0;k<n;k++){sv.pity++;let r;const roll=Math.random()*100;
+  if(sv.pity>=NUM.pity)r='UR';else if(roll<3)r='UR';else if(roll<15)r='SSR';else if(roll<45)r='SR';else r='R';
+  if(n===10&&k===n-1&&!out.some(c=>c.r!=='R')&&r==='R')r='SR';
+  let m,tries=0;do{m=cfg.members[Math.floor(Math.random()*cfg.members.length)];tries++}while(seen.has(m[0]+r)&&tries<30);
+  seen.add(m[0]+r);if(r==='UR')sv.pity=0;
+  const card={m:m[0],r,i:Math.floor(Math.random()*8)};
+  if(sv.cards.some(c=>c.m===card.m&&c.r===card.r)){card.dust=NUM.dust[r];w.addDust(card.dust)}else sv.cards.push(card);
+  out.push(card)}
+ putSave(slug,sv);
+ document.getElementById('drawout').innerHTML=`<div class="gacha">${out.map(c=>cardHtml(c)+(c.dust?`<p class="note">重复转星尘 +${c.dust}</p>`:'')).join('')}</div><p class="note">保底进度 ${sv.pity}/${NUM.pity} · 金币 ${isDev()?'∞':wallet().coins}</p>`};
+/* AI私信（本地模拟） */
+const REPLIES=['今天练习结束啦，看到你的消息心情变好。','你吃了吗？别光顾着追星，照顾好自己。','下次舞台要来看哦，我会找你的应援牌。','哈哈你这个说法好可爱。','最近在准备新东西，先保密，期待一下。','累的时候听听我们的歌，我陪你。'];
+function renderChat(app){const cur=view.arg&&cfg.members.some(m=>m[0]===view.arg)?view.arg:cfg.members[0][0];
+ const sv=loadSave(slug);const log=(sv.chat&&sv.chat[cur])||[];const m=cfg.members.find(x=>x[0]===cur);
+ app.innerHTML=`<div class="sec"><h2>${cfg.name} AI 私信</h2><span class="en">CHAT</span></div>
+ <p class="note">本地模拟陪聊（静态站无服务器AI），回复为预设性格模拟，同步${cfg.female?'亲密度/好感':'好感'}。</p>
+ <div class="chips">${cfg.members.map(x=>`<button class="chip ${x[0]===cur?'on':''}" onclick="go('chat','${x[0]}')">${x[1]}${x[3]?'【已退团】':''}</button>`).join('')}</div>
+ <div class="card"><h3>${m[1]} ${m[2]}</h3><div id="chatlog">${log.map(x=>`<div class="msg ${x.me?'me':''}">${esc(x.t)}</div>`).join('')||'<p class="note">打个招呼吧。</p>'}</div>
+ <input id="chatin" placeholder="发消息给 ${m[1]}…"><button class="btn pink" onclick="sendMsg('${cur}')">发送</button> <button class="btn ghost" onclick="go('home')">回团主页</button></div>`}
+window.sendMsg=cur=>{const inp=document.getElementById('chatin');const t=inp.value.trim();if(!t)return;const sv=loadSave(slug);sv.chat=sv.chat||{};sv.chat[cur]=sv.chat[cur]||[];
+ sv.chat[cur].push({me:1,t});sv.chat[cur].push({t:REPLIES[Math.floor(Math.random()*REPLIES.length)]});
+ sv.aff=sv.aff||{};const mode=sv.mode||'friendship';const key=cfg.female?mode+'_'+cur:cur;sv.aff[key]=Math.min(100,(sv.aff[key]||0)+1);
+ putSave(slug,sv);render()};
+/* 小游戏合集 */
+function renderGames(app){app.innerHTML=`<div class="sec"><h2>${cfg.name} 小游戏</h2><span class="en">MINI GAMES</span></div>
+ <div class="funcs">
+ <button class="func" style="background:linear-gradient(135deg,#14532d,#22a06b)" onclick="go('yang')"><b>羊了个羊</b><span>三消叠牌，过关领五张小卡（全站每日一团）</span></button>
+ <button class="func" style="background:linear-gradient(135deg,#7a1c5c,#ff5c9e)" onclick="go('guess','song')"><b>猜歌</b><span>听线索猜歌名，每题20金币</span></button>
+ <button class="func" style="background:linear-gradient(135deg,#2a0f3d,#6d28a8)" onclick="go('guess','member')"><b>猜成员</b><span>看图猜人，选项真打乱，每题15金币</span></button>
+ ${cfg.fly?`<button class="func" style="background:linear-gradient(135deg,#1b3a6b,#38b6d3)" onclick="go('fly')"><b>飞行游戏</b><span>点击跳跃穿CD障碍，适中偏难</span></button>`:''}
+ </div><p style="margin-top:14px"><button class="btn ghost" onclick="go('home')">回团主页</button></p>`}
+/* 羊了个羊简化版 */
+let Y=null;
+function renderYang(app){const kinds=cfg.members.map(m=>m[1].slice(0,2));let deck=[];
+ for(let r=0;r<6;r++)kinds.forEach(k=>deck.push(k));deck=shuffle(deck).slice(0,36);
+ Y={deck,slot:[],gone:new Set()};
+ app.innerHTML=`<div class="sec"><h2>${cfg.name} 羊了个羊</h2><span class="en">DAILY</span></div>
+ <p class="note">点牌进槽，槽满7张失败；三张相同自动消除。每日0点刷新，全站每日只领一团五卡（R/R/SR/SR/SSR）。</p>
+ <div class="slot" id="yslot"></div><div class="tiles" id="ytiles"></div>
+ <p id="ymsg" class="note"></p><button class="btn pink" onclick="render()">重开一局</button> <button class="btn ghost" onclick="go('games')">回小游戏</button>`;
+ drawYang()}
+function drawYang(){document.getElementById('yslot').innerHTML=Y.slot.map(k=>`<span>${esc(k)}</span>`).join('');
+ document.getElementById('ytiles').innerHTML=Y.deck.map((k,i)=>{const locked=i>=12&&!Y.gone.has(i-12)&&!Y.gone.has(i-6);
+  return `<button class="tile ${Y.gone.has(i)?'gone':locked?'lock':''}" ${locked||Y.gone.has(i)?'disabled':''} onclick="pickTile(${i})">${esc(k)}</button>`}).join('')}
+window.pickTile=i=>{Y.gone.add(i);Y.slot.push(Y.deck[i]);
+ const cnt={};Y.slot.forEach(k=>cnt[k]=(cnt[k]||0)+1);
+ for(const k in cnt)if(cnt[k]>=3){let rm=3;Y.slot=Y.slot.filter(x=>!(x===k&&rm-->0))}
+ drawYang();
+ if(Y.gone.size>=Y.deck.length){const today=new Date().toDateString();const claimed=localStorage.getItem('xmk_yang_claim');
+  if(claimed===today){document.getElementById('ymsg').textContent='过关！今天已在其他团领过五卡，本局只计分。'}
+  else{localStorage.setItem('xmk_yang_claim',today);const sv=loadSave(slug);sv.cards=sv.cards||[];
+   ['R','R','SR','SR','SSR'].forEach(r=>{const m=cfg.members[Math.floor(Math.random()*cfg.members.length)];if(!sv.cards.some(c=>c.m===m[0]&&c.r===r))sv.cards.push({m:m[0],r,i:Math.floor(Math.random()*8)})});
+   putSave(slug,sv);wallet().add(120);document.getElementById('ymsg').textContent='过关！五张小卡已入图鉴，+120金币。'}}
+ else if(Y.slot.length>=7)document.getElementById('ymsg').textContent='槽满了，失败。点重开再来。'};
+/* 猜歌/猜成员（选项真打乱，干扰项随机抽） */
+let Q=null;
+function renderGuess(app){const type=view.arg==='member'?'member':'song';Q={type,score:0,n:0};nextQ(app)}
+function nextQ(app){app=app||document.getElementById('app');Q.n++;
+ if(Q.type==='song'){const q=cfg.songs[Math.floor(Math.random()*cfg.songs.length)];
+  const opts=shuffle([q[0],...shuffle(cfg.songs.filter(s=>s[0]!==q[0])).slice(0,3).map(s=>s[0])]);
+  app.innerHTML=`<div class="sec"><h2>${cfg.name} 猜歌</h2><span class="en">QUIZ</span></div><div class="card"><h3>听30秒官方试听猜歌名</h3><audio id="preview" controls style="width:100%"></audio><p class="note" id="pvmsg">试听加载中（iTunes官方preview，运行时现查）…线索：${q[1]}</p>
+  <div class="chips">${opts.map(o=>`<button class="chip" onclick="answerQ('${esc(o)}','${esc(q[0])}',20)">${esc(o)}</button>`).join('')}</div>
+  <p class="note">第${Q.n}题 · 得分 ${Q.score} · 答对+20金币</p><button class="btn ghost" onclick="go('games')">回小游戏</button></div>`;loadPreview(q[0])}
+ else{const m=cfg.members[Math.floor(Math.random()*cfg.members.length)];
+  const opts=shuffle([m,...shuffle(cfg.members.filter(x=>x[0]!==m[0])).slice(0,3)]);
+  app.innerHTML=`<div class="sec"><h2>${cfg.name} 猜成员</h2><span class="en">QUIZ</span></div><div class="card">
+  <div style="max-width:260px;margin:0 auto">${ph(m[0],Math.floor(Math.random()*8))}</div>
+  <p class="note">线索：${cfg.clues[m[0]]}</p>
+  <div class="chips">${opts.map(o=>`<button class="chip" onclick="answerQ('${o[0]}','${m[0]}',15)">${o[1]} ${o[2]}${o[3]?'【已退团】':''}</button>`).join('')}</div>
+  <p class="note">第${Q.n}题 · 得分 ${Q.score} · 答对+15金币</p><button class="btn ghost" onclick="go('games')">回小游戏</button></div>`}}
+async function loadPreview(title){const termMap={'FIRE':'Burning Up (FIRE)'};const term=termMap[title]||title;
+ const bad=/japanese|live|remix|instrumental/i;
+ for(const store of ['US','JP']){try{const r=await fetch('https://itunes.apple.com/search?media=music&entity=song&limit=25&country='+store+'&term='+encodeURIComponent(cfg.name+' '+term));
+  const d=await r.json();const res=(d.results||[]).filter(x=>x.previewUrl&&!bad.test(x.trackName||''));
+  const exact=res.find(x=>(x.trackName||'').toLowerCase()===term.toLowerCase())||res.find(x=>(x.trackName||'').toLowerCase().includes(term.toLowerCase()))||res[0];
+  if(exact){const a=document.getElementById('preview');if(a)a.src=exact.previewUrl;const m=document.getElementById('pvmsg');if(m)m.textContent='iTunes官方30秒试听已加载，点播放后猜歌名。';return}}catch(e){}}
+ const m=document.getElementById('pvmsg');if(m)m.textContent='试听没加载出来，看线索猜吧。'}
+window.answerQ=(o,a,coin)=>{if(o===a){Q.score++;wallet().add(coin);alert('答对！+'+coin+'金币')}else alert('不对哦，继续下一题');nextQ()};
+/* NewJeans飞行（参数表定版：点击跳非长按） */
+function renderFly(app){app.innerHTML=`<div class="sec"><h2>NewJeans 飞行游戏</h2><span class="en">FLY</span></div>
+ <p class="note">点一下跳一下（不是长按），穿过CD通道得分。速度随分数加快，通道收窄，适中偏难。选角：</p>
+ <div class="chips">${cfg.members.map((m,i)=>`<button class="chip ${i===0?'on':''}" onclick="flyPick(${i},this)">${m[1]}</button>`).join('')}</div>
+ <canvas id="fly" width="390" height="520" style="margin-top:12px"></canvas>
+ <p class="note" id="flymsg">点画面开始</p><button class="btn ghost" onclick="go('games')">回小游戏</button>`;
+ startFly(0)}
+let flySel=0,flyRAF=null;
+window.flyPick=(i,el)=>{flySel=i;document.querySelectorAll('.chip').forEach(c=>c.classList.remove('on'));el.classList.add('on');startFly(i)};
+function startFly(sel){const cv=document.getElementById('fly');if(!cv)return;const ctx=cv.getContext('2d');
+ const W=cv.width,H=cv.height,s=H/700;const colors=['#3b82f6','#ec4899','#eab308','#22c55e','#a855f7'];
+ let y=H/2,vy=0,score=0,started=false,dead=false,deadAt=0,lastTap=0,obs=[],last=performance.now(),acc=0;
+ const spawn=()=>{const gap=Math.max(140,170-score)*s;const prev=obs.length?obs[obs.length-1].cy:H/2;
+  let cy=gap/2+30+Math.random()*(H-gap-60);cy=Math.max(prev-150*s,Math.min(prev+150*s,cy));
+  obs.push({x:W+40,cy,gap,passed:false})};spawn();
+ function tap(e){e.preventDefault();const now=performance.now();if(now-lastTap<90)return;lastTap=now;
+  if(dead){if(now-deadAt>600)startFly(sel);return}
+  started=true;vy=-560*s;document.getElementById('flymsg').textContent='得分 '+score}
+ cv.onpointerdown=tap;
+ function frame(now){if(!document.getElementById('fly'))return;let dt=Math.min(33,now-last);last=now;acc+=dt;
+  const step=1000/120;
+  while(acc>=step){acc-=step;const d=step/1000;
+   if(started&&!dead){vy=Math.min(780*s,vy+2000*s*d);y+=vy*d;if(y<21*s){y=21*s;vy=Math.max(vy,0)}
+    const speed=Math.min(265,185+2.2*score)*s,spacing=Math.max(220,252-1.1*score)*s;
+    obs.forEach(o=>o.x-=speed*d);
+    if(obs.length&&obs[obs.length-1].x<W-spacing)spawn();
+    obs=obs.filter(o=>o.x>-80);
+    const px=90,r=21*s;
+    for(const o of obs){if(!o.passed&&o.x+29*s<px){o.passed=true;score++;document.getElementById('flymsg').textContent='得分 '+score}
+     const inX=px+r-4>o.x+6*s&&px-r+4<o.x+58*s-6*s;
+     const inGap=y-r+4>o.cy-o.gap/2&&y+r-4<o.cy+o.gap/2;
+     if(inX&&!inGap){dead=true;deadAt=performance.now();
+      const coin=Math.min(80,Math.floor(score/10)*10);if(coin)wallet().add(coin);
+      document.getElementById('flymsg').textContent=`结束！得分 ${score}${coin?'，+'+coin+'金币':''}。等一下点画面重开`}}
+    if(y>H-r){dead=true;deadAt=performance.now();document.getElementById('flymsg').textContent='落地结束，得分 '+score+'。点画面重开'}}}
+  ctx.clearRect(0,0,W,H);
+  obs.forEach(o=>{ctx.fillStyle='#221428';ctx.beginPath();ctx.arc(o.x+29*s,o.cy-o.gap/2-29*s,29*s,0,7);ctx.arc(o.x+29*s,o.cy+o.gap/2+29*s,29*s,0,7);ctx.fill();
+   ctx.fillStyle='#ffd6e8';ctx.beginPath();ctx.arc(o.x+29*s,o.cy-o.gap/2-29*s,10*s,0,7);ctx.arc(o.x+29*s,o.cy+o.gap/2+29*s,10*s,0,7);ctx.fill()});
+  ctx.save();ctx.translate(90,y);ctx.rotate(Math.max(-.5,Math.min(.6,vy/900)));
+  ctx.fillStyle=colors[sel];ctx.beginPath();ctx.arc(0,0,26*s,0,7);ctx.fill();
+  ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(8*s,-6*s,5*s,0,7);ctx.fill();
+  ctx.fillStyle='#221428';ctx.beginPath();ctx.arc(9*s,-6*s,2.5*s,0,7);ctx.fill();
+  ctx.fillStyle='rgba(255,182,213,.9)';ctx.beginPath();ctx.arc(14*s,4*s,5*s,0,7);ctx.fill();
+  ctx.restore();
+  ctx.fillStyle='#7a1c5c';ctx.font='bold 20px system-ui';ctx.fillText(score,16,30);
+  flyRAF=requestAnimationFrame(frame)}
+ if(flyRAF)cancelAnimationFrame(flyRAF);flyRAF=requestAnimationFrame(frame)}
+window.addEventListener('hashchange',route);route();
+</script></body></html>
