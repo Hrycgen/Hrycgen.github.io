@@ -47,7 +47,8 @@ img{border-radius:14px}
 </style>
 </head><body><div class="wrap">
 <div class="top"><div class="logo">星梦Kpop <small>XINGMENG KPOP</small></div></div>
-<nav class="nav"><a class="on" href="#/home" data-page="home">首页</a><a href="#/games" data-page="games">游戏</a><a href="#/news" data-page="news">发现</a><a href="#/my" data-page="my">我的</a></nav>
+<div class="search"><input id="q" placeholder="搜索团体、成员、游戏、歌名"><button onclick="doSearch()">搜索</button></div><p class="note" id="qmsg"></p>
+<nav class="nav"><a class="on" href="#/home" data-page="home">首页</a><a href="#/news" data-page="news">新闻</a><a href="#/groups" data-page="groups">团体</a><a href="#/rank" data-page="rank">榜单</a><a href="#/games" data-page="games">游戏</a><a href="#/my" data-page="my">社区·我的</a></nav>
 
 <section class="page" data-page="home">
 <div class="gamebanner"><img loading="lazy" decoding="async" src="img/sunghoon-1.jpg" alt=""><div class="in"><h3>月之城堡 · 心动攻略</h3><p>恋爱攻略 · 好感90恋爱，99结婚生子</p><a class="cta" href="enhypen/romance.html">开始游戏 ▶</a></div></div>
@@ -56,13 +57,21 @@ img{border-radius:14px}
 <a class="gcard" href="enhypen/yang.html"><img loading="lazy" decoding="async" src="img/sunoo-1.jpg" alt=""><div><b>羊了个羊</b><span>每日关卡 · 赢五张小卡</span></div></a>
 <a class="gcard" href="#/games"><img loading="lazy" decoding="async" src="img/jay-1.jpg" alt=""><div><b>猜歌 / 猜成员</b><span>小游戏合集</span></div></a>
 </div>
+<div class="sec"><h2>今日热点</h2><a href="#/news">全部新闻 ›</a></div>
+<div class="card" style="margin:0"><p style="margin:4px 0"><b>今日生日：BTS V & SEVENTEEN Joshua</b>（12月30日）</p><p style="margin:4px 0">Joshua 生日单曲〈24hours〉今日上线 · MODYSSEY 今日18:00冬季单曲</p><p class="note">数据更新于 2026-12-30，每日自动更新</p></div>
+<div class="duo" style="margin-top:12px"><div class="birth"><img id="bimg" loading="lazy" decoding="async" src="img/jungwon-1.jpg" alt=""><div><h3>生日倒计时</h3><div class="d" id="bday">—</div><p>ENHYPEN 成员下一个生日</p></div></div>
+<div class="topic"><h3>回归 / 生日日历</h3><div id="comeback"><span>加载中</span></div></div></div>
+<div class="sec"><h2>热门MV榜单 · 新歌</h2><a href="#/rank">查看榜单 ›</a></div>
+<div class="card" style="margin:0"><p style="margin:4px 0">近7日新MV榜首 oftheblue〈Don't Forget Sweet〉约265万</p><p style="margin:4px 0">新歌：Joshua〈24hours〉· 裴珍映〈26〉· WOOAH〈STRANGE〉· THE BOYZ〈Gravity〉</p></div>
+<div class="sec"><h2>团体档案</h2><a href="#/groups">30个团体 ›</a></div>
+<div class="groups"><a class="group" href="#/groups" style="text-decoration:none;color:inherit"><img loading="lazy" src="img/jungwon-1.jpg" alt=""><span>ENHYPEN</span></a><a class="group" href="#/groups" style="text-decoration:none;color:inherit"><span style="font-size:28px;padding:18px 0">BTS</span><span>BTS</span></a><a class="group" href="#/groups" style="text-decoration:none;color:inherit"><span style="font-size:22px;padding:20px 0">BP</span><span>BLACKPINK</span></a><a class="group" href="#/groups" style="text-decoration:none;color:inherit"><span style="font-size:22px;padding:20px 0">SVT</span><span>SEVENTEEN</span></a><a class="group" href="#/groups" style="text-decoration:none;color:inherit"><span style="font-size:22px;padding:20px 0">aespa</span><span>aespa</span></a><a class="group" href="#/groups" style="text-decoration:none;color:inherit"><span style="font-size:28px;padding:18px 0">IVE</span><span>IVE</span></a></div>
 </section><section class="page" data-page="news"><div class="filters"><a class="chip" href="#/news">新闻</a><a class="chip" href="#/rank">榜单 · 新歌</a><a class="chip" href="#/groups">团体档案</a></div><p class="note" id="updatedAt">数据更新时间：2026-12-30</p><div class="sec" id="hot"><h2>今日Kpop热点新闻 <span class="en">HOT</span></h2><a href="#/news">查看全部 ›</a></div>
 <div class="hot">
 <article class="hotcard searchable"><img loading="lazy" decoding="async" src="img/jungwon-2.jpg" alt=""><span class="tag">独家</span><div class="cap"><b>今日生日：BTS V & SEVENTEEN Joshua（12月30日）</b><span>来源：kchingu 12月指南 · 2026-12-30 整理</span></div></article>
 <article class="hotcard searchable"><img loading="lazy" decoding="async" src="img/sunoo-2.jpg" alt=""><span class="tag">快讯</span><div class="cap"><b>Joshua 生日单曲〈24hours〉今日凌晨上线</b><span>12月30日 01:00 KST 发行 · 来源：官方预告转述（kpopfizz/knote）</span></div></article>
 <article class="hotcard searchable"><img loading="lazy" decoding="async" src="img/jake-2.jpg" alt=""><span class="tag">话题</span><div class="cap"><b>MODYSSEY 今日18:00发冬季单曲〈겨울이라는 이름으로〉</b><span>12月30日 18:00 KST · 来源：eight-count 年末发行表</span></div></article>
 </div>
-</section><section class="page" data-page="rank"><div class="filters"><a class="chip" href="#/news">新闻</a><a class="chip" href="#/rank">榜单 · 新歌</a><a class="chip" href="#/groups">团体档案</a></div><div class="sec" id="rank"><h2>▶ 全Kpop热门MV榜单</h2><a href="#/rank">TOP 5 ›</a></div>
+</section><section class="page" data-page="rank"><div class="filters"><a class="chip" href="#/news">新闻</a><a class="chip" href="#/rank">榜单 · 新歌</a><a class="chip" href="#/groups">团体档案</a></div><div class="sec" id="rank"><h2>全Kpop热门MV榜单</h2><a href="#/rank">TOP 5 ›</a></div>
 <div class="rank" id="ranklist"></div>
 <p class="note">近7日新MV播放榜，数据截至 2026-12-29（KoreanKorea 引 YouTube Data API），非实时；30日榜首 Stray Kids〈Irreplaceable〉约3250万。</p>
 
@@ -75,7 +84,7 @@ img{border-radius:14px}
 <div class="ggrid" id="grouplist"></div>
 <div class="card searchable" id="groupdetail"><h3>点开任意团体看档案</h3><p>共 30 个团体数据库，与星梦Kpop空间同步。ENHYPEN 为第一个同人游戏IP分组。</p></div>
 </section><section class="page" data-page="games"><div class="sec" id="games"><h2>同人游戏专区 <span class="en">MAIN</span></h2><a href="#/games">进入游戏中心 ›</a></div>
-<div class="gamebanner"><img loading="lazy" decoding="async" src="img/sunghoon-1.jpg" alt=""><div class="in"><h2>同人游戏专区 👑</h2><p>所有Kpop的同人 · 沉浸式互动专区（当前：ENHYPEN分组）</p><h3>与TA的心动日常 ♡<br>恋爱攻略游戏</h3><p>选择你的TA · 剧情 / 约会 / 甜蜜互动，好感90恋爱，99结婚生子。</p><a class="cta" href="enhypen/romance.html">开始心动之旅 ♡</a></div></div>
+<div class="gamebanner"><img loading="lazy" decoding="async" src="img/sunghoon-1.jpg" alt=""><div class="in"><h2>同人游戏专区</h2><p>所有Kpop的同人 · 沉浸式互动专区（当前：ENHYPEN分组）</p><h3>与TA的心动日常 ♡<br>恋爱攻略游戏</h3><p>选择你的TA · 剧情 / 约会 / 甜蜜互动，好感90恋爱，99结婚生子。</p><a class="cta" href="enhypen/romance.html">开始心动之旅 ♡</a></div></div>
 <div class="gamecards">
 <a class="gcard searchable" href="enhypen/yang.html"><img loading="lazy" decoding="async" src="img/sunoo-1.jpg" alt=""><div><b>羊了个羊</b><span>每日关卡 · 赢五张小卡</span></div></a>
 <a class="gcard searchable" href="enhypen/romance.html"><img loading="lazy" decoding="async" src="img/jake-1.jpg" alt=""><div><b>心动来电</b><span>私信陪聊 · 同步感情</span></div></a>
@@ -124,7 +133,7 @@ window.__mem=function(o){if(o===mem[mi%mem.length][0])ms++;mi++;document.getElem
 <div class="row2"><input id="chattext" placeholder="发消息…"><button class="pink" onclick="sendChat()">发送</button></div>
 <p class="note">对方账号在本机注册过时消息会同步到对方本地收件；真人跨设备聊天需后端。</p></div>
 
-<div class="card comm searchable"><h3>🃏 我的小卡与互换</h3>
+<div class="card comm searchable"><h3>我的小卡与互换</h3>
 <button onclick="syncCards()">同步游戏小卡</button><div id="cards"></div>
 <div class="row2"><input id="givecard" placeholder="我出的卡（如 SUNOO SR）"><input id="wantcard" placeholder="我想换的卡"></div>
 <input id="tradefriend" placeholder="交换好友账号名">
@@ -135,7 +144,7 @@ window.__mem=function(o){if(o===mem[mi%mem.length][0])ms++;mi++;document.getElem
 <p>ENHYPEN 是 HYBE 旗下 BELIFT LAB 的男子组合，粉丝名 ENGENE。2020 年选秀《I-LAND》23 人竞争，9 月 18 日决赛夜七人成团；11 月 30 日以《BORDER : DAY ONE》和〈Given-Taken〉出道。2021 年日本出道，〈Fever〉海外传开；2023–2025〈Bite Me〉〈Sweet Venom〉〈XO〉接连出圈。2026 年《THE SIN》三部曲发行，3 月李羲承离开组合转个人活动，六人继续——连接、发现、成长。</p>
 <p class="note">本站是全Kpop同人粉丝站，与各团体所属公司官方无关。资料静态整理于 2026-12-30，非实时。</p></div>
 </section></div>
-<nav class="bottomnav"><a class="on" href="#/home" data-page="home">⌂<br>首页</a><a href="#/games" data-page="games">🎮<br>游戏</a><a href="#/news" data-page="news">✦<br>发现</a><a href="#/my" data-page="my">♡<br>我的</a></nav>
+<nav class="bottomnav"><a class="on" href="#/home" data-page="home">首页</a><a href="#/news" data-page="news">新闻</a><a href="#/groups" data-page="groups">团体</a><a href="#/games" data-page="games">游戏</a><a href="#/my" data-page="my">我的</a></nav>
 <script>
 const MEMBERS=[
 ["jungwon","JUNGWON 梁祯元","队长 · 主舞/领唱","2004.2.9","约174cm","猫猫队长、眼神杀"],
@@ -152,7 +161,7 @@ const B=[["梁祯元","jungwon",2,9],["朴综星","jay",4,20],["沈载伦","jake
 const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
 let list=B.map(([n,id,m,d])=>{let t=new Date(now.getFullYear(),m-1,d);if(t<today)t=new Date(now.getFullYear()+1,m-1,d);return{n,id,m,d,days:Math.round((t-today)/864e5)}}).sort((a,b)=>a.days-b.days);
 const _bi=document.getElementById('bimg');if(_bi)_bi.src='img/'+list[0].id+'-1.jpg';
-const _bd=document.getElementById('bday');if(_bd)_bd.innerHTML='';
+const _bd=document.getElementById('bday');if(_bd)_bd.textContent=list[0].n+' · '+list[0].days+'天';
 function doSearch(){const q=document.getElementById('q').value.trim().toLowerCase(),msg=document.getElementById('qmsg');if(!q){msg.textContent='';route();document.querySelectorAll('.searchable').forEach(e=>e.style.display='');return}let n=0;document.querySelectorAll('section.page').forEach(e=>e.classList.add('on'));document.querySelectorAll('.searchable').forEach(e=>{const hit=e.textContent.toLowerCase().includes(q);e.style.display=hit?'':'none';if(hit)n++});msg.textContent=n?('找到 '+n+' 条（清空恢复全部）'):'没找到，换成员名/游戏名/歌名试试';}
 document.getElementById('q')?.addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});
 document.getElementById('q')?.addEventListener('input',e=>{if(!e.target.value.trim())doSearch()});
