@@ -1,0 +1,96 @@
+{
+  "updatedAt": "2026-12-30",
+  "note": "每日更新：由 Muse 定时检索互联网热点/榜单/新歌后更新本文件并同步网站与空间大厅；页面显示更新时间。生日来源 kchingu 12月指南；MV榜截至 2026-12-29（KoreanKorea 引 YouTube Data API）。",
+  "birthdaysToday": [
+    {
+      "name": "V",
+      "group": "BTS"
+    },
+    {
+      "name": "Joshua",
+      "group": "SEVENTEEN"
+    }
+  ],
+  "hot": [
+    {
+      "tag": "生日",
+      "title": "今日生日：BTS V、SEVENTEEN Joshua",
+      "meta": "2026-12-30 · 来源 kchingu 12月指南"
+    },
+    {
+      "tag": "新歌",
+      "title": "Joshua 生日单曲《24hours》01:00 KST 上线",
+      "meta": "2026-12-30"
+    },
+    {
+      "tag": "新歌",
+      "title": "MODYSSEY 冬季单曲《겨울이라는 이름으로》18:00 KST 发行",
+      "meta": "2026-12-30"
+    },
+    {
+      "tag": "ENHYPEN",
+      "title": "ENHYPEN《THE SIN: PARALLEL WORLD》主打 I Want You",
+      "meta": "2026-11-20 发行 · 第一个 IP 分组"
+    }
+  ],
+  "mvRank": [
+    {
+      "title": "Don't Forget Sweet",
+      "artist": "oftheblue",
+      "views": "约265万"
+    },
+    {
+      "title": "Be My Baby",
+      "artist": "UNCHILD",
+      "views": "约45.9万"
+    },
+    {
+      "title": "新MV",
+      "artist": "成始璄",
+      "views": "约31.2万"
+    },
+    {
+      "title": "Goose's Dream",
+      "artist": "Gwyn Dorado",
+      "views": "约30.8万"
+    },
+    {
+      "title": "ZOOM",
+      "artist": "HADES",
+      "views": "约5万"
+    }
+  ],
+  "mvRankNote": "近7日新MV播放榜，截至2026-12-29（KoreanKorea 引 YouTube Data API）；30日榜首 Stray Kids《Irreplaceable》约3250万",
+  "releases": [
+    {
+      "title": "겨울이라는 이름으로",
+      "artist": "MODYSSEY",
+      "date": "2026.12.30"
+    },
+    {
+      "title": "24hours",
+      "artist": "Joshua (SEVENTEEN)",
+      "date": "2026.12.30"
+    },
+    {
+      "title": "26",
+      "artist": "裴珍映 BAE JINYOUNG",
+      "date": "2026.12.29"
+    },
+    {
+      "title": "STRANGE",
+      "artist": "WOOAH",
+      "date": "2026.12.29"
+    },
+    {
+      "title": "Gravity",
+      "artist": "THE BOYZ",
+      "date": "2026.12.28"
+    },
+    {
+      "title": "I Want You",
+      "artist": "ENHYPEN",
+      "date": "2026.11.20"
+    }
+  ]
+}

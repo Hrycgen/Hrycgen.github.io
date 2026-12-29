@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>同人游戏站 · K-POP全能粉丝站</title><style>
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="星梦Kpop：所有Kpop的资料热点主站与同人游戏专区，ENHYPEN只是第一个IP分组。"><title>星梦Kpop · 全Kpop资料热点 + 同人游戏专区</title><style>
 *{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#fff5f9,#fdf2ff 40%,#fff);color:#221428;font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding-bottom:76px}
 .wrap{max-width:760px;margin:0 auto;padding:14px 16px}
 .top{display:flex;align-items:center;justify-content:space-between}.logo{font-size:24px;font-weight:900;letter-spacing:1px}.logo small{display:block;font-size:10px;letter-spacing:2px;color:#c05a8a}.logo .pill{background:#ffd6e8;color:#d6336c;border-radius:999px;padding:1px 7px;font-size:10px}
@@ -20,42 +20,44 @@
 .members{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}details.member{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 16px #f3dbe8}details.member summary{cursor:pointer;list-style:none}details.member summary::-webkit-details-marker{display:none}.member img{width:100%;height:88px;object-fit:cover;object-position:top;display:block}.member .in{padding:11px}.member span{display:block;color:#8a6d8f;font-size:12.5px;line-height:1.65;margin-top:4px}.badge{background:#d6336c;color:#fff;border-radius:999px;padding:1px 8px;font-size:11px;margin-left:6px}
 .note{color:#a583a8;font-size:12px;line-height:1.7}
 .bottomnav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid #f3dbe8;display:flex;justify-content:space-around;padding:10px 0 14px;z-index:9}.bottomnav a{color:#6b4a70;text-decoration:none;font-size:12px;text-align:center;font-weight:700}.bottomnav a.on{color:#d6336c}
+.comm input,.comm textarea,.comm select{width:100%;border:1.5px solid #f0c9dc;border-radius:12px;padding:11px 13px;margin:6px 0;font:inherit;background:#fff}.comm button{background:#221428;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;margin:6px 6px 6px 0}.comm button.pink{background:#ff5c9e}.comm .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.comm .row2{grid-template-columns:1fr}}.post,.msg,.trade{border:1px solid #f7e6ef;border-radius:14px;padding:12px;margin:10px 0;background:#fffafc}.msg.me{background:#ffe3f0;text-align:right}.chip{display:inline-block;background:#ffd6e8;border-radius:999px;padding:3px 10px;margin:3px;font-size:12px;font-weight:700}
 </style></head><body><div class="wrap">
-<div class="top"><div class="logo">✦ 同人游戏站 <span class="pill">全能粉丝站</span><small>K-POP FAN STATION</small></div><div class="icons"><span>🔔</span><span>🌙</span></div></div>
+<div class="top"><div class="logo">✦ 星梦Kpop <span class="pill">资料热点 · 同人游戏</span><small>XINGMENG KPOP</small></div><div class="icons"><span>🔔</span><span>🌙</span></div></div>
 <div class="search"><input id="q" type="search" placeholder="搜索团体 / 成员 / 歌曲 / MV…"><button onclick="doSearch()">搜索</button></div>
-<nav class="nav"><a class="on" href="#hot">首页</a><a href="#hot">新闻</a><a href="#groups">团体</a><a href="#rank">榜单</a><a href="#release">新歌</a><a href="#games">游戏</a><a href="#members">档案</a></nav>
-<p class="note" id="qmsg"></p>
+<nav class="nav"><a class="on" href="#hot">首页</a><a href="#hot">新闻</a><a href="#groups">团体</a><a href="#rank">榜单</a><a href="#release">新歌</a><a href="#games">游戏</a><a href="#members">档案</a><a href="#community">社区</a><a href="#account">登录</a></nav>
+<p class="note" id="qmsg"></p><p class="note" id="updatedAt">数据更新时间：2026-12-30（每日更新，同步互联网热点/榜单/新歌）</p>
 
-<div class="sec" id="hot"><h2>🔥 今日热点新闻 <span class="en">HOT</span></h2><a href="#hot">查看全部 ›</a></div>
+<div class="card searchable"><h3>✦ 星梦Kpop · 全Kpop主站</h3><p>这里做所有 Kpop：团体/成员档案、每日热点、新歌、热门MV、榜单，以及每个IP的同人游戏。ENHYPEN 只是第一个IP分组，后续按IP分组加入更多团体。</p></div>
+<div class="sec" id="hot"><h2>🔥 今日Kpop热点新闻 <span class="en">HOT</span></h2><a href="#hot">查看全部 ›</a></div>
 <div class="hot">
-<article class="hotcard searchable"><img src="img/jungwon-2.jpg" alt=""><span class="tag">独家</span><div class="cap"><b>ENHYPEN《THE SIN》三部曲收官</b><span>静态整理 · 2026-12-30 · 非实时</span></div></article>
-<article class="hotcard searchable"><img src="img/sunoo-2.jpg" alt=""><span class="tag">快讯</span><div class="cap"><b>六人体制继续活动，羲承转个人</b><span>来源：BELIFT LAB 公告转述 · 2026-12-30 整理</span></div></article>
-<article class="hotcard searchable"><img src="img/jake-2.jpg" alt=""><span class="tag">话题</span><div class="cap"><b>〈I Want You〉成年末话题曲</b><span>2026.11.20 发行 · 本站整理</span></div></article>
+<article class="hotcard searchable"><img src="img/jungwon-2.jpg" alt=""><span class="tag">独家</span><div class="cap"><b>今日生日：BTS V & SEVENTEEN Joshua（12月30日）</b><span>来源：kchingu 12月指南 · 2026-12-30 整理</span></div></article>
+<article class="hotcard searchable"><img src="img/sunoo-2.jpg" alt=""><span class="tag">快讯</span><div class="cap"><b>Joshua 生日单曲〈24hours〉今日凌晨上线</b><span>12月30日 01:00 KST 发行 · 来源：官方预告转述（kpopfizz/knote）</span></div></article>
+<article class="hotcard searchable"><img src="img/jake-2.jpg" alt=""><span class="tag">话题</span><div class="cap"><b>MODYSSEY 今日18:00发冬季单曲〈겨울이라는 이름으로〉</b><span>12月30日 18:00 KST · 来源：eight-count 年末发行表</span></div></article>
 </div><div class="dots">● ○ ○ &nbsp; 滑动查看</div>
 
 <div class="duo" style="margin-top:16px">
-<div class="birth searchable"><img id="bimg" src="img/jungwon-1.jpg" alt=""><div><h3>🎂 成员生日倒计时</h3><div id="bday">计算中…</div></div></div>
-<div class="topic"><h3># 今日话题 🔥</h3><div><span>#ENHYPEN</span><b>本站热议</b></div><div><span>#同人游戏站</span><b>主打</b></div><div><span>#月之城堡</span><b>攻略中</b></div><p class="note" style="color:#b79fd1">静态整理，非实时热度</p></div>
+<div class="birth searchable"><img id="bimg" src="img/jungwon-1.jpg" alt=""><div><h3>🎂 生日 · 今日 V & Joshua / ENHYPEN倒计时</h3><div id="bday">计算中…</div></div></div>
+<div class="topic"><h3># 今日话题 🔥</h3><div><span>#V生日</span><b>12月30日</b></div><div><span>#Joshua生日</span><b>12月30日</b></div><div><span>#24hours</span><b>今日新歌</b></div><div><span>#ENHYPEN</span><b>第一个IP分组</b></div><p class="note" style="color:#b79fd1">静态整理，非实时热度</p></div>
 </div>
 
-<div class="sec" id="rank"><h2>▶ 热门MV榜单</h2><a href="#rank">TOP 5 ›</a></div>
+<div class="sec" id="rank"><h2>▶ 全Kpop热门MV榜单</h2><a href="#rank">TOP 5 ›</a></div>
 <div class="rank" id="ranklist"></div>
-<p class="note">本站静态整理榜，数据日期 2026-12-30，非实时播放量。</p>
+<p class="note">近7日新MV播放榜，数据截至 2026-12-29（KoreanKorea 引 YouTube Data API），非实时；30日榜首 Stray Kids〈Irreplaceable〉约3250万。</p>
 
-<div class="sec" id="release"><h2>💿 新歌发行 <span class="en">NEW RELEASE</span></h2><a href="#release">查看更多 ›</a></div>
-<div class="release searchable"><img src="img/jay-2.jpg" alt=""><div><h3>I Want You</h3><p>ENHYPEN ·《THE SIN : PARALLEL WORLD》</p><p>2026.11.20 发行</p></div><button class="play" onclick="location.hash='games'">去玩游戏 ▶</button></div>
-<div class="release searchable" style="margin-top:10px"><img src="img/sunghoon-2.jpg" alt=""><div><h3>Bloody Paradise / Knife</h3><p>ENHYPEN ·《THE SIN : BLISS / VANISH》</p><p>2026.8 / 2026.1.16 发行</p></div></div>
+<div class="sec" id="release"><h2>💿 全Kpop新歌发行 <span class="en">NEW RELEASE</span></h2><a href="#release">查看更多 ›</a></div>
+<div class="release searchable"><img src="img/jay-2.jpg" alt=""><div><h3>24hours</h3><p>JOSHUA（SEVENTEEN）· 生日单曲</p><p>2026.12.30 01:00 KST 发行</p></div><button class="play" onclick="location.hash='games'">去玩游戏 ▶</button></div>
+<div class="release searchable" style="margin-top:10px"><img src="img/sunghoon-2.jpg" alt=""><div><h3>26 / STRANGE / Gravity</h3><p>裴珍映 12.29 · WOOAH 12.29 · THE BOYZ 12.28</p><p>来源：年末发行表 eight-count / Melon</p></div></div>
 
-<div class="sec" id="groups"><h2>👥 团体档案 <span class="en">ARTIST</span></h2><a href="#members">全部档案 ›</a></div>
+<div class="sec" id="groups"><h2>👥 全Kpop团体档案 · IP分组 <span class="en">ARTIST</span></h2><a href="#members">全部档案 ›</a></div>
 <div class="groups">
-<div class="group searchable"><img src="img/jungwon-1.jpg" alt=""><span>ENHYPEN</span></div>
+<div class="group searchable"><img src="img/jungwon-1.jpg" alt=""><span>ENHYPEN<br><small>第一个IP分组</small></span></div>
 <div class="group soon"><img alt="＋"><span>更多IP</span></div>
 <div class="group soon"><img alt="＋"><span>敬请期待</span></div>
 </div>
-<div class="card searchable"><h3>🗂 ENHYPEN 团体档案</h3><p>出道 2020.11.30 · BELIFT LAB（HYBE）· 粉丝名 ENGENE · 现役 6 人（羲承已退团，游戏保留七人回忆）· 世界观 DARK MOON 月之神坛。团名来自连字号 hyphen：连接、发现、共同成长。</p></div>
+<div class="card searchable"><h3>🗂 ENHYPEN 团体档案（第一个IP分组）</h3><p>出道 2020.11.30 · BELIFT LAB（HYBE）· 粉丝名 ENGENE · 现役 6 人（羲承已退团，游戏保留七人回忆）· 世界观 DARK MOON 月之神坛。团名来自连字号 hyphen：连接、发现、共同成长。</p></div>
 
-<div class="sec" id="games"><h2>👑 同人游戏站 <span class="en">MAIN</span></h2><a href="#games">进入游戏中心 ›</a></div>
-<div class="gamebanner"><img src="img/sunghoon-1.jpg" alt=""><div class="in"><h2>同人游戏站 👑</h2><p>K-POP 同人 · 沉浸式互动专区</p><h3>与TA的心动日常 ♡<br>恋爱攻略游戏</h3><p>选择你的TA · 剧情 / 约会 / 甜蜜互动，好感90恋爱，99结婚生子。</p><a class="cta" href="enhypen/romance.html">开始心动之旅 ♡</a></div></div>
+<div class="sec" id="games"><h2>👑 同人游戏专区 <span class="en">MAIN</span></h2><a href="#games">进入游戏中心 ›</a></div>
+<div class="gamebanner"><img src="img/sunghoon-1.jpg" alt=""><div class="in"><h2>同人游戏专区 👑</h2><p>所有Kpop的同人 · 沉浸式互动专区（当前：ENHYPEN分组）</p><h3>与TA的心动日常 ♡<br>恋爱攻略游戏</h3><p>选择你的TA · 剧情 / 约会 / 甜蜜互动，好感90恋爱，99结婚生子。</p><a class="cta" href="enhypen/romance.html">开始心动之旅 ♡</a></div></div>
 <div class="gamecards">
 <a class="gcard searchable" href="enhypen/yang.html"><img src="img/sunoo-1.jpg" alt=""><div><b>羊了个羊</b><span>每日关卡 · 赢五张小卡</span></div></a>
 <a class="gcard searchable" href="enhypen/romance.html"><img src="img/jake-1.jpg" alt=""><div><b>心动来电</b><span>私信陪聊 · 同步感情</span></div></a>
@@ -63,12 +65,40 @@
 <a class="gcard searchable" href="enhypen/romance.html"><img src="img/jay-1.jpg" alt=""><div><b>猜歌挑战</b><span>听试听猜歌名</span></div></a>
 </div>
 
-<div class="sec" id="members"><h2>👥 成员档案</h2><a href="#story">团队故事 ›</a></div>
+<div class="sec" id="members"><h2>👥 成员档案 · ENHYPEN分组</h2><a href="#story">团队故事 ›</a></div>
 <div class="members" id="memberlist"></div>
 
-<div class="card searchable" id="story"><h3>📖 团队讲解与故事</h3>
+
+<div class="sec" id="account"><h2>👤 登录 / 注册 <span class="en">ACCOUNT</span></h2><a href="#community">去社区 ›</a></div>
+<div class="card comm searchable"><h3>星梦Kpop统一账号（本地版）</h3>
+<p class="note">当前为静态站本地账号：账号、帖子、好友、聊天、小卡都存在本机浏览器 localStorage，同一浏览器登录后与所有游戏共用同一账号名。跨设备/真人互通需要后端服务器，结构已预留（users/posts/friends/chats/trades），接后端后可迁移。本地密码仅做简单混淆，不是安全存储，请勿用重要密码。</p>
+<div id="who" class="note">未登录</div>
+<div class="row2"><input id="uname" placeholder="账号名"><input id="upass" type="password" placeholder="密码"></div>
+<button class="pink" onclick="auth('login')">登录</button><button onclick="auth('register')">注册</button><button onclick="logout()">退出</button>
+<p class="note" id="authmsg"></p></div>
+
+<div class="sec" id="community"><h2>💬 社区 · 帖子 / 好友 / 私聊 / 换卡</h2></div>
+<div class="card comm searchable"><h3>📝 发布帖子</h3>
+<input id="ptitle" placeholder="帖子标题"><textarea id="pbody" rows="3" placeholder="分享你的Kpop日常、同人作品、换卡需求…"></textarea>
+<button class="pink" onclick="publishPost()">发布</button><div id="posts"></div></div>
+
+<div class="card comm searchable"><h3>👥 好友与私聊</h3>
+<div class="row2"><input id="friendname" placeholder="好友账号名"><button onclick="addFriend()">加好友</button></div>
+<div id="friends"></div>
+<select id="chatto"></select><div id="chatlog"></div>
+<div class="row2"><input id="chattext" placeholder="发消息…"><button class="pink" onclick="sendChat()">发送</button></div>
+<p class="note">对方账号在本机注册过时消息会同步到对方本地收件；真人跨设备聊天需后端。</p></div>
+
+<div class="card comm searchable"><h3>🃏 我的小卡与互换</h3>
+<button onclick="syncCards()">同步游戏小卡</button><div id="cards"></div>
+<div class="row2"><input id="givecard" placeholder="我出的卡（如 SUNOO SR）"><input id="wantcard" placeholder="我想换的卡"></div>
+<input id="tradefriend" placeholder="交换好友账号名">
+<button class="pink" onclick="makeTrade()">发起互换</button><div id="trades"></div>
+<p class="note">互换在本机账号之间完成：对方登录后点接受即交换库存。跨设备互换需后端。</p></div>
+
+<div class="card searchable" id="story"><h3>📖 ENHYPEN分组 · 团队讲解与故事</h3>
 <p>ENHYPEN 是 HYBE 旗下 BELIFT LAB 的男子组合，粉丝名 ENGENE。2020 年选秀《I-LAND》23 人竞争，9 月 18 日决赛夜七人成团；11 月 30 日以《BORDER : DAY ONE》和〈Given-Taken〉出道。2021 年日本出道，〈Fever〉海外传开；2023–2025〈Bite Me〉〈Sweet Venom〉〈XO〉接连出圈。2026 年《THE SIN》三部曲发行，3 月李羲承离开组合转个人活动，六人继续——连接、发现、成长。</p>
-<p class="note">本站是同人粉丝站，与 BELIFT LAB / HYBE 官方无关。资料静态整理于 2026-12-30，非实时。</p></div>
+<p class="note">本站是全Kpop同人粉丝站，与各团体所属公司官方无关。资料静态整理于 2026-12-30，非实时。</p></div>
 </div>
 <nav class="bottomnav"><a class="on" href="#hot">⌂<br>首页</a><a href="#groups">👥<br>团体</a><a href="#rank">🏆<br>榜单</a><a href="#games">🎮<br>游戏</a><a href="#members">♡<br>我的</a></nav>
 <script>
@@ -81,8 +111,8 @@ const MEMBERS=[
 ["niki","NI-KI 西村力","忙内 · 主舞","2005.12.9","186cm","舞蹈压迫感、热草莓"],
 ["heeseung","HEESEUNG 李羲承","主唱 · Center（原）","2001.10.15","约181.5cm","全能ACE、回忆篇",1]];
 document.getElementById('memberlist').innerHTML=MEMBERS.map(m=>`<details class="member searchable"><summary><img src="img/${m[0]}-1.jpg" alt="${m[1]}"><div class="in"><b>${m[1]}</b>${m[6]?'<span class="badge">已退团</span>':''}<span>${m[2]} · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：${m[3]}<br>身高：${m[4]}（公开资料约数）<br>代表梗：${m[5]}</span></div></details>`).join('');
-const MV=[["Bite Me","ENHYPEN","jungwon"],["Drunk-Dazed","ENHYPEN","jay"],["Fever","ENHYPEN","jake"],["Given-Taken","ENHYPEN","sunghoon"],["Sweet Venom","ENHYPEN","sunoo"]];
-document.getElementById('ranklist').innerHTML=MV.map((v,i)=>`<div class="row searchable"><div class="no">${i+1}${i===0?'👑':''}</div><img src="img/${v[2]}-2.jpg" alt=""><div><b>${v[0]}</b><span>${v[1]}</span></div><div class="up">▲ 本站榜</div></div>`).join('');
+const MV=[["Don’t Forget Sweet","oftheblue · 约265万（12.29）"],["Be My Baby","UNCHILD · 约45.9万"],["사랑이 눈에 보이는 것보다 가까이 있음","成始璄 · 约31.2万"],["Goose’s Dream (Kor ver.)","Gwyn Dorado · 约30.8万"],["ZOOM","HADES · 约5万"]];
+document.getElementById('ranklist').innerHTML=MV.map((v,i)=>`<div class="row searchable"><div class="no">${i+1}${i===0?'👑':''}</div><div><b>${v[0]}</b><span>${v[1]}</span></div><div class="up">近7日新MV</div></div>`).join('');
 const B=[["梁祯元","jungwon",2,9],["朴综星","jay",4,20],["沈载伦","jake",11,15],["朴成训","sunghoon",12,8],["金善禹","sunoo",6,24],["西村力","niki",12,9],["李羲承（已退团）","heeseung",10,15]];
 const now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
 let list=B.map(([n,id,m,d])=>{let t=new Date(now.getFullYear(),m-1,d);if(t<today)t=new Date(now.getFullYear()+1,m-1,d);return{n,id,m,d,days:Math.round((t-today)/864e5)}}).sort((a,b)=>a.days-b.days);
@@ -91,4 +121,58 @@ document.getElementById('bday').innerHTML=list[0].days===0?`<p><b>${list[0].n}</
 function doSearch(){const q=document.getElementById('q').value.trim().toLowerCase(),msg=document.getElementById('qmsg');if(!q){msg.textContent='';document.querySelectorAll('.searchable').forEach(e=>e.style.display='');return}let n=0;document.querySelectorAll('.searchable').forEach(e=>{const hit=e.textContent.toLowerCase().includes(q);e.style.display=hit?'':'none';if(hit)n++});msg.textContent=n?('找到 '+n+' 条（清空恢复全部）'):'没找到，换成员名/游戏名/歌名试试';}
 document.getElementById('q').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});
 document.getElementById('q').addEventListener('input',e=>{if(!e.target.value.trim())doSearch()});
+
+// 星梦Kpop本地账号系统（预留后端结构：users/posts/friends/chats/trades）
+const DBK='xmk_db_v1',SESK='xmk_session';
+let DB=JSON.parse(localStorage.getItem(DBK)||'{"users":{}}');
+const saveDB=()=>localStorage.setItem(DBK,JSON.stringify(DB));
+const me=()=>localStorage.getItem(SESK)||'';
+const hash=x=>{let h=0;for(const c of x)h=(h*31+c.charCodeAt(0))>>>0;return 'h'+h};
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function needLogin(){if(!me()){document.getElementById('authmsg').textContent='先登录/注册';location.hash='account';return true}return false}
+async function sha256(x){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(x));return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('')}
+async function auth(mode){const u=document.getElementById('uname').value.trim(),p=document.getElementById('upass').value;const m=document.getElementById('authmsg');if(!u||!p){m.textContent='填账号名和密码';return}
+ if(u==='Rae'){const h=await sha256('Rae:'+p);if(h!=='df8fef8fa94722613add6397d96c979443aa438e7a3c5c9bd41607670b724e92'){m.textContent='开发者账号密码不对';return}
+  if(!DB.users.Rae)DB.users.Rae={pass:'dev',posts:[],friends:[],chats:{},cards:['开发者无限小卡 ∞'],trades:[],dev:true};
+  DB.users.Rae.dev=true;localStorage.setItem('xmk_dev','1');localStorage.setItem(SESK,'Rae');saveDB();m.textContent='开发者账号 Rae 已登录：全部无限（金币/小卡/道具/好感）。';renderAll();return}
+ if(mode==='register'){if(DB.users[u]){m.textContent='账号已存在，直接登录';return}DB.users[u]={pass:hash(p),posts:[],friends:[],chats:{},cards:[],trades:[]}}
+ else{if(!DB.users[u]||DB.users[u].pass!==hash(p)){m.textContent='账号或密码不对（本地账号）';return}}
+ localStorage.setItem(SESK,u);saveDB();m.textContent='欢迎，'+u+'。所有游戏共用此账号名。';renderAll()}
+function logout(){localStorage.removeItem(SESK);localStorage.removeItem('xmk_dev');renderAll()}
+function publishPost(){if(needLogin())return;const t=document.getElementById('ptitle').value.trim(),b=document.getElementById('pbody').value.trim();if(!t&&!b)return;DB.users[me()].posts.unshift({t,b,at:new Date().toLocaleString(),likes:0});saveDB();renderAll()}
+function likePost(u,i){DB.users[u].posts[i].likes++;saveDB();renderAll()}
+function addFriend(){if(needLogin())return;const f=document.getElementById('friendname').value.trim();if(!f||f===me())return;const U=DB.users[me()];if(!U.friends.includes(f))U.friends.push(f);saveDB();renderAll()}
+function sendChat(){if(needLogin())return;const to=document.getElementById('chatto').value,t=document.getElementById('chattext').value.trim();if(!to||!t)return;const U=DB.users[me()];(U.chats[to]=U.chats[to]||[]).push({from:me(),t,at:new Date().toLocaleTimeString()});
+ if(DB.users[to]){(DB.users[to].chats[me()]=DB.users[to].chats[me()]||[]).push({from:me(),t,at:new Date().toLocaleTimeString()})}
+ document.getElementById('chattext').value='';saveDB();renderAll()}
+function syncCards(){if(needLogin())return;const U=DB.users[me()];let found=[];
+ try{const y=JSON.parse(localStorage.getItem('yangSave')||'{}');JSON.stringify(y).match(/[A-Z]{3,}[^" ]*/g)?.slice(0,20).forEach(x=>found.push('羊了个羊·'+x))}catch(e){}
+ try{const r=JSON.parse(localStorage.getItem('romanceSave')||'{}');if(r.cards)found.push(...[].concat(r.cards).map(String))}catch(e){}
+ if(!found.length)found=['示例卡 · ENHYPEN SR（玩游戏后同步真实小卡）'];
+ found.forEach(c=>{if(!U.cards.includes(c))U.cards.push(c)});saveDB();renderAll()}
+function makeTrade(){if(needLogin())return;const g=document.getElementById('givecard').value.trim(),w=document.getElementById('wantcard').value.trim(),f=document.getElementById('tradefriend').value.trim();if(!g||!w||!f)return;
+ const tr={from:me(),to:f,give:g,want:w,status:'待接受',at:new Date().toLocaleString()};DB.users[me()].trades.unshift(tr);
+ if(DB.users[f])DB.users[f].trades.unshift(tr);saveDB();renderAll()}
+function acceptTrade(i){if(needLogin())return;const U=DB.users[me()],tr=U.trades[i];if(!tr||tr.to!==me()||tr.status!=='待接受')return;
+ const A=DB.users[tr.from];if(A){A.cards=A.cards.filter(c=>c!==tr.give);if(!A.cards.includes(tr.want))A.cards.push(tr.want);
+  A.trades.forEach(x=>{if(x.from===tr.from&&x.to===tr.to&&x.give===tr.give&&x.want===tr.want)x.status='已完成'})}
+ U.cards=U.cards.filter(c=>c!==tr.want);if(!U.cards.includes(tr.give))U.cards.push(tr.give);tr.status='已完成';saveDB();renderAll()}
+function renderAll(){const u=me();document.getElementById('who').textContent=u?('已登录：'+u+(localStorage.getItem('xmk_dev')==='1'?' 👑开发者无限':'')+'（与所有游戏绑定）'):'未登录';
+ let posts=[];Object.entries(DB.users).forEach(([name,U])=>U.posts.forEach((p,i)=>posts.push({name,p,i})));
+ document.getElementById('posts').innerHTML=posts.length?posts.map(x=>`<div class="post"><b>${esc(x.p.t||'无题')}</b> <span class="note">${esc(x.name)} · ${esc(x.p.at)}</span><p>${esc(x.p.b)}</p><button onclick="likePost('${esc(x.name)}',${x.i})">♡ ${x.p.likes}</button></div>`).join(''):'<p class="note">还没有帖子，登录后发第一帖。</p>';
+ const U=u?DB.users[u]:null;
+ document.getElementById('friends').innerHTML=U&&U.friends.length?U.friends.map(f=>`<span class="chip">${esc(f)}</span>`).join(''):'<p class="note">还没有好友。</p>';
+ const sel=document.getElementById('chatto');const cur=sel.value;sel.innerHTML=U?U.friends.map(f=>`<option>${esc(f)}</option>`).join(''):'<option value="">先加好友</option>';if(cur)sel.value=cur;
+ const to=sel.value;const log=U&&to?(U.chats[to]||[]):[];
+ document.getElementById('chatlog').innerHTML=log.map(m=>`<div class="msg ${m.from===u?'me':''}"><b>${esc(m.from)}</b> ${esc(m.t)} <span class="note">${esc(m.at)}</span></div>`).join('');
+ document.getElementById('cards').innerHTML=U&&U.cards.length?U.cards.map(c=>`<span class="chip">🃏 ${esc(c)}</span>`).join(''):'<p class="note">还没有小卡，玩游戏后点同步。</p>';
+ document.getElementById('trades').innerHTML=U&&U.trades.length?U.trades.map((tr,i)=>`<div class="trade">${esc(tr.from)} ⇄ ${esc(tr.to)}：出「${esc(tr.give)}」换「${esc(tr.want)}」· ${esc(tr.status)} ${tr.to===u&&tr.status==='待接受'?`<button onclick="acceptTrade(${i})">接受互换</button>`:''}</div>`).join(''):'<p class="note">没有互换记录。</p>'}
+document.getElementById('chatto').addEventListener('change',renderAll);renderAll();
+
+// 每日数据更新：读取 data.json（Muse定时检索互联网后更新该文件并同步网站）
+fetch('data.json?v='+Date.now()).then(r=>r.json()).then(d=>{
+ if(d.updatedAt)document.getElementById('updatedAt').textContent='数据更新时间：'+d.updatedAt+'（每日更新，同步互联网热点/榜单/新歌；非实时以此日期为准）';
+ if(d.hot){document.querySelectorAll('.hotcard').forEach((el,i)=>{if(d.hot[i]){el.querySelector('.tag').textContent=d.hot[i].tag;el.querySelector('.cap b').textContent=d.hot[i].title;el.querySelector('.cap span').textContent=d.hot[i].meta}})}
+ if(d.mvRank){document.querySelectorAll('#ranklist .row').forEach((el,i)=>{if(d.mvRank[i]){el.querySelector('b').textContent=d.mvRank[i].title;el.querySelector('span').textContent=d.mvRank[i].artist}})}
+}).catch(()=>{});
 </script></body></html>
