@@ -21,7 +21,26 @@
 .note{color:#a583a8;font-size:12px;line-height:1.7}
 .page{display:none}.page.on{display:block}.bottomnav{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,.96);border-top:1px solid #f3dbe8;display:flex;justify-content:space-around;padding:10px 0 14px;z-index:9}.bottomnav a{color:#6b4a70;text-decoration:none;font-size:12px;text-align:center;font-weight:700}.bottomnav a.on{color:#d6336c}
 .comm input,.comm textarea,.comm select{width:100%;border:1.5px solid #f0c9dc;border-radius:12px;padding:11px 13px;margin:6px 0;font:inherit;background:#fff}.comm button{background:#221428;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;margin:6px 6px 6px 0}.comm button.pink{background:#ff5c9e}.comm .row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.comm .row2{grid-template-columns:1fr}}.post,.msg,.trade{border:1px solid #f7e6ef;border-radius:14px;padding:12px;margin:10px 0;background:#fffafc}.msg.me{background:#ffe3f0;text-align:right}.chip{display:inline-block;background:#ffd6e8;border-radius:999px;padding:3px 10px;margin:3px;font-size:12px;font-weight:700}
-.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.gitem{background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 16px #f3dbe8;cursor:pointer;text-align:center}.gitem .ava{width:64px;height:64px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;background:linear-gradient(135deg,#ffd6e8,#c9b8ff);font-weight:900;color:#7a1c5c;font-size:18px;overflow:hidden}.gitem .ava img{width:100%;height:100%;object-fit:cover;object-position:top}.gitem b{display:block}.gitem span{color:#8a6d8f;font-size:12px;line-height:1.6}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.filters button{border:1.5px solid #f0c9dc;background:#fff;border-radius:999px;padding:7px 13px;font-weight:700;cursor:pointer}.filters button.on{background:#221428;color:#fff}</style></head><body><div class="wrap">
+.ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.gitem{background:#fff;border-radius:16px;padding:14px;box-shadow:0 4px 16px #f3dbe8;cursor:pointer;text-align:center}.gitem .ava{width:64px;height:64px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;background:linear-gradient(135deg,#ffd6e8,#c9b8ff);font-weight:900;color:#7a1c5c;font-size:18px;overflow:hidden}.gitem .ava img{width:100%;height:100%;object-fit:cover;object-position:top}.gitem b{display:block}.gitem span{color:#8a6d8f;font-size:12px;line-height:1.6}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.filters button{border:1.5px solid #f0c9dc;background:#fff;border-radius:999px;padding:7px 13px;font-weight:700;cursor:pointer}.filters button.on{background:#221428;color:#fff}</style>
+<style id="perf-upgrade">
+/* 流畅度升级：去常驻动画/GPU合成/减少重绘 */
+*,*::before,*::after{animation-iteration-count:1!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+img{content-visibility:auto}
+.card,section,article{content-visibility:auto;contain-intrinsic-size:auto 300px}
+button,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+html{scroll-behavior:auto}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeSpeed}
+</style>
+
+<style id="premium">
+body{letter-spacing:.01em}
+.card{border:1px solid rgba(255,92,138,.14);box-shadow:0 10px 30px rgba(120,40,80,.08);border-radius:22px}
+button,.cta{box-shadow:0 6px 18px rgba(255,92,138,.28);font-weight:700}
+h1,h2,h3{letter-spacing:.02em}
+img{border-radius:14px}
+</style>
+</head><body><div class="wrap">
 <div class="top"><div class="logo">✦ 星梦Kpop <span class="pill">资料热点 · 同人游戏</span><small>XINGMENG KPOP</small></div><div class="icons"><span>🔔</span><span>🌙</span></div></div>
 <div class="search"><input id="q" type="search" placeholder="搜索团体 / 成员 / 歌曲 / MV…"><button onclick="doSearch()">搜索</button></div>
 <nav class="nav"><a class="on" href="#/home" data-page="home">首页</a><a href="#/news" data-page="news">新闻</a><a href="#/groups" data-page="groups">团体</a><a href="#/rank" data-page="rank">榜单</a><a href="#/rank" data-page="rank">新歌</a><a href="#/games" data-page="games">游戏</a><a href="#/groups" data-page="groups">档案</a><a href="#/my" data-page="my">社区</a><a href="#/my" data-page="my">我的</a></nav>
@@ -30,13 +49,13 @@
 <section class="page" data-page="home"><div class="card searchable"><h3>✦ 星梦Kpop · 全Kpop主站</h3><p>这里做所有 Kpop：团体/成员档案、每日热点、新歌、热门MV、榜单，以及每个IP的同人游戏。ENHYPEN 只是第一个IP分组，后续按IP分组加入更多团体。</p></div>
 </section><section class="page" data-page="news"><div class="sec" id="hot"><h2>🔥 今日Kpop热点新闻 <span class="en">HOT</span></h2><a href="#/news">查看全部 ›</a></div>
 <div class="hot">
-<article class="hotcard searchable"><img src="img/jungwon-2.jpg" alt=""><span class="tag">独家</span><div class="cap"><b>今日生日：BTS V & SEVENTEEN Joshua（12月30日）</b><span>来源：kchingu 12月指南 · 2026-12-30 整理</span></div></article>
-<article class="hotcard searchable"><img src="img/sunoo-2.jpg" alt=""><span class="tag">快讯</span><div class="cap"><b>Joshua 生日单曲〈24hours〉今日凌晨上线</b><span>12月30日 01:00 KST 发行 · 来源：官方预告转述（kpopfizz/knote）</span></div></article>
-<article class="hotcard searchable"><img src="img/jake-2.jpg" alt=""><span class="tag">话题</span><div class="cap"><b>MODYSSEY 今日18:00发冬季单曲〈겨울이라는 이름으로〉</b><span>12月30日 18:00 KST · 来源：eight-count 年末发行表</span></div></article>
+<article class="hotcard searchable"><img loading="lazy" decoding="async" src="img/jungwon-2.jpg" alt=""><span class="tag">独家</span><div class="cap"><b>今日生日：BTS V & SEVENTEEN Joshua（12月30日）</b><span>来源：kchingu 12月指南 · 2026-12-30 整理</span></div></article>
+<article class="hotcard searchable"><img loading="lazy" decoding="async" src="img/sunoo-2.jpg" alt=""><span class="tag">快讯</span><div class="cap"><b>Joshua 生日单曲〈24hours〉今日凌晨上线</b><span>12月30日 01:00 KST 发行 · 来源：官方预告转述（kpopfizz/knote）</span></div></article>
+<article class="hotcard searchable"><img loading="lazy" decoding="async" src="img/jake-2.jpg" alt=""><span class="tag">话题</span><div class="cap"><b>MODYSSEY 今日18:00发冬季单曲〈겨울이라는 이름으로〉</b><span>12月30日 18:00 KST · 来源：eight-count 年末发行表</span></div></article>
 </div><div class="dots">● ○ ○ &nbsp; 滑动查看</div>
 
 <section class="page" data-page="home"></section><div class="duo" style="margin-top:16px">
-<div class="birth searchable"><img id="bimg" src="img/jungwon-1.jpg" alt=""><div><h3>🎂 生日 · 今日 V & Joshua / ENHYPEN倒计时</h3><div id="bday">计算中…</div></div></div>
+<div class="birth searchable"><img loading="lazy" decoding="async" id="bimg" src="img/jungwon-1.jpg" alt=""><div><h3>🎂 生日 · 今日 V & Joshua / ENHYPEN倒计时</h3><div id="bday">计算中…</div></div></div>
 <div class="topic"><h3># 今日话题 🔥</h3><div><span>#V生日</span><b>12月30日</b></div><div><span>#Joshua生日</span><b>12月30日</b></div><div><span>#24hours</span><b>今日新歌</b></div><div><span>#ENHYPEN</span><b>第一个IP分组</b></div><p class="note" style="color:#b79fd1">静态整理，非实时热度</p></div>
 </div>
 
@@ -45,22 +64,39 @@
 <p class="note">近7日新MV播放榜，数据截至 2026-12-29（KoreanKorea 引 YouTube Data API），非实时；30日榜首 Stray Kids〈Irreplaceable〉约3250万。</p>
 
 <div class="sec" id="release"><h2>💿 全Kpop新歌发行 <span class="en">NEW RELEASE</span></h2><a href="#/rank">查看更多 ›</a></div>
-<div class="release searchable"><img src="img/jay-2.jpg" alt=""><div><h3>24hours</h3><p>JOSHUA（SEVENTEEN）· 生日单曲</p><p>2026.12.30 01:00 KST 发行</p></div><button class="play" onclick="location.hash='/games'">去玩游戏 ▶</button></div>
-<div class="release searchable" style="margin-top:10px"><img src="img/sunghoon-2.jpg" alt=""><div><h3>26 / STRANGE / Gravity</h3><p>裴珍映 12.29 · WOOAH 12.29 · THE BOYZ 12.28</p><p>来源：年末发行表 eight-count / Melon</p></div></div>
+<div class="release searchable"><img loading="lazy" decoding="async" src="img/jay-2.jpg" alt=""><div><h3>24hours</h3><p>JOSHUA（SEVENTEEN）· 生日单曲</p><p>2026.12.30 01:00 KST 发行</p></div><button class="play" onclick="location.hash='/games'">去玩游戏 ▶</button></div>
+<div class="release searchable" style="margin-top:10px"><img loading="lazy" decoding="async" src="img/sunghoon-2.jpg" alt=""><div><h3>26 / STRANGE / Gravity</h3><p>裴珍映 12.29 · WOOAH 12.29 · THE BOYZ 12.28</p><p>来源：年末发行表 eight-count / Melon</p></div></div>
 
 </section><section class="page" data-page="groups"><div class="sec" id="groups"><h2>👥 全Kpop团体档案 · IP分组 <span class="en">ARTIST</span></h2><a href="#/groups">全部档案 ›</a></div>
 <div class="filters" id="gfilters"></div>
 <div class="ggrid" id="grouplist"></div>
 <div class="card searchable" id="groupdetail"><h3>🗂 点开任意团体看档案</h3><p>共 30 个团体数据库，与星梦Kpop空间同步。ENHYPEN 为第一个同人游戏IP分组。</p></div>
 </section><section class="page" data-page="games"><div class="sec" id="games"><h2>👑 同人游戏专区 <span class="en">MAIN</span></h2><a href="#/games">进入游戏中心 ›</a></div>
-<div class="gamebanner"><img src="img/sunghoon-1.jpg" alt=""><div class="in"><h2>同人游戏专区 👑</h2><p>所有Kpop的同人 · 沉浸式互动专区（当前：ENHYPEN分组）</p><h3>与TA的心动日常 ♡<br>恋爱攻略游戏</h3><p>选择你的TA · 剧情 / 约会 / 甜蜜互动，好感90恋爱，99结婚生子。</p><a class="cta" href="enhypen/romance.html">开始心动之旅 ♡</a></div></div>
+<div class="gamebanner"><img loading="lazy" decoding="async" src="img/sunghoon-1.jpg" alt=""><div class="in"><h2>同人游戏专区 👑</h2><p>所有Kpop的同人 · 沉浸式互动专区（当前：ENHYPEN分组）</p><h3>与TA的心动日常 ♡<br>恋爱攻略游戏</h3><p>选择你的TA · 剧情 / 约会 / 甜蜜互动，好感90恋爱，99结婚生子。</p><a class="cta" href="enhypen/romance.html">开始心动之旅 ♡</a></div></div>
 <div class="gamecards">
-<a class="gcard searchable" href="enhypen/yang.html"><img src="img/sunoo-1.jpg" alt=""><div><b>羊了个羊</b><span>每日关卡 · 赢五张小卡</span></div></a>
-<a class="gcard searchable" href="enhypen/romance.html"><img src="img/jake-1.jpg" alt=""><div><b>心动来电</b><span>私信陪聊 · 同步感情</span></div></a>
-<a class="gcard searchable" href="enhypen/romance.html"><img src="img/niki-1.jpg" alt=""><div><b>偶像抽卡</b><span>每卡独属照片图鉴</span></div></a>
-<a class="gcard searchable" href="enhypen/romance.html"><img src="img/jay-1.jpg" alt=""><div><b>猜歌挑战</b><span>听试听猜歌名</span></div></a>
+<a class="gcard searchable" href="enhypen/yang.html"><img loading="lazy" decoding="async" src="img/sunoo-1.jpg" alt=""><div><b>羊了个羊</b><span>每日关卡 · 赢五张小卡</span></div></a>
+<a class="gcard searchable" href="enhypen/romance.html"><img loading="lazy" decoding="async" src="img/jake-1.jpg" alt=""><div><b>心动来电</b><span>私信陪聊 · 同步感情</span></div></a>
+<a class="gcard searchable" href="enhypen/romance.html"><img loading="lazy" decoding="async" src="img/niki-1.jpg" alt=""><div><b>偶像抽卡</b><span>每卡独属照片图鉴</span></div></a>
+<a class="gcard searchable" href="enhypen/romance.html"><img loading="lazy" decoding="async" src="img/jay-1.jpg" alt=""><div><b>猜歌挑战</b><span>听试听猜歌名</span></div></a>
 </div>
 
+
+<div class="card"><h3>🏠 ENHYPEN 宿舍养成</h3><p>动物塑宿舍日常，账号绑定，Rae无限。</p><a class="cta" href="enhypen/dorm.html">进入宿舍</a></div><div class="card"><h3>⏰ 新歌倒计时 · 回归日历</h3><div id="comeback"></div><p class="note">数据每日更新，日期以官方公告为准。</p></div>
+<div class="card"><h3>🎵 猜歌挑战</h3><p id="songq">听提示猜歌名</p><div id="songopts"></div><p id="songscore"></p></div>
+<div class="card"><h3>👤 猜成员</h3><img id="memberimg" loading="lazy" decoding="async" style="width:120px;height:120px;object-fit:cover;border-radius:16px" alt="成员照片"><div id="memberopts"></div><p id="memberscore"></p></div>
+<script>
+(function(){
+const comebacks=[["ENHYPEN 新单曲","2027-01-16"],["SEVENTEEN 回归","2027-02-01"],["aespa 回归","2027-02-15"]];
+function tick(){const el=document.getElementById('comeback');if(!el)return;const now=new Date();el.innerHTML=comebacks.map(c=>{const d=Math.ceil((new Date(c[1])-now)/864e5);return `<p><b>${c[0]}</b> ${c[1]} · 还有 ${d>0?d:0} 天</p>`}).join('')}
+tick();setInterval(tick,3600e3);
+const songs=[["吸血鬼少年出道曲 Given-Taken",["Given-Taken","Fever","Bite Me"]],["热草莓",["Fever","Drunk-Dazed","Polaroid Love"]],["咬我",["Bite Me","Sacrifice","Bills"]]];
+let si=0,ss=0;function song(){const q=songs[si%songs.length];document.getElementById('songq').textContent='提示：'+q[0];document.getElementById('songopts').innerHTML=q[1].map(o=>`<button onclick="window.__song('${o}')">${o}</button>`).join(' ')}
+window.__song=function(o){if(o===songs[si%songs.length][1][0])ss++;si++;document.getElementById('songscore').textContent='得分 '+ss;song()};song();
+const mem=[["梁祯元","jungwon"],["朴综星","jay"],["沈载伦","jake"],["朴成训","sunghoon"],["金善禹","sunoo"],["西村力","niki"],["李羲承（已退团）","heeseung"]];
+let mi=0,ms=0;function member(){const m=mem[mi%mem.length];document.getElementById('memberimg').src='img/'+m[1]+'-1.jpg';const opts=[m,mem[(mi+1)%mem.length],mem[(mi+2)%mem.length]].sort(()=>.5-Math.random());document.getElementById('memberopts').innerHTML=opts.map(o=>`<button onclick="window.__mem('${o[0]}')">${o[0]}</button>`).join(' ')}
+window.__mem=function(o){if(o===mem[mi%mem.length][0])ms++;mi++;document.getElementById('memberscore').textContent='得分 '+ms;member()};member();
+})();
+</script>
 </section><section class="page" data-page="groups"><div class="sec" id="members"><h2>👥 成员档案 · ENHYPEN分组</h2><a href="#/groups">团队故事 ›</a></div>
 <div class="members" id="memberlist"></div>
 
@@ -106,7 +142,7 @@ const MEMBERS=[
 ["sunoo","SUNOO 金善禹","Vocal","2003.6.24","约177cm","薄荷巧克力、治愈担当"],
 ["niki","NI-KI 西村力","忙内 · 主舞","2005.12.9","186cm","舞蹈压迫感、热草莓"],
 ["heeseung","HEESEUNG 李羲承","主唱 · Center（原）","2001.10.15","约181.5cm","全能ACE、回忆篇",1]];
-document.getElementById('memberlist').innerHTML=MEMBERS.map(m=>`<details class="member searchable"><summary><img src="img/${m[0]}-1.jpg" alt="${m[1]}"><div class="in"><b>${m[1]}</b>${m[6]?'<span class="badge">已退团</span>':''}<span>${m[2]} · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：${m[3]}<br>身高：${m[4]}（公开资料约数）<br>代表梗：${m[5]}</span></div></details>`).join('');
+document.getElementById('memberlist').innerHTML=MEMBERS.map(m=>`<details class="member searchable"><summary><img loading="lazy" decoding="async" src="img/${m[0]}-1.jpg" alt="${m[1]}"><div class="in"><b>${m[1]}</b>${m[6]?'<span class="badge">已退团</span>':''}<span>${m[2]} · 点开看档案 ▾</span></div></summary><div class="in"><span>生日：${m[3]}<br>身高：${m[4]}（公开资料约数）<br>代表梗：${m[5]}</span></div></details>`).join('');
 const MV=[["Don’t Forget Sweet","oftheblue · 约265万（12.29）"],["Be My Baby","UNCHILD · 约45.9万"],["사랑이 눈에 보이는 것보다 가까이 있음","成始璄 · 约31.2万"],["Goose’s Dream (Kor ver.)","Gwyn Dorado · 约30.8万"],["ZOOM","HADES · 约5万"]];
 document.getElementById('ranklist').innerHTML=MV.map((v,i)=>`<div class="row searchable"><div class="no">${i+1}${i===0?'👑':''}</div><div><b>${v[0]}</b><span>${v[1]}</span></div><div class="up">近7日新MV</div></div>`).join('');
 const B=[["梁祯元","jungwon",2,9],["朴综星","jay",4,20],["沈载伦","jake",11,15],["朴成训","sunghoon",12,8],["金善禹","sunoo",6,24],["西村力","niki",12,9],["李羲承（已退团）","heeseung",10,15]];
@@ -209,7 +245,7 @@ const GF=['全部','男团','女团','2代','3代','4代','5代','HYBE','SM','JY
 function renderGroups(){
  document.getElementById('gfilters').innerHTML=GF.map(f=>`<button class="${f===gfilter?'on':''}" onclick="gfilter='${f}';renderGroups()">${f}</button>`).join('');
  const list=GROUPS.filter(g=>gfilter==='全部'||g[2]===gfilter||g[3]===gfilter||g[4]===gfilter);
- document.getElementById('grouplist').innerHTML=list.map(g=>{const i=GROUPS.indexOf(g);const ava=g[0]==='ENHYPEN'?'<img src="img/jungwon-1.jpg" alt="ENHYPEN梁祯元">':g[0].replace(/[^A-Za-z]/g,'').slice(0,2).toUpperCase();
+ document.getElementById('grouplist').innerHTML=list.map(g=>{const i=GROUPS.indexOf(g);const ava=g[0]==='ENHYPEN'?'<img loading="lazy" decoding="async" src="img/jungwon-1.jpg" alt="ENHYPEN梁祯元">':g[0].replace(/[^A-Za-z]/g,'').slice(0,2).toUpperCase();
  return `<div class="gitem searchable" onclick="showGroup(${i})"><div class="ava">${ava}</div><b>${g[0]}${g[1]?' '+g[1]:''}</b><span>${g[2]} · ${g[3]} · ${g[4]}<br>出道 ${g[5]}</span></div>`}).join('')||'<p class="note">没有符合的团体</p>';
 }
 function showGroup(i){const g=GROUPS[i];document.getElementById('groupdetail').innerHTML=`<h3>🗂 ${g[0]}${g[1]?'（'+g[1]+'）':''} 团体档案</h3><p>${g[2]} · ${g[3]} · ${g[4]}<br>出道：${g[5]} · 粉丝名：${g[6]}<br>成员：${g[7]}</p>${g[0]==='ENHYPEN'?'<p>第一个同人游戏IP分组：<a href="enhypen/romance.html">恋爱攻略</a> · <a href="enhypen/yang.html">羊了个羊</a></p>':'<p class="note">同人游戏分组筹备中</p>'}`;
@@ -225,4 +261,10 @@ function showPage(p){if(!PAGES.includes(p))p='home';
  window.scrollTo(0,0)}
 function route(){let h=location.hash.replace(/^#\/?/,'');showPage(LEGACY[h]||h||'home')}
 window.addEventListener('hashchange',route);route();
-</script></body></html>
+</script>
+<footer style="padding:28px 18px 90px;text-align:center;color:#8a7a8a;font-size:13px;line-height:1.8">
+<div><b>星梦Kpop</b> · 粉丝同人站，非官方</div>
+<div><a href="#" onclick="alert('关于：星梦Kpop是粉丝自制站，汇集Kpop资料热点与同人游戏，与艺人及公司无关。');return false">关于我们</a> · <a href="#" onclick="alert('隐私：账号与存档保存在本机浏览器，不收集个人信息；清除浏览器数据会丢失存档。');return false">隐私说明</a> · <a href="#" onclick="alert('内容为粉丝整理，图片版权归原权利人，如有侵权请联系删除。');return false">版权声明</a></div>
+<div>© 2026 星梦Kpop</div></footer>
+<script>window.addEventListener('error',function(e){console.warn('已处理错误',e.message)});document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('img').forEach(function(i){i.onerror=function(){i.style.display='none'}})})</script>
+</body></html>
