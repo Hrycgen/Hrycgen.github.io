@@ -1,0 +1,4558 @@
+{
+ "group": "NCTWISH",
+ "female_group": false,
+ "dual_mode": false,
+ "source_file": "素材-NCTWISH润色版.md",
+ "chapters": [
+  {
+   "index": 1,
+   "title": "共通线《星光愿望》",
+   "type": "common",
+   "member": null,
+   "retired": false,
+   "intro": "相遇→熟悉→心动，第20幕好感90确认恋爱，恋爱日常与小冲突和好，第33幕感情99求婚，结婚→生子→家庭日常→多年后。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Sion，宽松卫衣，神情专注",
+     "declared_chars": 99,
+     "text": "隔音玻璃后，Sion摘下一边耳机，把刚烤好的盐面包掰成两半，大的那块推给你：“先吃，副歌那句我陪你再磨三遍。”你咬下去，麦香混着黄油味。他在歌词纸边写下你的名字，又很快用掌心盖住，只露出一道铅笔痕。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 2,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Riku，针织衫，捧着杯子取暖",
+     "declared_chars": 92,
+     "text": "你端着托盘找不到空位，Riku从窗边探出身子招手，针织衫袖口沾了奶泡：“こっち、こっち！这边阳光刚好。”他把自己的草莓拿铁往里挪，椅子拉开时还不忘提醒你小心台阶，活像刚完成一支即兴舞。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 3,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Yushi，舞台装，耳返闪着微光",
+     "declared_chars": 93,
+     "text": "幕布缝里漏出欢呼，Yushi扶了扶耳返，低头把你的流程单折到正确一页，只说：“下一首，站我左边。”工作人员递水，他先拧松瓶盖才给你。灯光扫过来时，他侧身挡住刺眼的那束，肩膀离你只有一拳。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 4,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Jaehee，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 92,
+     "text": "Jaehee把眼镜推回鼻梁，书页间夹着练声便签，上面画满小太阳。他小声哼了两句新旋律，问你：“这一句像不像清晨推开窗？”你点头，他立刻把歌名写成你的生日数字，笔尖在纸上敲出轻快的节奏。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 5,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Ryo，花衬衫，墨镜推到头顶",
+     "declared_chars": 86,
+     "text": "Ryo把墨镜推到头顶，踩着池边水花滑到你面前，偏不肯承认差点摔倒：“刚才那叫水上漂移，你看错了。”他递来冰镇香蕉牛奶，瓶身还挂着水珠，又抢先占了遮阳伞下最凉快的位置留给你。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 6,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Sakuya，浅粉外套，笑意藏不住",
+     "declared_chars": 88,
+     "text": "樱花落在Sakuya浅粉外套肩头，他先微微欠身，才伸手替你摘下发间的花瓣：“失礼了，这样就不会带进教室。”他把花瓣夹进你的笔记本，认真标注日期，耳根却在你道谢时悄悄泛起一点红。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 7,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Sion，练舞服，额角细汗",
+     "declared_chars": 87,
+     "text": "清晨六点，Sion已经把练习室镜面擦净，额角带着细汗，见你抱着早餐进来便接过袋子：“队长先试毒，面包归我，牛奶归你。”他分好食物才放音乐，数拍子的声音稳得像给所有人留了退路。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 8,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Riku，薄外套，逆光里轮廓柔和",
+     "declared_chars": 92,
+     "text": "天台栏杆被晚霞染成橘色，Riku踩着节拍转了个圈，薄外套下摆扬起：“看好了，这段freestyle只跳一次。”你举起手机，他反而凑近镜头比耶，笑得毫无包袱，收尾时还夸张地向你鞠躬谢幕。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 9,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Yushi，白T恤，头发被风吹乱",
+     "declared_chars": 87,
+     "text": "海浪一层层拍着栈道，Yushi白T恤被吹得贴在身上，他却只盯着你被吹乱的头发，伸手替你别到耳后：“别动。”说完他自己先移开视线，把捡到的贝壳放进你掌心，壳内侧有一道浅浅的粉。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 10,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Jaehee，清爽造型，认真签着名字",
+     "declared_chars": 89,
+     "text": "签售长桌前，Jaehee签完名字没有立刻递回专辑，而是在页角画了个小话筒：“下次见面，我唱你点的那首。”队伍往前挪，他仍抬头确认你拿到贴纸，清亮的嗓音穿过嘈杂，准确落进你耳朵里。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 11,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Ryo，格纹衬衫，盘腿而坐",
+     "declared_chars": 95,
+     "text": "野餐垫上摊着没拼完的拼图，Ryo盘腿坐着，格纹衬衫袖子卷到手肘，抢先找到缺失的边角：“别用哄小孩的语气夸我，夸我眼力好。”他把最后一块留给你，自己举着汽水当起了裁判，表情严肃得像在主持决赛。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 12,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Sakuya，工装外套，手腕系着入场带",
+     "declared_chars": 87,
+     "text": "远处鼓点震得草地发麻，Sakuya手腕上的入场带被风掀起，他先确认你站稳，才跟着节奏轻轻点头：“如果太吵，我们去后面听。”你摇头，他便把多余的耳塞收进口袋，陪你把整首歌听完。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 13,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Sion，复古夹克，摆着搞怪姿势",
+     "declared_chars": 88,
+     "text": "老街照相馆里，Sion穿着复古夹克对镜头做鬼脸，闪光灯亮起前却悄悄把你拉到光线最好的位置：“队长负责搞怪，你负责好看。”照片洗出来，他先看你的表情，确认没闭眼才满意地装进纸袋。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 14,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Riku，休闲外套，手里抱着歌词本",
+     "declared_chars": 90,
+     "text": "公司走廊的海报墙边，Riku抱着歌词本倒着走路，差点撞上饮水机还嘴硬：“ダンスの神様在保护我。”你笑出声，他立刻把新编的舞步拆成四拍教你，鞋尖在地板上敲得又轻又准，还冲你眨了下眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 15,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Yushi，透明雨伞下，发梢微湿",
+     "declared_chars": 88,
+     "text": "雨后街道映着霓虹，Yushi撑着透明伞，发梢还滴着水，伞面却大半偏向你这边。他只低声说：“水洼，绕开。”你跨过去时，他的手虚扶在你肘边，等你站稳才收回，自己的肩头已经湿了一片。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 16,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Jaehee，围裙系得歪歪扭扭",
+     "declared_chars": 91,
+     "text": "宿舍厨房里，Jaehee围裙系得歪歪扭扭，锅里的蜂蜜柠檬水咕嘟冒泡。他舀起一勺吹了又吹，递到你唇边：“主唱认证，嗓子不舒服就喝这个。”你说太甜，他立刻记在冰箱便利贴上，下次少放一勺。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 17,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Ryo，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 88,
+     "text": "夜市灯串下，Ryo兜帽半戴，举着两串烤年糕让你先选，神情却比平时认真：“我不是小孩子，所以这句话我只说一次——我想一直陪你逛下去。”你接过年糕，他立刻别开脸，假装研究摊位招牌。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 18,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Sakuya，长围巾裹住下巴，呵出白气",
+     "declared_chars": 87,
+     "text": "雪花落在长围巾上，Sakuya呵出一团白气，把暖手宝塞进你口袋时还先征求同意：“可以吗？你的手太凉了。”路灯把影子拉长，他刻意走在靠车的一侧，步子放得很慢，像怕惊扰这条雪街。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 19,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Sion，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 90,
+     "text": "深夜便利店的玻璃门叮咚一响，Sion拎着夜宵袋子进来，睡衣外套口袋里还塞着你爱吃的布丁：“练习结束第一件事，就是确认你有没有好好吃饭。”他把热饭团掰开吹凉，先递给你，自己才拆面包。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 20,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Riku，冲锋衣拉链拉到顶",
+     "declared_chars": 88,
+     "text": "山顶云海翻涌，Riku把冲锋衣拉链拉到顶，平时最爱闹的人此刻声音发紧：“好感都到九十了，再装傻就太过分了，做我女朋友吧。”你点头，他原地蹦了两下，又赶紧牵住你，怕风把答案吹走。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 21,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Yushi，宽松卫衣，神情专注",
+     "declared_chars": 89,
+     "text": "确认关系后的第一次录音，Yushi摘下耳机，把新歌里最难的那句单独唱给你听，声音轻得像贴着耳边：“这句，只给你。”调音师敲玻璃催进度，他才慢吞吞戴回耳机，嘴角那点笑意藏都藏不住。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 22,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Jaehee，针织衫，捧着杯子取暖",
+     "declared_chars": 91,
+     "text": "咖啡小店靠窗的位置，Jaehee捧着杯子取暖，忽然把耳机分你一半，里面是他清晨刚录的哼唱：“歌名还没定，你来取。”你随口说的词被他郑重写进备忘录，还标注了日期和天气，像收藏一件宝贝。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 23,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Ryo，舞台装，耳返闪着微光",
+     "declared_chars": 88,
+     "text": "舞台侧幕灯光闪烁，Ryo耳返还亮着，趁换装间隙溜到你身边，把彩带系在你手腕上：“这是胜利标记，不许摘。”工作人员喊他上场，他倒退着走，还不忘提醒你散场后在老地方等他，不许先走。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 24,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Sakuya，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 92,
+     "text": "窗边的光斑停在摊开的书页上，Sakuya推了推眼镜，把夹着樱花瓣的笔记本推回来：“上次那片花还在，所以我们的约定也还在。”他说话仍旧礼貌克制，手指却在桌下轻轻碰了碰你的指尖，没有躲开。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 25,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Sion，花衬衫，墨镜推到头顶",
+     "declared_chars": 91,
+     "text": "夏日泳池边，Sion花衬衫湿了一角，墨镜推到头顶，正把西瓜最甜的中心挖出来放进你碗里：“队长特权，甜的先给你。”你喂他一块，他立刻得寸进尺地要求下次野餐也由他负责菜单，面包必须上桌。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 26,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Riku，浅粉外套，笑意藏不住",
+     "declared_chars": 89,
+     "text": "因为你忘了回消息，Riku在樱花小道上别扭了半天，浅粉外套口袋里却藏着草莓气泡水：“ごめん，我不该闹脾气，但你也要哄我一下。”你接过饮料，他立刻原谅全世界，拉着你去追飘落的花瓣。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 27,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Yushi，练舞服，额角细汗",
+     "declared_chars": 89,
+     "text": "清晨练习室里，Yushi练完舞靠在镜子边，额角细汗未干，见你进来只拍了拍身边地板：“坐。”你坐下，他把冰水贴在你手背上降温，又低声哼起主唱段落，唱到一半停下，确认你还在听才继续。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 28,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Jaehee，薄外套，逆光里轮廓柔和",
+     "declared_chars": 88,
+     "text": "纪念日的天台上，Jaehee薄外套被晚风吹起，他没有准备贵重礼物，只把这一年写给你的歌串成一首，站在栏杆边清唱：“每一句都是真的。”唱到副歌，他伸出手，等你把掌心放上去才继续。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 29,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Ryo，白T恤，头发被风吹乱",
+     "declared_chars": 85,
+     "text": "海边栈道上，你说Ryo像弟弟，他立刻停下脚步，白T恤被海风吹得鼓起：“再说一次，我就把你的冰淇淋吃掉。”你笑着改口夸他可靠，他这才满意，把伞往你这边倾，自己晒得眯起眼睛。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 30,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Sakuya，清爽造型，认真签着名字",
+     "declared_chars": 90,
+     "text": "签售长桌后，Sakuya认真签完最后一本，抬头看见你站在人群外，立刻起身微微欠身：“让你久等了，今天也辛苦了。”他把准备好的热可可递给你，杯套上写着你的名字，字迹一笔一画格外工整。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 31,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Sion，格纹衬衫，盘腿而坐",
+     "declared_chars": 90,
+     "text": "公园草坪上，Sion格纹衬衫袖口沾了草屑，盘腿坐在野餐垫边给你切面包，边切边汇报行程：“下周三空出来，陪你去看那家书店。”你靠在他肩上，他便放轻动作，连呼吸都跟着慢下来陪你晒太阳。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 32,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Riku，工装外套，手腕系着入场带",
+     "declared_chars": 87,
+     "text": "音乐节草地上鼓点正盛，Riku工装外套口袋里塞满荧光棒，他把最亮的那支别在你包上：“这样人再多，我也能一眼找到你。”副歌响起，他拉着你跳起自创的舞步，周围的人都跟着笑了起来。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 33,
+     "title": "婚礼草坪",
+     "scene": "婚礼草坪",
+     "appearance": "Yushi，笔挺西装，胸花别得端正",
+     "declared_chars": 90,
+     "text": "婚礼草坪的白纱与鲜花间，Yushi穿着笔挺西装单膝跪地，胸花别得端正，话却比平时更少：“感情到九十九了，嫁给我，好吗？”戒指盒在他手里微微发抖，你点头那一刻，他低头吻了吻你的指尖。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 34,
+     "title": "新家客厅",
+     "scene": "新家客厅",
+     "appearance": "Jaehee，家居服，袖子挽到手肘",
+     "declared_chars": 88,
+     "text": "新家客厅还堆着纸箱，Jaehee家居服袖子挽到手肘，站在夕阳里给你唱结婚誓言改成的歌：“以后每个清晨，我都唱给你听。”你把婚戒转正，他立刻停下，认真确认戒指戴稳了才继续唱下去。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 35,
+     "title": "婴儿房",
+     "scene": "婴儿房",
+     "appearance": "Ryo，柔软睡衣，动作放得极轻",
+     "declared_chars": 87,
+     "text": "婴儿房的小夜灯亮着，Ryo穿着柔软睡衣，动作放得极轻，把星星风铃挂正后回头看你：“我查了三遍说明书，这次绝对没装反。”他嘴上逞强，手却一直护在你腰后，生怕你弯腰碰到摇篮边角。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 36,
+     "title": "医院走廊",
+     "scene": "医院走廊",
+     "appearance": "Sakuya，外套披在肩上，眼圈微红",
+     "declared_chars": 91,
+     "text": "医院走廊晨光透过窗帘，Sakuya外套披在肩上，眼圈微红，抱着刚出生的宝宝时先向护士道谢，才转头看你：“辛苦了，他和你一样好看。”他把宝宝轻轻放回你怀里，自己站在床边，笑得像个少年。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 37,
+     "title": "幼儿园门口",
+     "scene": "幼儿园门口",
+     "appearance": "Sion，休闲装，弯腰系着小鞋带",
+     "declared_chars": 90,
+     "text": "幼儿园门口彩色滑梯旁，Sion弯腰给孩子系小鞋带，系完还检查两遍才起身：“爸爸送你到门口，妈妈来接你，好不好？”孩子扑进他怀里，他抱起来转了半圈，又回头朝你眨眼，像完成了一件大事。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 38,
+     "title": "家庭野餐",
+     "scene": "家庭野餐",
+     "appearance": "Riku，亲子装，笑得毫无防备",
+     "declared_chars": 85,
+     "text": "家庭野餐的餐布上摆满水果，Riku穿着亲子装追着风筝跑，线轴却交到孩子手里：“たかい、たかい！再放高一点！”风筝升起时他回头找你，举起相机把你和孩子的笑脸一起装进取景框。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 39,
+     "title": "周年餐厅",
+     "scene": "周年餐厅",
+     "appearance": "Yushi，深色衬衫，袖扣闪着光",
+     "declared_chars": 87,
+     "text": "周年餐厅烛光摇曳，Yushi深色衬衫袖扣闪着光，把切好的牛排推到你面前，只说：“这些年，谢谢你。”话不多，他却记得你不吃生的那一块，又把自己那份换给你，动作自然得像呼吸一样。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 40,
+     "title": "老照片墙前",
+     "scene": "老照片墙前",
+     "appearance": "Jaehee，针织开衫，指尖轻抚相框",
+     "declared_chars": 88,
+     "text": "老照片墙前，Jaehee针织开衫的袖口有些起球，指尖轻抚过你们年轻时的合影，忽然哼起当年那首歌：“头发白了，我也唱给你听。”你靠在他肩上，照片里的少年和眼前的他，笑容一模一样。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title": "Sion 个人线（队长）",
+   "type": "personal",
+   "member": "Sion",
+   "retired": false,
+   "intro": "队长Sion温柔可靠、爱做计划也爱面包，从相遇到熟悉心动，第20幕好感90确认恋爱，第33幕感情99求婚，之后结婚生子、家庭日常与多年后。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Sion，宽松卫衣，神情专注",
+     "declared_chars": 93,
+     "text": "隔音玻璃后，Sion摘下一侧耳机，在歌词纸上圈出第三遍要改的尾音。你刚推门，他先把纸袋推过来：“盐面包还温着，你先吃，我确认完这一句就来。”袋口贴着弟弟们的名字，唯独你那份多画了个小勾。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 2,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Sion，针织衫，捧着杯子取暖",
+     "declared_chars": 92,
+     "text": "你盯着菜单犹豫太久，Sion把两杯都点了，推来少糖那杯：“上次你说全糖像喝糖浆，我记在备忘录第一行了。”他说完低头整理吸管纸套，耳朵有点红，还顺手替弟弟们打包了可颂。店员都认得你们了。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 3,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Sion，舞台装，耳返闪着微光",
+     "declared_chars": 89,
+     "text": "上台前一分钟，Sion挨个拍弟弟们的肩确认耳返，最后停在你面前，替你把通行证翻正：“别站升降台那边，结束后在左侧等我。”幕布拉开，他回头比了个放心的手势，步子稳得像排练过一百遍。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 4,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Sion，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 93,
+     "text": "你查资料查到打哈欠，Sion把行程表摊开，拿铅笔给你划出休息段：“先睡二十分钟，我到点叫你，剩下的我陪你对。”他把自己的外套叠成枕头推过来，又低头替忙内改起了日程备注。窗边光落在他发梢。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 5,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Sion，花衬衫，墨镜推到头顶",
+     "declared_chars": 90,
+     "text": "弟弟们在水里闹成一团，Sion站在池边数人头，数到你时停了停，把防晒霜递过来：“肩膀也要涂，你上次晒伤，疼了三天还嘴硬。”他转身去捞漂走的拖鞋，冷幽默地宣布自己是今日救生员兼保姆。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 6,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Sion，浅粉外套，笑意藏不住",
+     "declared_chars": 93,
+     "text": "花瓣落在你发间，Sion抬手想摘，又先问了一句：“可以吗？摘完我请你吃红豆面包，算手工费。”你点头，他摘得很轻，顺手把花瓣夹进计划本，说要留作今天的书签，日期都写好了。你耳根也跟着发热。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 7,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Sion，练舞服，额角细汗",
+     "declared_chars": 96,
+     "text": "六点半的练习室只有你们，Sion把音响音量调小，先带你热身再纠队形：“膝盖别锁死，疼就停，计划里没有带伤硬撑这一项。”休息时他分你半个奶油包，自己那半还留给没吃早饭的弟弟。晨光洒满了整面镜子。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 8,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Sion，薄外套，逆光里轮廓柔和",
+     "declared_chars": 88,
+     "text": "排练结束，Sion靠着栏杆核对明天的集合时间，忽然把手机递给你看日落照片：“这张没拍糊吧？我想设成壁纸，理由暂时保密。”你追问，他立刻低头订晚饭，安排得明明白白，就是不肯多说。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 9,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Sion，白T恤，头发被风吹乱",
+     "declared_chars": 93,
+     "text": "你说想吃海边那家限定面包，Sion第二天就排了路线，末班车、排队时间都标好：“赶不上也没关系，备选店我查了三家。”他把刚出炉的面包掰开，先吹凉了才递给你，自己吃边角料。海浪声一阵阵涌来。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 10,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Sion，清爽造型，认真签着名字",
+     "declared_chars": 94,
+     "text": "签售间隙，Sion在桌下悄悄活动手腕，看见你递水，立刻坐直：“我没事，倒是你站了两小时，换班表我刚跟经纪人确认过。”他签下一张时多写了句加油，字迹工整，像在批作业。他活动手腕时还冲你眨眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 11,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Sion，格纹衬衫，盘腿而坐",
+     "declared_chars": 86,
+     "text": "野餐垫上摆满他列清单买的东西，连湿巾都分了两种。Sion把草莓推到你手边：“弟弟们抢食太快，我提前给你藏了一盒，别声张。”话音刚落，忙内探头，他面不改色地把盒子往你身后挪。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 12,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Sion，工装外套，手腕系着入场带",
+     "declared_chars": 94,
+     "text": "人潮涌过来，Sion先把弟弟们送到集合点，再回来找你，手里举着两瓶水：“跟紧我，丢了的话，我的计划表要多一栏寻人启事。”你笑出声，他也笑，却始终走在靠人流的那一侧。入场带在他腕上晃个不停。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 13,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Sion，复古夹克，摆着搞怪姿势",
+     "declared_chars": 94,
+     "text": "老板让你俩摆亲密点，Sion僵了半秒，立刻去搬道具椅子掩饰：“先拍正经的，搞怪的我来，面包头套归我。”快门响时他却悄悄往你这边偏了偏，照片洗出来，他先确认你拍得好不好看。墙上挂满了旧照片。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 14,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Sion，休闲外套，手里抱着歌词本",
+     "declared_chars": 95,
+     "text": "你抱着一摞资料差点撞门，Sion侧身挡住门框，接过最上面几本：“下次分两次拿，或者直接喊我，队长就是干这个的。”他陪你走到电梯口，还不忘提醒弟弟们把练习室的灯关掉。电梯门合上前他还挥了挥手。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 15,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Sion，透明雨伞下，发梢微湿",
+     "declared_chars": 91,
+     "text": "伞面大半偏在你这边，他半边肩膀都湿了还嘴硬：“我这是新式降温，夏天限定。”你把伞推回去，他顺势把你的包换到自己手里，绕开每个水洼，像在走一条提前勘察好的路线。你们踩着水光慢慢往前走。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 16,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Sion，围裙系得歪歪扭扭",
+     "declared_chars": 92,
+     "text": "他给弟弟们煮拉面，单独给你留了煎蛋，围裙带子系得乱七八糟。你伸手帮他重系，他立刻低头数鸡蛋：“还剩四个，明早做三明治刚好。”数完才小声补一句，谢谢你离他这么近。锅里的汤咕嘟咕嘟冒着泡。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 17,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Sion，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 95,
+     "text": "你想吃的摊位排长队，Sion把小吃塞给你，自己去排队，还发来实时进度：“前面还有六个人，你慢慢吃，别烫着。”回来时他额头冒汗，却先检查你那份凉了没有，自己的串都快凉透了。灯串在头顶轻轻摇晃。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 18,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Sion，长围巾裹住下巴，呵出白气",
+     "declared_chars": 94,
+     "text": "你手冻得发僵，他从口袋掏出暖宝宝，撕开贴在你手心，又把围巾绕给你一半：“计划里写了降温，是我没提醒你，算我的。”雪落在他睫毛上，他眨眨眼，冷幽默地说自己快成雪人队长了。路灯把雪地照得发亮。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 19,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Sion，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 94,
+     "text": "凌晨赶行程，他拎着夜宵袋在便利店门口等你，袋里按人头分好，还贴了名字：“你的没放香菜，弟弟们的我也确认过了。”你问他累不累，他把热豆浆塞给你，说看见你就不算白熬。玻璃门在身后叮咚响了一声。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 20,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Sion，冲锋衣拉链拉到顶",
+     "declared_chars": 96,
+     "text": "日出前他把计划本翻到最后一页，上面只写着你的名字和一句告白，字改了好几遍：“我想了很久，恋爱这件事，能不能让我排进你往后的人生里？”你点头，好感90，他立刻掏出保温杯庆祝。云海在脚下慢慢翻涌。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 21,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Sion，宽松卫衣，神情专注",
+     "declared_chars": 93,
+     "text": "恋爱后第一次录音，他把你的名字写进感谢名单草稿，又怕太张扬，改成小小的缩写：“等公开那天，我要念得比副歌还响。”录完他先问你耳朵累不累，再去确认弟弟们的和声部分。耳机线垂在他肩头轻轻晃。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 22,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Sion，针织衫，捧着杯子取暖",
+     "declared_chars": 97,
+     "text": "纪念日他做了三套方案，天气、排队、你的心情都算进去，最后选了这家小店：“计划再全，也不如你坐在对面。”他把蛋糕上唯一的草莓叉给你，自己吃奶油，还认真点评面包胚的松软度。窗外人流慢慢从玻璃前经过。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 23,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Sion，舞台装，耳返闪着微光",
+     "declared_chars": 95,
+     "text": "巡演忙到一周没见，他下台第一件事是确认你吃没吃饭，视频里还举着盒饭给你看：“我吃完了，你也拍给我，不许拿面包糊弄。”弟弟们在后面起哄，他耳朵红着，硬把话题拐回明天的彩排。幕布后欢呼声还没停。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 24,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Sion，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 94,
+     "text": "你备考焦虑，他陪你把复习表拆到每天，错题本都编了号：“今天只攻这一章，攻不下就吃面包，明天再战。”他讲题讲到一半打哈欠，还坚持把最后一道确认完，才趴在桌边睡着。窗边的阳光一点点挪到书页上。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 25,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Sion，花衬衫，墨镜推到头顶",
+     "declared_chars": 93,
+     "text": "你学游泳呛了水，他立刻扶住你，嘴上冷幽默：“队长救援服务，收费一个拥抱。”确认你没事后，他把浮板、毛巾、温水排成一列，像摆急救站，还叮嘱弟弟们不许往你这边泼水。遮阳伞的影子罩住你们两个。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 26,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Sion，浅粉外套，笑意藏不住",
+     "declared_chars": 94,
+     "text": "小吵架后他没辩解，沿着去年走过的路陪你慢慢走，手里拎着你爱吃的面包：“是我把计划排太满，忘了问你累不累，对不起。”你接过面包，他才松口气，把明天的行程当场删掉一半。花瓣落在他肩头也没去拂。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 27,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Sion，练舞服，额角细汗",
+     "declared_chars": 95,
+     "text": "你陪他晨练，他教你最简单的律动，数拍子数得一本正经：“一二三四，你跳错了也没关系，我跟着你错。”音乐停下，他把水递到你嘴边，又去叫赖床的弟弟们，顺手把你的外套叠好。镜子里映出你们并排的身影。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 28,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Sion，薄外套，逆光里轮廓柔和",
+     "declared_chars": 95,
+     "text": "他把这一年的合照做成小册子，每页都标了日期和地点，最后一页空着：“下一页留给明年，地点你定，我负责把计划做满。”你翻到他偷拍你吃面包那张，他立刻去收晾着的衣服掩饰害羞。晚霞把栏杆染成橘粉色。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 29,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Sion，白T恤，头发被风吹乱",
+     "declared_chars": 92,
+     "text": "涨潮前他查好时间，拉你去捡贝壳，捡到好看的先洗干净才放进你口袋：“这颗像小面包，归你，这颗像我，归你管。”回去路上他背着你的包，还不忘给弟弟们带海边限定的点心。浪花一层层拍在栈道边上。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 30,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Sion，清爽造型，认真签着名字",
+     "declared_chars": 87,
+     "text": "有粉丝问他理想型，Sion握笔的手顿了顿，笑着答得滴水不漏，转头却在休息室小声跟你汇报：“刚才那题我答得怎么样？满分一百，你打几分？”你说九十九，他立刻追问扣掉的那一分在哪。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 31,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Sion，格纹衬衫，盘腿而坐",
+     "declared_chars": 91,
+     "text": "他躺在野餐垫上枕着你的包，难得什么都不安排，只数云的形状：“今天计划表只有一项，陪你发呆，执行得还不错吧？”弟弟们打来电话问晚饭，他闭着眼报出菜单，早就订好了。云朵慢慢飘过你们头顶。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 32,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Sion，工装外套，手腕系着入场带",
+     "declared_chars": 92,
+     "text": "压轴曲唱完，他在后台找到你，汗还没擦就先确认你有没有被挤到：“明天休息，我订了你想去的那家面包店，靠窗的位置。”他说这话时摸了摸口袋，像藏着什么，耳尖悄悄红了。远处鼓点还没完全停下来。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 33,
+     "title": "婚礼草坪",
+     "scene": "婚礼草坪",
+     "appearance": "Sion，笔挺西装，胸花别得端正",
+     "declared_chars": 95,
+     "text": "草坪上他单膝跪地，戒指盒打开前先深呼吸三次，计划本里演练的台词全忘了：“往后的每一天，我都想先确认你过得好不好，你愿意嫁给我吗？”你点头，感情99，他抖着手给你戴上戒指。鲜花和白纱映着晴空。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 34,
+     "title": "新家客厅",
+     "scene": "新家客厅",
+     "appearance": "Sion，家居服，袖子挽到手肘",
+     "declared_chars": 93,
+     "text": "婚礼当晚搬进新家，纸箱堆满客厅，他先把床和热水器确认好，才坐在地板上陪你吃外卖：“家不用一次收拾完，我们有一辈子慢慢排。”他把婚戒转了转，笑得像刚完成人生最重要的计划。夕阳铺满了木地板。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 35,
+     "title": "婴儿房",
+     "scene": "婴儿房",
+     "appearance": "Sion，柔软睡衣，动作放得极轻",
+     "declared_chars": 94,
+     "text": "得知你怀孕后，他把婴儿房的清单列了三页，插座、夜灯、摇篮高度全确认过：“你只管休息，组装这种粗活归队长。”他蹲着拧螺丝，哼着走调的儿歌，还把面包造型的抱枕摆在摇篮边。星星风铃在摇篮边轻晃。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 36,
+     "title": "医院走廊",
+     "scene": "医院走廊",
+     "appearance": "Sion，外套披在肩上，眼圈微红",
+     "declared_chars": 93,
+     "text": "产检等结果时他来回踱步，手里攥着产检本，页角都捏皱了：“医生说一切都好，我再确认一遍才放心。”听见宝宝心跳，他眼圈一下红了，立刻低头去给你倒温水，怕你看见他哭。走廊的晨光透过窗帘洒进来。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 37,
+     "title": "幼儿园门口",
+     "scene": "幼儿园门口",
+     "appearance": "Sion，休闲装，弯腰系着小鞋带",
+     "declared_chars": 96,
+     "text": "孩子第一天上幼儿园，他蹲在门口系了三遍鞋带，又把小面包塞进书包侧兜：“想爸爸妈妈就吃一口，放学我第一个来接你。”孩子跑进去，他站在原地看了很久，才牵起你的手往回走。彩色滑梯旁传来孩子们的笑声。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 38,
+     "title": "家庭野餐",
+     "scene": "家庭野餐",
+     "appearance": "Sion，亲子装，笑得毫无防备",
+     "declared_chars": 90,
+     "text": "野餐垫上他被孩子当马骑，还不忘把水果切成小块推到你面前：“队长兼坐骑兼厨师，今天工资是一个吻。”弟弟们来蹭饭，他照旧按人头分好，最后把最大的那块面包留给了你。你靠着他肩膀笑个不停。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 39,
+     "title": "周年餐厅",
+     "scene": "周年餐厅",
+     "appearance": "Sion，深色衬衫，袖扣闪着光",
+     "declared_chars": 93,
+     "text": "结婚纪念日他没订花，订了你念叨半年的面包店联名蛋糕，蜡烛点上才说：“花会谢，面包能吃，我这叫务实浪漫。”他把新一年的家庭计划推给你看，第一行写着，每周陪你散步三次。烛光映得他眼睛亮亮的。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 40,
+     "title": "老照片墙前",
+     "scene": "老照片墙前",
+     "appearance": "Sion，针织开衫，指尖轻抚相框",
+     "declared_chars": 94,
+     "text": "多年后他指着照片墙慢慢讲，哪年巡演、哪年孩子上学，日期记得比谁都清：“计划表换了几十本，第一页永远是你。”他把老花镜推给你，笑着说下辈子还要早点遇见，先请你吃面包。相框里全是这些年的笑脸。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title": "Riku 个人线（气氛担当）",
+   "type": "personal",
+   "member": "Riku",
+   "retired": false,
+   "intro": "活泼元气的舞蹈担当，直球又爱用动作表达；好感90确认恋爱，感情99求婚结婚生子，陪你从雨后街道走到老照片墙前。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Riku，透明雨伞下，发梢微湿",
+     "declared_chars": 98,
+     "text": "水洼映着霓虹，你踩空半步，Riku撑着透明伞横跨过来，伞面大半偏向你，发梢滴水还咧嘴：“yabai，差点让你在水坑里开演唱会啦！”他把草莓气泡水塞给你，又原地小跳抖掉鞋面水珠，动作像刚编好的舞步。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 2,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Riku，围裙系得歪歪扭扭",
+     "declared_chars": 90,
+     "text": "宿舍厨房锅盖被蒸汽顶得哐哐响，Riku围裙系歪了还拿锅铲当麦克风，扭着肩喊：“今日主厨Riku，试吃员只能是你！”你尝了口偏咸的炒饭，他立刻加水补救，边搅边数拍子，慌乱里全是元气。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 3,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Riku，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 88,
+     "text": "夜市灯串下人挤人，Riku兜帽半戴，一手举着章鱼烧，一手护在你身后防撞。他把第一颗吹凉递来：“小心烫，我先替你侦察过了。”酱汁沾到他嘴角，他还得意地用纸巾擦出个夸张的谢幕动作。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 4,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Riku，长围巾裹住下巴，呵出白气",
+     "declared_chars": 87,
+     "text": "雪落在肩头，Riku长围巾裹住下巴，只露一双亮眼睛。他忽然倒退着走，脚尖在雪地划出心形，又赶紧踩平：“刚才那个不算，等我练熟了再正式画给你看！”白气一团团冒，他笑得肩膀直抖。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 5,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Riku，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 88,
+     "text": "深夜便利店门铃叮咚，Riku穿着睡衣外套冲进来，夜宵袋子晃得哗哗响。他把你爱吃的布丁藏在饭团后面，眨眼说：“最后一盒，我用舞蹈老师的威严抢下来的。”结账时他还对收银台鞠了个躬。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 6,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Riku，冲锋衣拉链拉到顶",
+     "declared_chars": 87,
+     "text": "山顶风大，Riku冲锋衣拉链拉到顶，头发被吹成小旗子。他张开双臂对云海喊了声sugoi，回头把暖手宝塞进你掌心：“手先借我暖着，下山我再还你一杯热可可。”说完还蹦了两下取暖。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 7,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Riku，宽松卫衣，神情专注",
+     "declared_chars": 86,
+     "text": "录音棚隔音玻璃后，Riku戴着耳机反复抠一句尾音，卫衣袖口被他捏皱。录完他冲出来，眼睛发亮：“听见没，最后那个转音，我是想着你唱的！”你还没答，他已跟着节拍在走廊转了个圈。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 8,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Riku，针织衫，捧着杯子取暖",
+     "declared_chars": 89,
+     "text": "咖啡小店木桌边，Riku捧着杯子取暖，针织衫袖口盖住半只手。他把拉花推给你看，奶泡歪成小狗耳朵：“店员说这是爱心，我觉得更像我跳错步的样子。”你笑出声，他立刻把糖包排成一排鼓掌。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 9,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Riku，舞台装，耳返闪着微光",
+     "declared_chars": 86,
+     "text": "舞台侧幕后欢呼一阵阵涌来，Riku耳返闪着微光，上台前还在活动脚踝。他忽然凑近，语速飞快：“等下副歌我会看你这边，你挥手我就跳得更高，约好了！”灯亮起，他一个滑步冲进光里。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 10,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Riku，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 86,
+     "text": "午后光线斜斜切过桌面，Riku眼镜滑到鼻尖，盯着舞蹈编排图发呆。你抽走他手里的笔，他才回神，小声说：“这段队形我想了三天，刚才突然知道该怎么排了。”他在页边画了个小小的你。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 11,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Riku，花衬衫，墨镜推到头顶",
+     "declared_chars": 89,
+     "text": "泳池边水光晃眼，Riku花衬衫敞着，墨镜推到头顶，端着冰镇西瓜小跑过来。他把最甜的中间一块叉给你：“补充体力，下午我教你那支新舞，保证不让你摔。”话没说完，他先被水花溅得跳起来。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 12,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Riku，浅粉外套，笑意藏不住",
+     "declared_chars": 93,
+     "text": "樱花瓣落在Riku浅粉外套上，他教你即兴舞步，手掌虚扶你的手腕数拍：“一、二、转身——对，就是这样，你比我学得快！”距离拉近，他耳尖发烫，赶紧转圈去接飘落的花瓣，嘴里还念着sakura。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 13,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Riku，练舞服，额角细汗",
+     "declared_chars": 86,
+     "text": "清晨练习室镜面蒙雾，Riku练舞服后背湿了一片，还在抠一个落地动作。你递毛巾，他接过搭在头上装鬼脸：“被你看见我摔了三次，保密费是一顿早餐。”说完他重新起跳，这次稳稳落地。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 14,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Riku，薄外套，逆光里轮廓柔和",
+     "declared_chars": 87,
+     "text": "天台栏杆被晚霞染成橘粉，Riku薄外套被风鼓起，难得安静地趴着看远处。他把一侧耳机递给你：“这首歌的鼓点像心跳，我最近练舞总想起你。”你接过耳机，他立刻别开脸，脚尖不停点地。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 15,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Riku，白T恤，头发被风吹乱",
+     "declared_chars": 88,
+     "text": "海边栈道浪花拍岸，Riku白T恤被海风吹得贴在身上，头发乱成一团。他沿着木板跳格子，跳到你面前刹住：“如果下次巡演去海边城市，我第一个把定位发给你。”海鸥叫了一声，像替他答应。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 16,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Riku，清爽造型，认真签着名字",
+     "declared_chars": 91,
+     "text": "签售长桌上彩色笔排成一排，Riku低头认真签名，手腕转得飞快。轮到你，他在专辑内页多画了个小太阳，压低声音说：“这一页是专属的，别人都没有。”抬头时他笑得太明显，被工作人员咳嗽提醒。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 17,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Riku，格纹衬衫，盘腿而坐",
+     "declared_chars": 90,
+     "text": "公园草坪野餐垫上，Riku格纹衬衫袖子卷起，盘腿给你演示新编的手势舞。他越教越起劲，干脆站起来跳完整段，气喘吁吁问：“好看吗？这支舞我还没给成员看过。”草屑沾在他裤脚，你替他拍掉。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 18,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Riku，工装外套，手腕系着入场带",
+     "declared_chars": 87,
+     "text": "音乐节鼓点从远处滚来，Riku工装外套口袋塞满小零食，入场带在腕上晃。他拉你到草地边缘跟着节奏蹦，喊道：“不用跳对，开心就是对的！”你被他带得笑弯腰，他把水瓶拧开递到你嘴边。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 19,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Riku，复古夹克，摆着搞怪姿势",
+     "declared_chars": 90,
+     "text": "老街照相馆墙上挂满旧照片，Riku复古夹克一穿，立刻摆出夸张的搞怪姿势。快门响前他忽然正经起来，肩膀轻轻靠向你：“这张要好好拍，以后贴在我们家里。”照片洗出来，他抢先收进钱包夹层。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 20,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Riku，休闲外套，手里抱着歌词本",
+     "declared_chars": 90,
+     "text": "公司走廊海报墙边，Riku抱着歌词本拦住你，话说得又快又密：“我喜欢你，不是舞台上那种，是每天都想见你的那种，好感都到九十了，你做我女朋友好不好？”你点头，他抱着本子原地转了三圈。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 21,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Riku，透明雨伞下，发梢微湿",
+     "declared_chars": 86,
+     "text": "恋爱后第一次雨后散步，Riku把透明伞柄塞进你手里，自己钻到伞沿下淋着半边肩。他指着水洼里的霓虹说：“你看，像我们第一次见面那天。”你把伞推回去，他顺势握住你的手，一起撑。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 22,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Riku，围裙系得歪歪扭扭",
+     "declared_chars": 86,
+     "text": "宿舍厨房里，Riku围裙还是系歪，却端出像模像样的玉子烧。他切成小块摆成爱心，献宝似的推过来：“练了五次，成员试吃到怕，就等你验收。”你说好吃，他立刻用锅铲敲出庆祝的鼓点。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 23,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Riku，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 95,
+     "text": "夜市小巷灯串摇晃，Riku买了两串糖葫芦，非要和你交换第一颗。他咬下去酸得眯眼，还嘴硬：“恋爱就是这样，酸的也要一起吃。”你笑他，他把兜帽拉起又放下，耳尖红得藏不住，还把最后一颗塞进你嘴里。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 24,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Riku，长围巾裹住下巴，呵出白气",
+     "declared_chars": 97,
+     "text": "冬日雪街路灯晕着暖光，Riku把长围巾解下一半，绕到你脖子上，两人被同一条围巾拴着走。他小声嘀咕：“这样你就跑不掉了，雪天限定款。”步子被迫同步，他干脆数着拍子带你走，雪地上留下一串整齐的脚印。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 25,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Riku，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 88,
+     "text": "深夜便利店里，Riku拎着夜宵袋子跟在你身后，把你多看一眼的零食全放进篮子。你拦他，他理直气壮：“女朋友的喜好清单在我脑子里，更新到最新版了。”回家路上他哼着歌，袋子晃出节奏。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 26,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Riku，冲锋衣拉链拉到顶",
+     "declared_chars": 90,
+     "text": "再上山顶观景台，云海翻涌，Riku却因为你随口说他跳舞太拼而闹别扭，背对你踢石子。半晌他转回来，拉链拉到顶只露眼睛：“我错了，不该凶你，回去我少练一小时陪你。”你伸手，他立刻抱住。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 27,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Riku，宽松卫衣，神情专注",
+     "declared_chars": 88,
+     "text": "录音棚里新歌副歌循环，Riku把耳机分你一半，跟着旋律在椅子上扭肩。他忽然停下，认真看你：“这段编舞我想用我们的故事，你介意我把心动跳给全世界看吗？”你摇头，他高兴得拍桌打拍。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 28,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Riku，针织衫，捧着杯子取暖",
+     "declared_chars": 91,
+     "text": "纪念日咖啡小店，Riku捧着杯子，神神秘秘掏出手写信，字迹工整得不像他。他念到一半自己先笑场：“写的时候哭了两次，你不许笑我。”信末画着两个小人牵手，旁边标注Riku和你，长期有效。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 29,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Riku，舞台装，耳返闪着微光",
+     "declared_chars": 88,
+     "text": "舞台侧幕后，Riku演出服还没换，耳返摘了一半就跑来找你，额头全是汗。他把安可时抛起的彩带塞给你：“刚才那段solo，我跳的是想你的心情。”你替他擦汗，他乖乖低头，像只大狗狗。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 30,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Riku，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 86,
+     "text": "图书馆窗边，他陪你查资料，眼镜滑下来也不扶，趴在桌上看你做笔记。你敲他额头，他小声抗议：“看你比看书有意思，这是实话。”说完他乖乖坐直，把重点一页页替你标好，字迹难得工整。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 31,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Riku，花衬衫，墨镜推到头顶",
+     "declared_chars": 95,
+     "text": "夏日泳池边，他花衬衫湿了半边，还要教你水上舞步，墨镜推到头顶充当发箍。你泼他水，他夸张地后仰大喊：“谋杀亲夫啦，救生员快来！”笑闹间他稳稳托住你的腰，没让你呛一口水，墨镜却滑下来挂在鼻尖上。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 32,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Riku，浅粉外套，笑意藏不住",
+     "declared_chars": 89,
+     "text": "樱花小道花瓣落在他浅粉外套上，Riku忽然不跳了，牵着你慢慢走。他说行程排到下个月，怕陪你的时间太少，你摇头，他语速加快：“那我每天视频，跳舞给你看，睡前讲日语小故事，好不好？”",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 33,
+     "title": "婚礼草坪",
+     "scene": "婚礼草坪",
+     "appearance": "Riku，笔挺西装，胸花别得端正",
+     "declared_chars": 90,
+     "text": "婚礼草坪鲜花环绕，Riku笔挺西装胸花端正，却紧张得手抖，单膝跪地时差点跪错腿。他举着戒指，声音发颤：“感情到九十九了，我想跳一辈子舞给你看，你愿意嫁给我吗？”你点头，他哭着转圈。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 34,
+     "title": "新家客厅",
+     "scene": "新家客厅",
+     "appearance": "Riku，家居服，袖子挽到手肘",
+     "declared_chars": 91,
+     "text": "婚礼后搬进新家，客厅纸箱堆成小山，Riku家居服袖子挽到手肘，抱着相框满屋找位置。他把照相馆那张合影挂在正中央，退后两步宣布：“这个家，从这张照片开始。”夕阳铺满地板，他拉你跳慢舞。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 35,
+     "title": "婴儿房",
+     "scene": "婴儿房",
+     "appearance": "Riku，柔软睡衣，动作放得极轻",
+     "declared_chars": 88,
+     "text": "婴儿房小夜灯暖黄，星星风铃轻轻晃，Riku穿着柔软睡衣，把刚组装好的摇篮推给你看。他放轻动作演示抱娃姿势，抱着枕头说：“我练了两周，舞蹈老师的手臂最稳。”你笑他，他也跟着傻笑。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 36,
+     "title": "医院走廊",
+     "scene": "医院走廊",
+     "appearance": "Riku，外套披在肩上，眼圈微红",
+     "declared_chars": 92,
+     "text": "医院走廊晨光透过窗帘，检查结果出来，Riku外套披在肩上愣了半天，眼圈一下红了。他小心翼翼抱住你，语速飞快：“我要当爸爸了，笔记我来做，夜我来熬，你只管开心。”说完他扶你走得比谁都慢。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 37,
+     "title": "幼儿园门口",
+     "scene": "幼儿园门口",
+     "appearance": "Riku，休闲装，弯腰系着小鞋带",
+     "declared_chars": 88,
+     "text": "幼儿园门口滑梯旁笑声清脆，Riku弯腰给女儿系小鞋带，系成蝴蝶结还不忘比个心。他想起宝宝出生那天守在门外踱步，感慨道：“那天我哭得比她还大声，现在她都能跑了。”女儿扑进他怀里。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 38,
+     "title": "家庭野餐",
+     "scene": "家庭野餐",
+     "appearance": "Riku，亲子装，笑得毫无防备",
+     "declared_chars": 92,
+     "text": "家庭野餐餐布上摆满水果，Riku穿着亲子装陪女儿放风筝，跑得比孩子还欢。夜里喂奶熬出的黑眼圈还没消，他却精神十足：“爸爸的体力是舞台练出来的，再跑十圈没问题。”你递水，他就着你的手喝。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 39,
+     "title": "周年餐厅",
+     "scene": "周年餐厅",
+     "appearance": "Riku，深色衬衫，袖扣闪着光",
+     "declared_chars": 90,
+     "text": "周年餐厅烛光摇曳，Riku深色衬衫袖扣闪光，偷偷把新戒指藏进甜点盘边。女儿在旁边奶声喊爸爸，他激动得差点打翻杯子，又回头看你：“听见没，她喊我，我这辈子值了。”你笑着替他擦掉眼泪。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 40,
+     "title": "老照片墙前",
+     "scene": "老照片墙前",
+     "appearance": "Riku，针织开衫，指尖轻抚相框",
+     "declared_chars": 91,
+     "text": "多年后老照片墙前，Riku针织开衫，指尖抚过从雨后街道到婚礼草坪的相框，头发添了白丝。他搂着你的肩慢慢讲，忽然转了个圈：“腿脚还行，下辈子我还早点遇见你，再跳一遍。”你靠着他笑出声。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title": "Yushi 个人线（安静主唱）",
+   "type": "personal",
+   "member": "Yushi",
+   "retired": false,
+   "intro": "安静猫系主唱 Yushi 话少温柔、熟了可爱，用小动作代替长篇表白；好感90确认恋爱，感情99求婚结婚生子，陪你把平凡日子过成一生。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Yushi，透明雨伞下，发梢微湿",
+     "declared_chars": 110,
+     "text": "水洼映着霓虹，你抱紧资料躲在屋檐下。Yushi把伞往你这边倾了大半，自己半边肩膀淋湿，只低声说：“往里站一点，别踩水。”他不催你走，就陪你等雨小，发梢滴着水也不吭声。伞沿的水珠滴在台阶上，啪嗒啪嗒，像替他把没说的话说完。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 110,
+     "total_chars": 110
+    },
+    {
+     "no": 2,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Yushi，围裙系得歪歪扭扭",
+     "declared_chars": 101,
+     "text": "厨房锅里咕嘟冒泡，他围裙系歪了还在认真尝汤。见你探头，他舀一小勺吹凉递过来：“淡不淡？你说一句就行。”你说刚好，他抿嘴点头，偷偷把盐罐推远，像完成了一件大事。冰箱贴上多了一张便利贴，是他记下的你的口味。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 3,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Yushi，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 106,
+     "text": "夜市灯串晃眼，人流挤得你直往边上躲。Yushi兜帽半戴，举着两串小吃护在你外侧：“这个不辣，给你。”他话不多，只记得你怕辣，还把纸巾提前塞进你口袋，怕你腾不出手。你咬了一口，芝麻香混着热气，他这才松开紧绷的肩膀。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 4,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Yushi，长围巾裹住下巴，呵出白气",
+     "declared_chars": 96,
+     "text": "雪落在他围巾上，他呵着白气站在路灯下等你。见你跑来，他先皱眉：“别跑，路滑。”说完把暖手宝塞给你，自己把手缩回袖口，陪你慢慢走，脚步始终比你慢半拍。路灯把两人的影子拉长，雪地里只剩并排的脚印。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 5,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Yushi，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 99,
+     "text": "便利店玻璃门叮咚一响，他拎着夜宵袋子愣在货架前。被你撞见，他摸了摸袖口小声坦白：“就买一点，练完太饿了。”袋子里却有你爱吃的布丁，他别开眼说顺手拿的。收银员扫码的滴滴声里，他把布丁的勺子也一并拿好。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 6,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Yushi，冲锋衣拉链拉到顶",
+     "declared_chars": 98,
+     "text": "山顶云海翻涌，风把他的拉链吹得哗哗响。大家拍照吵闹，他只站在你旁边看远处：“这里好安静，我喜欢。”你递水给他，他双手接过，难得主动把肩膀往你这边靠了靠。云影慢慢移动，他拍下这一幕，说要当手机壁纸。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 7,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Yushi，宽松卫衣，神情专注",
+     "declared_chars": 100,
+     "text": "录音棚暖黄灯下，他戴着耳机反复哼同一句高音。摘下耳机看见你，他立刻把音量调小：“吵到你了吗？我唱轻点。”主唱的认真藏在细节里，他把歌词本推给你看修改痕迹。隔音玻璃外工作人员比了个好，他才悄悄松一口气。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 8,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Yushi，针织衫，捧着杯子取暖",
+     "declared_chars": 97,
+     "text": "咖啡小店木桌边，他捧着杯子取暖，针织衫袖口盖住半只手。你讲起烦心事，他不插话，只把糖包撕开倒进你杯里：“先喝热的，慢慢说。”安静陪伴是他最拿手的安慰。窗外人流慢慢经过，杯里的热气模糊了他的眉眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 9,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Yushi，舞台装，耳返闪着微光",
+     "declared_chars": 98,
+     "text": "舞台侧幕欢呼隐隐传来，他耳返闪光，手指无意识摸袖口。你递上水，他低头道谢：“有你在台下，我不那么紧张了。”上台前他回头看你一眼，猫一样确认你在，才转身。幕布拉开前三秒，他还回头确认你的位置才迈步。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 10,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Yushi，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 100,
+     "text": "书页被窗外透进来的光照得发亮，他推了推眼镜，把耳机分你一半。歌单全是慢歌，他小声解释：“太吵的我听不进去。”两人各看各的书，偶尔对视，他先低头，耳尖微微发热。书页翻动声很轻，他把你的书签扶正才继续看。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 11,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Yushi，花衬衫，墨镜推到头顶",
+     "declared_chars": 96,
+     "text": "泳池边水光晃眼，他花衬衫配墨镜，躲在遮阳伞下不肯下水。你笑他怕晒，他把冰镇西瓜推给你：“我看着你玩就行。”说完又怕你失望，卷起裤脚陪你坐在池边泡脚。池水漫过脚踝凉丝丝的，他把干毛巾搭在你膝上。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 12,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Yushi，浅粉外套，笑意藏不住",
+     "declared_chars": 98,
+     "text": "樱花落在他浅粉外套上，他伸手替你摘掉发间的花瓣，动作轻得像怕碰碎什么。“别动，就一片。”他说完立刻低头摸袖口，你却看见他嘴角藏不住，熟了以后可爱得明显。花瓣落在两人鞋边，他走得很慢，像怕踩碎春天。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 13,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Yushi，练舞服，额角细汗",
+     "declared_chars": 100,
+     "text": "清晨练习室镜面蒙雾，他额角带汗还在对着镜子抠副歌转音。你送毛巾，他接过擦了擦，小声问：“刚才那句，听起来顺吗？”得到肯定，他眼睛一亮，又默默练了三遍给你听。空调嗡嗡作响，他把水杯推到你手边才继续练习。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 14,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Yushi，薄外套，逆光里轮廓柔和",
+     "declared_chars": 95,
+     "text": "天台晚霞染红栏杆，他薄外套被吹起一角，靠在你旁边不说话。半天才开口：“今天不用赶行程，真好。”你说以后常来，他认真点头，把这句话记进手机备忘录里。远处楼灯一盏盏亮起，他把外套往你肩上拢了拢。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 15,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Yushi，白T恤，头发被风吹乱",
+     "declared_chars": 96,
+     "text": "海边栈道浪花拍岸，他白T恤被吹得贴在身上，头发乱成一团。你替他压头发，他乖乖低头：“只有你能碰，别人不行。”话一出口他自己先害羞，盯着鞋尖不敢看你。浪声一阵阵涌来，他把贝壳捡起来塞进你的口袋。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 16,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Yushi，清爽造型，认真签着名字",
+     "declared_chars": 101,
+     "text": "签售长桌前他认真签着名字，彩色笔摆了一排。轮到你，他写得格外慢，末尾画了只小猫，低声说：“这个只给你，别告诉别人。”工作人员催促，他皱眉护住本子写完最后一笔。下一位粉丝上前，他还偷偷朝你的方向眨了下眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 17,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Yushi，格纹衬衫，盘腿而坐",
+     "declared_chars": 97,
+     "text": "公园草坪野餐垫上，他盘腿坐着剥橘子，剥好先递给你。云朵慢慢飘，他忽然说：“和你待着，不用想该说什么。”这份松弛只给你，别人面前他还是那个话少的主唱。草叶沾在他裤脚上，他也不拍，专心给你剥下一瓣。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 18,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Yushi，工装外套，手腕系着入场带",
+     "declared_chars": 98,
+     "text": "音乐节草地鼓点远远传来，人群摇摆，他却拉着你退到人少处。入场带系在腕上，他松了口气：“这里听得清，也看得见你。”你笑他怕吵，他诚实点头，手指勾住你的袖口。鼓点渐渐远了，他牵着你的袖口走得格外安心。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 19,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Yushi，复古夹克，摆着搞怪姿势",
+     "declared_chars": 96,
+     "text": "老街照相馆里他摆搞怪姿势，复古夹克配上歪头杀。摄影师催他笑，他看向你才放松：“你站我旁边，我就笑得出来。”照片洗出来，他把合影小心夹进歌词本最里面。快门咔嚓一声，他耳尖发红，却把照片护在胸口。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 20,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Yushi，休闲外套，手里抱着歌词本",
+     "declared_chars": 99,
+     "text": "公司走廊海报墙边，他抱着歌词本等你下班，好感攒到九十，他终于开口：“我不擅长说好听的，但想每天陪你走这段路，做我女朋友好吗？”他摸着袖口，等你点头才敢牵手。你点头那一刻，他长长呼气，像卸下千斤重担。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 21,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Yushi，透明雨伞下，发梢微湿",
+     "declared_chars": 95,
+     "text": "恋爱后又遇雨后街道，他撑伞把你护在里侧，自己肩膀全湿。你怪他，他低头认错：“下次买大伞，今天先别淋着你。”说完把伞柄塞进你手里，改成两人一起握着走。雨声敲着伞面，两人步调一致，谁也没有催谁。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 22,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Yushi，围裙系得歪歪扭扭",
+     "declared_chars": 94,
+     "text": "宿舍厨房里他学做你爱吃的菜，围裙还是系歪。尝了一口他皱眉：“有点咸，你别勉强。”你说好吃，他立刻记下调料克数，贴在冰箱上，标题写着你的名字和日期。锅里的汤重新沸腾，他把火调小，陪你等开饭。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 23,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Yushi，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 92,
+     "text": "夜市重游，他熟门熟路带你去那家不辣的小摊。老板打趣，他难得接话：“她怕辣，多放芝麻。”说完自己先不好意思，低头把小吃吹凉，一口口喂到你嘴边才放心。灯串在头顶摇晃，他把最后一口留给了你。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 24,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Yushi，长围巾裹住下巴，呵出白气",
+     "declared_chars": 96,
+     "text": "冬日雪街他把长围巾解下来绕到你脖子上，白气呵在你耳边：“我不冷，你戴着。”明明鼻尖冻红了还嘴硬，你把围巾分他一半，两人贴着走，影子在雪地里挨得很近。呵出的白气交叠在一起，围巾上沾了细细的雪粒。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 25,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Yushi，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 99,
+     "text": "深夜便利店他拎着夜宵等你下晚班，睡衣外套裹得严实。你问怎么不睡，他打着哈欠说：“你没回来，我睡不踏实。”袋子里全是你爱吃的，他自己只买了一瓶乌龙茶。玻璃门再次叮咚作响，他把夜宵袋子换到另一只手牵你。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 26,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Yushi，冲锋衣拉链拉到顶",
+     "declared_chars": 93,
+     "text": "山顶观景台再登顶，他冲锋衣拉链拉到顶，学着大喊你的名字。喊完立刻捂脸：“太丢人了，你别笑。”你偏要笑，他也跟着笑，熟人面前他就是这样放得开又可爱。云海在脚下翻涌，他把喊声录下来发给了你。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 27,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Yushi，宽松卫衣，神情专注",
+     "declared_chars": 96,
+     "text": "录音棚里他把新歌小样先放给你听，宽松卫衣袖口被他捏皱。副歌唱的是你们的故事，他小声问：“这句写你，可以吗？”你点头，他把demo文件名改成了你的生日。耳机里副歌循环，他跟着轻哼，手指敲着节拍。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 28,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Yushi，针织衫，捧着杯子取暖",
+     "declared_chars": 96,
+     "text": "咖啡小店纪念日，他捧着杯子递上手工卡片，字迹工整得像歌词本。“话都在里面，我说不出口。”他低头摸袖口，卡片里却写满日常小事，原来他什么都记得清清楚楚。卡片边角画着小猫，是他一笔一画描了很久的。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 29,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Yushi，舞台装，耳返闪着微光",
+     "declared_chars": 96,
+     "text": "舞台侧幕他演出前紧张得摸袖口，你替他整理耳返。他握住你的手腕低声说：“唱完第一首，我会看你。”灯光亮起，他真的在副歌时望向你的方向，笑意藏都藏不住。第一首歌结束，他果然望过来，眼里只装得下你。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 30,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Yushi，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 95,
+     "text": "图书馆窗边小吵架后，他眼镜滑到鼻尖，抱着书坐在对面不说话。半晌推来一张纸条：“我错了，不该催你。以后你慢慢来，我等。”他最怕被催，也学会了不催你。纸条背面还有一行小字，写着今晚陪你吃热汤面。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 31,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Yushi，花衬衫，墨镜推到头顶",
+     "declared_chars": 93,
+     "text": "夏日泳池边和好后，他花衬衫湿了一半，是你泼的水。他不恼，抹了把脸小声求饶：“投降，我给你买冰淇淋。”墨镜推到头顶，他笑得毫无防备，只在你面前这样闹。冰淇淋化得快，他先把纸巾垫在你手心里。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 32,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Yushi，浅粉外套，笑意藏不住",
+     "declared_chars": 99,
+     "text": "樱花小道花瓣纷飞，他浅粉外套口袋里藏着戒指盒的轮廓。你问他紧张什么，他摸着袖口摇头：“没事，就是想多陪你走一会儿。”他把求婚的念头藏好，只牵紧你的手。樱花落在他肩头，他没拍掉，任它陪你们走完这条路。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 33,
+     "title": "婚礼草坪",
+     "scene": "婚礼草坪",
+     "appearance": "Yushi，笔挺西装，胸花别得端正",
+     "declared_chars": 102,
+     "text": "婚礼草坪晴空下，他笔挺西装胸花端正，单膝跪地手都在抖。感情走到九十九，他声音发颤：“我话少，但余生都陪你安静过日子，嫁给我好吗？”戒指戴上，他低头吻了你的指尖。你伸手那一刻，草坪上响起朋友们的欢呼和掌声。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 34,
+     "title": "新家客厅",
+     "scene": "新家客厅",
+     "appearance": "Yushi，家居服，袖子挽到手肘",
+     "declared_chars": 102,
+     "text": "新家客厅纸箱堆在角落，婚礼后他家居服袖子挽到手肘，坐在地板上陪你吃外卖。他环顾空屋子小声说：“慢慢添，不催。先买你喜欢的沙发。”夕阳铺满地板，像他许诺的平凡日子。纸箱上写满分类，他把你的书先搬到窗边摆好。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 35,
+     "title": "婴儿房",
+     "scene": "婴儿房",
+     "appearance": "Yushi，柔软睡衣，动作放得极轻",
+     "declared_chars": 100,
+     "text": "婴儿房小夜灯暖黄，他柔软睡衣动作放得极轻，组装摇篮不敢出声。得知你怀孕后他查了整夜资料，轻声说：“你休息，我学着做。”星星风铃下，他把小袜子叠得整整齐齐。摇篮轻轻晃动，他哼起跑调的摇篮曲哄你也哄宝宝。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 36,
+     "title": "医院走廊",
+     "scene": "医院走廊",
+     "appearance": "Yushi，外套披在肩上，眼圈微红",
+     "declared_chars": 106,
+     "text": "医院走廊晨光透进窗帘，他把外套搭在肩头，眼睛熬得发红，守了一夜。护士抱出宝宝，他小心翼翼接过，哽咽着说：“谢谢你，辛苦了。”他先看你再看孩子，把你的手贴在自己脸颊上。晨光落在宝宝脸上，他屏住呼吸怕惊醒这个小家伙。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 37,
+     "title": "幼儿园门口",
+     "scene": "幼儿园门口",
+     "appearance": "Yushi，休闲装，弯腰系着小鞋带",
+     "declared_chars": 99,
+     "text": "幼儿园门口彩色滑梯旁，他休闲装弯腰给孩子系小鞋带，系了又系。孩子扑进他怀里喊爸爸，他抱起来小声哄：“慢点跑，爸爸在。”你站在旁边，他回头冲你笑，满眼骄傲。孩子跑进教室还回头挥手，他站在原地看了很久。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 38,
+     "title": "家庭野餐",
+     "scene": "家庭野餐",
+     "appearance": "Yushi，亲子装，笑得毫无防备",
+     "declared_chars": 100,
+     "text": "家庭野餐餐布摆满水果，风筝在天上摇晃。他亲子装陪孩子追泡泡，跑累了躺回你身边：“这样就很好，不用去远处。”孩子把草莓塞进他嘴里，他笑得毫无防备，靠着你的肩。风筝线缠在他手指上，他耐心解开递回孩子手里。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 39,
+     "title": "周年餐厅",
+     "scene": "周年餐厅",
+     "appearance": "Yushi，深色衬衫，袖扣闪着光",
+     "declared_chars": 100,
+     "text": "周年餐厅烛光摇曳，他深色衬衫袖扣闪光，递上又一封手写信。信里记着这一年的小事，他低声说：“明年还写，写到老。”窗外夜色正浓，他把你的手包进掌心慢慢摩挲。信纸折得整整齐齐，他把去年的那封也一并带来对照。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 40,
+     "title": "老照片墙前",
+     "scene": "老照片墙前",
+     "appearance": "Yushi，针织开衫，指尖轻抚相框",
+     "declared_chars": 105,
+     "text": "老照片墙前，他针织开衫指尖轻抚相框，从雨后街道讲到孩子长大。头发花白了，他靠着你慢慢说：“下辈子我还话少，但会更早牵你的手。”相框里每张笑脸，都有他安静的陪伴。夕阳落在相框玻璃上，他把你的手握在掌心慢慢摩挲着。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title": "Jaehee 个人线（开朗主唱）",
+   "type": "personal",
+   "member": "Jaehee",
+   "retired": false,
+   "intro": "清爽明亮的主唱Jaehee爱哼歌记旋律、害羞先清嗓子；好感90确认恋爱，感情99求婚结婚生子，陪你走完一生。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Jaehee，薄外套，逆光里轮廓柔和",
+     "declared_chars": 105,
+     "text": "你推开天台门，正撞见Jaehee对着晚霞练高音，薄外套被风掀起一角。他收声回头，先礼貌鞠躬才笑：“不好意思，吵到你了吗？刚才那句，我总差半口气。”你摇头，他递来蜂蜜柠檬水，又小声哼完尾音，清亮得像刚洗过的天空。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 2,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Jaehee，白T恤，头发被风吹乱",
+     "declared_chars": 97,
+     "text": "海边栈道人多，你走反了方向，Jaehee轻轻拽住你的袖口，白T恤被海风吹得鼓起来。他指着远处灯塔说：“出口在那边，我陪你走完这一段吧。”路上他随口哼起浪声的节奏，还把刚编的四个音记进手机备忘录。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 3,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Jaehee，清爽造型，认真签着名字",
+     "declared_chars": 98,
+     "text": "签售长桌前你抱着资料找座位，Jaehee签完最后一本，抬头招手：“这里，靠窗的位置给你留着。”他把彩色笔一支支排齐，又在你的笔记本扉页写下今天的日期，字迹工整，末尾还画了个小小的音符，礼貌又得意。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 4,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Jaehee，格纹衬衫，盘腿而坐",
+     "declared_chars": 98,
+     "text": "公园草坪上，Jaehee盘腿坐在野餐垫边，格纹衬衫袖口沾了草屑。别人聊天，他却盯着手机里的旋律片段反复听。你递上三明治，他双手接过：“谢谢，我一想新歌就忘吃饭，你提醒得太及时了。”说完先分你一半。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 5,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Jaehee，工装外套，手腕系着入场带",
+     "declared_chars": 102,
+     "text": "音乐节草地鼓点震得鞋底发麻，Jaehee手腕系着入场带，跟着副歌轻轻打拍。你问他不去前排吗，他摇头：“站远一点，能听清和声怎么叠。”下一秒他准确接上主唱的高音，周围几个人齐齐回头，他不好意思地清了清嗓子。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 6,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Jaehee，复古夹克，摆着搞怪姿势",
+     "declared_chars": 98,
+     "text": "老街照相馆里，Jaehee穿复古夹克对镜头摆搞怪姿势，快门响前却先问你：“这样会不会太夸张？你帮我看看。”你笑出声，他立刻把姿势收得端正，拍完又悄悄要求补一张合照，说第一张要留作你们认识后的纪念。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 7,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Jaehee，休闲外套，手里抱着歌词本",
+     "declared_chars": 97,
+     "text": "公司走廊海报墙边，Jaehee抱着歌词本匆匆走来，差点撞上你，立刻侧身让路：“对不起，你先过。”你瞥见本子上密密麻麻的呼吸标记，他解释高音前要留气口，还顺手把你掉在地上的笔捡起，递回时双手捧着。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 8,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Jaehee，透明雨伞下，发梢微湿",
+     "declared_chars": 98,
+     "text": "雨后街道水洼映着霓虹，Jaehee举着透明雨伞，发梢微湿。他把伞往你这边倾，自己半边肩膀露在外面：“你别淋着，我外套厚。”你提醒他，他清清嗓子掩饰害羞，脚下却踩着水花哼起轻快的调子，像给街道配乐。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 9,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Jaehee，围裙系得歪歪扭扭",
+     "declared_chars": 97,
+     "text": "宿舍厨房锅里咕嘟冒泡，Jaehee围裙系得歪歪扭扭，正往汤里加盐。你尝了一口皱眉，他立刻递水，认真道歉：“是我手重了，下一锅听你的。”他把火调小，边搅汤边哼歌，还把你的口味偏好写在冰箱便利贴上。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 10,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Jaehee，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 97,
+     "text": "夜市小巷灯串摇晃，你心情低落，Jaehee帽衫兜帽半戴，手里捧着两串小吃。他没追问，只把热的那串给你：“先吃点甜的，不开心的话，等会儿慢慢说。”摊主放的旧歌响起，他跟着哼，声音把嘈杂都压低了些。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 11,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Jaehee，长围巾裹住下巴，呵出白气",
+     "declared_chars": 99,
+     "text": "冬日雪街上你们赶最后一班车，Jaehee长围巾裹住下巴，呵出的白气一团团散开。他把暖宝宝塞进你口袋：“手别冻着，明天还要陪我对词呢。”雪落在他睫毛上，他眨眨眼，忽然把刚才的脚步声哼成了一段冬日旋律。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 12,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Jaehee，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 98,
+     "text": "深夜便利店玻璃门叮咚作响，Jaehee穿睡衣外套拎着夜宵袋子，正在挑润喉糖。你问他练到这么晚，他笑着摆手：“主唱的嗓子要保养，明天的录音不能哑。”他多买一杯热牛奶推给你，结账时还礼貌地向店员道谢。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 13,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Jaehee，冲锋衣拉链拉到顶",
+     "declared_chars": 99,
+     "text": "山顶观景台云海翻涌，Jaehee冲锋衣拉链拉到顶，对着远山试了一句长音，回声远远荡回来。他眼睛发亮：“听见了吗？山也在给我和声。”你笑他，他却认真录下风声，说要把这段自然的声音采样进下一首歌的开头。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 14,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Jaehee，宽松卫衣，神情专注",
+     "declared_chars": 99,
+     "text": "录音棚隔音玻璃后亮着暖黄灯，Jaehee戴耳机唱完一遍，摘下时先看向你：“最后一句尾音，我收得够干净吗？”你点头，他仍要求再录一遍，理由是想把最好的版本留给你听。工程师打趣，他耳尖发热，清了清嗓子。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 15,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Jaehee，针织衫，捧着杯子取暖",
+     "declared_chars": 100,
+     "text": "咖啡小店木桌上热气袅袅，Jaehee捧着杯子取暖，针织衫袖口滑到手背。你随口说喜欢靠窗的位置，他立刻记下：“以后约这里，我都提前占窗边。”他把拉花推到你面前，自己喝没图案的那杯，还哼着店里的背景音乐。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 16,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Jaehee，舞台装，耳返闪着微光",
+     "declared_chars": 98,
+     "text": "舞台侧幕后欢呼隐隐传来，Jaehee舞台装整齐，耳返闪着微光，上台前反复默念歌词。你替他理了理领口，他深吸一口气：“等会儿高音那段，你在台下帮我数拍，好吗？”灯光亮起，他回头冲你比了个放心的手势。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 17,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Jaehee，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 98,
+     "text": "靠窗座位晒得暖烘烘的，Jaehee眼镜架在鼻梁，翻着声乐教材做笔记。你问他累不累，他把书签夹好才回答：“累，但一想到能唱得更好，就想再多练一页。”他把重点段落念给你听，声音压得很低，像怕惊动尘埃。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 18,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Jaehee，花衬衫，墨镜推到头顶",
+     "declared_chars": 98,
+     "text": "夏日泳池边水面波光粼粼，Jaehee花衬衫敞着，墨镜推到头顶，正给孩子们示范憋气。你泼他一捧水，他笑着躲开，又礼貌地问：“可以反击吗？就一下。”得到允许才轻轻回泼，随后哼起夏日歌，调子明亮得晃眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 19,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Jaehee，浅粉外套，笑意藏不住",
+     "declared_chars": 100,
+     "text": "樱花小道花瓣落在发间，Jaehee浅粉外套上沾了几片，他却先替你拂掉肩头的。你问他许了什么愿，他清清嗓子，声音低下来：“希望明年这个时候，我们还一起走这条路。”说完他哼起新编的副歌，只唱给你一个人听。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 20,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Jaehee，练舞服，额角细汗",
+     "declared_chars": 101,
+     "text": "清晨练习室落地窗洒进金光，Jaehee练舞服额角带汗，练完最后一遍却没走。他关掉音乐，认真看着你：“好感九十了，我不想再装普通朋友。你愿意和我恋爱吗？”你点头，他笑得露出虎牙，当场把心事唱成一句新旋律。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 21,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Jaehee，薄外套，逆光里轮廓柔和",
+     "declared_chars": 102,
+     "text": "恋爱后第一次回天台，Jaehee薄外套逆光站着，把耳机分你一半。他放的是那天黄昏录下的高音练习，结尾混着你的笑声。他说：“这段我一直没删，听见就想起你。”晚霞落在两人肩上，他牵起你的手，哼歌的调子都软了。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 22,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Jaehee，白T恤，头发被风吹乱",
+     "declared_chars": 97,
+     "text": "海边栈道再来时，Jaehee白T恤被风吹乱，牵着你走上次走反的那段路。他指着灯塔打趣：“这次不许走丢，丢了我唱歌找你。”浪花拍岸，他把海浪的节奏编进手机，又问你副歌用大调还是小调，认真等你拍板。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 23,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Jaehee，清爽造型，认真签着名字",
+     "declared_chars": 101,
+     "text": "签售长桌后，Jaehee清爽造型认真签名，粉丝夸他唱功，他礼貌道谢，目光却总飘向你。休息时他小跑过来，把新专辑塞给你：“第一张，先给你，扉页我写了字。”你翻开，是一句只属于你们的歌词，字迹比签名还工整。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 24,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Jaehee，格纹衬衫，盘腿而坐",
+     "declared_chars": 97,
+     "text": "公园草坪野餐，Jaehee格纹衬衫盘腿而坐，吉他横在膝上给你弹新歌。唱到一半忘词，他清清嗓子即兴哼过去，理直气壮：“这叫留白，听众自己补。”你笑倒在垫子上，他把草莓喂到你嘴边，继续把旋律补完整。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 25,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Jaehee，工装外套，手腕系着入场带",
+     "declared_chars": 98,
+     "text": "音乐节草地人潮涌动，Jaehee工装外套袖口系着入场带，始终把你护在靠内侧。主舞台高音炸开，他跟着唱，唱完低头问你：“刚才那句，我和他谁稳？”你故意逗他，他立刻委屈地哼起你的名字，非要你改口夸他。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 26,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Jaehee，复古夹克，摆着搞怪姿势",
+     "declared_chars": 99,
+     "text": "老街照相馆补拍合照，Jaehee复古夹克摆好姿势，却因为你临时改行程闹了别扭。他沉默片刻，先开口：“我刚才语气不好，对不起，但我真的很期待今天。”你道歉，他立刻原谅，快门响起时两人笑得比上次还自然。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 27,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Jaehee，休闲外套，手里抱着歌词本",
+     "declared_chars": 98,
+     "text": "公司走廊里，Jaehee抱着歌词本等你下班，休闲外套口袋里藏着润喉糖。他把新写的桥段哼给你听，问：“这句像不像在说我们？”你点头，他眼睛亮起来，立刻在页边标注你的名字，说这首歌的灵感来源要写清楚。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 28,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Jaehee，透明雨伞下，发梢微湿",
+     "declared_chars": 100,
+     "text": "雨后街道霓虹倒映，纪念日那天Jaehee举着透明雨伞等你，发梢微湿，手里是手写信。他递信时清清嗓子：“写了三遍，这一遍最像我想说的话。”信里没有华丽词句，只有他记得的每个小日子，和一句唱了半年的旋律。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 29,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Jaehee，围裙系得歪歪扭扭",
+     "declared_chars": 99,
+     "text": "宿舍厨房里，Jaehee围裙又系歪了，正学做你爱吃的菜，锅铲握得小心翼翼。你从背后替他系好围裙带，他回头笑：“有你在，我连翻车都安心。”汤煮开时他哼起歌，把第一口吹凉了才喂你，还认真问咸淡合不合适。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 30,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Jaehee，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 97,
+     "text": "夜市小巷为小事拌嘴，你转身要走，Jaehee帽衫兜帽半戴，追上来先认错：“别生气了，是我没听清你的意思。”他买来你爱吃的小吃，边走边把道歉编成一句顺口溜，唱得荒腔走板，你绷不住笑，两人牵手回家。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 31,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Jaehee，长围巾裹住下巴，呵出白气",
+     "declared_chars": 99,
+     "text": "冬日雪街灯下，Jaehee长围巾裹住下巴，把你的手揣进他口袋。他呵着白气说：“明年冬天，我们换个大一点的房子吧。”你愣住，他清清嗓子补充，阳台要能放琴，窗外最好有雪。他哼起的调子，像在提前排练未来。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 32,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Jaehee，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 98,
+     "text": "深夜便利店，你加班到凌晨，Jaehee穿睡衣外套拎着夜宵等在门口，热牛奶还冒着气。他接过你的包，认真说：“以后晚归告诉我，我来接，唱歌的人夜里耳朵最灵。”回家的路上他哼着安眠曲，你靠着他肩膀打盹。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 33,
+     "title": "婚礼草坪",
+     "scene": "婚礼草坪",
+     "appearance": "Jaehee，笔挺西装，胸花别得端正",
+     "declared_chars": 101,
+     "text": "婚礼草坪白纱鲜花映着晴空，Jaehee笔挺西装胸花端正，却单膝跪地，戒指盒抖得拿不稳。他清清嗓子，把心事唱成一句，又认真问：“感情九十九了，你愿意嫁给我，把余生都写进同一首歌吗？”你含泪点头，他笑出声。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 34,
+     "title": "新家客厅",
+     "scene": "新家客厅",
+     "appearance": "Jaehee，家居服，袖子挽到手肘",
+     "declared_chars": 103,
+     "text": "新家客厅纸箱堆在角落，婚后第一晚你们坐在地板上吃外卖，Jaehee家居服袖子挽到手肘。他环顾空荡荡的房间，哼起婚礼上唱的歌：“慢慢添家具吧，有你的地方就是家。”你靠在他肩上，把婚戒转了转，他立刻握住你的手。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 35,
+     "title": "婴儿房",
+     "scene": "婴儿房",
+     "appearance": "Jaehee，柔软睡衣，动作放得极轻",
+     "declared_chars": 102,
+     "text": "婴儿房小夜灯暖黄，星星风铃轻轻晃，Jaehee柔软睡衣动作极轻，正组装摇篮。你摸着肚子说宝宝踢了，他立刻放下螺丝刀贴耳去听，惊喜道：“真的在动，他在给我打拍子！”他哼起自编的摇篮曲，提前练给未出生的孩子。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 36,
+     "title": "医院走廊",
+     "scene": "医院走廊",
+     "appearance": "Jaehee，外套披在肩上，眼圈微红",
+     "declared_chars": 102,
+     "text": "医院走廊晨光透过窗帘，Jaehee外套披在肩上，眼圈微红，守了一夜没合眼。护士抱出宝宝，他双手接过，声音发抖：“谢谢你，辛苦了，我们的孩子真好看。”他低头哼起摇篮曲，宝宝的哭声竟慢慢小了下去，护士都笑了。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 37,
+     "title": "幼儿园门口",
+     "scene": "幼儿园门口",
+     "appearance": "Jaehee，休闲装，弯腰系着小鞋带",
+     "declared_chars": 99,
+     "text": "幼儿园门口彩色滑梯旁，Jaehee休闲装弯腰给孩子系小鞋带，动作比练高音还专注。孩子抱住他脖子不撒手，他笑着哄：“放学爸爸第一个来接，还给你唱新歌。”你站在旁边拍照，他回头冲镜头比心，笑得毫无防备。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 38,
+     "title": "家庭野餐",
+     "scene": "家庭野餐",
+     "appearance": "Jaehee，亲子装，笑得毫无防备",
+     "declared_chars": 99,
+     "text": "家庭野餐餐布上摆满水果，风筝在天上摇晃，Jaehee亲子装和孩子同款，正教小家伙哼音阶。孩子跑调，他也不纠正，跟着一起跑，还认真点评：“有感情，比爸爸小时候强。”你笑出声，他把切好的西瓜递到你手里。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 39,
+     "title": "周年餐厅",
+     "scene": "周年餐厅",
+     "appearance": "Jaehee，深色衬衫，袖扣闪着光",
+     "declared_chars": 98,
+     "text": "周年餐厅烛光摇曳，Jaehee深色衬衫袖扣闪光，把当年的手写信重新念给你听。念到那句旋律，他清清嗓子唱出来，声音比年轻时更稳：“这么多年，这句歌我只唱给你。”你举杯，他先替你把杯子扶稳，礼貌如初。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 40,
+     "title": "老照片墙前",
+     "scene": "老照片墙前",
+     "appearance": "Jaehee，针织开衫，指尖轻抚相框",
+     "declared_chars": 103,
+     "text": "老照片墙前相框排满这些年的笑脸，Jaehee针织开衫指尖轻抚天台那张，头发已染上霜白。他搂着你的肩慢慢讲，忽然哼起相遇那天的尾音：“下辈子我还去天台练歌，你记得推门进来。”你笑着靠紧他，旋律在屋里轻轻回荡。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "title": "Ryo 个人线（可爱忙内线）",
+   "type": "personal",
+   "member": "Ryo",
+   "retired": false,
+   "intro": "机灵爱接梗的忙内与你平等聊天、慢慢长大：好感90确认恋爱，成年后感情99求婚结婚、生子成家，陪你把日子过成日常。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Ryo，白T恤，头发被风吹乱",
+     "declared_chars": 110,
+     "text": "栈道栏杆上停着只海鸥，你举手机时它正好扭头，Ryo在旁边抢先配音：“它说你构图不行，得带上我。”你笑出声，他立刻站到镜头边比了个胜利手势，还非要你数三二一，输了请香蕉牛奶。第一张合照就这么拍歪了，他却说歪得很有纪念意义。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 110,
+     "total_chars": 110
+    },
+    {
+     "no": 2,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Ryo，清爽造型，认真签着名字",
+     "declared_chars": 105,
+     "text": "签售桌前你把专辑递反了，Ryo转了半圈才落笔，顺手在页角画了颗小星星。“下次别紧张，我又不会吃专辑。”他说完自己先乐，又认真问你名字怎么写。轮到下一位时他还抬头补一句，让你回去路上小心，记性好得不像只见过一面。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 3,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Ryo，格纹衬衫，盘腿而坐",
+     "declared_chars": 103,
+     "text": "野餐垫上资料摊成一团，你正发愁，Ryo盘腿坐下三下五除二按颜色分好，还得意地敲敲最厚那摞：“这叫忙内的智慧，别小看。”你夸他靠谱，他耳朵有点红，马上转移话题，问你带的饭团还剩几个，眼睛却一直瞟着金枪鱼味的。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 4,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Ryo，工装外套，手腕系着入场带",
+     "declared_chars": 103,
+     "text": "远处鼓点震得草地发麻，Ryo跟着节奏练手势舞，错了一拍立刻改成耍帅动作蒙混过关。“看见没，这叫临场反应。”你递毛巾，他接过擦汗，又把入场带转给你看，非要比谁的手腕更细，比输了还嘴硬说自己是练舞练出来的肌肉。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 5,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Ryo，复古夹克，摆着搞怪姿势",
+     "declared_chars": 105,
+     "text": "照相馆老板让你俩站好，Ryo偏摆出斗鸡眼的搞怪姿势，快门响前一秒又突然正经起来。“刚才那张不算，重来，我要帅的。”结果第二张他笑场，第三张你笑场。老板把三张都洗出来，他挑走最丑那张，说要留着以后拿来威胁你请客。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 6,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Ryo，休闲外套，手里抱着歌词本",
+     "declared_chars": 103,
+     "text": "走廊海报墙前你抱着歌词本找错了练习室，Ryo从拐角探出头，手指往反方向一戳：“这边，你刚走过头啦。”他陪你往回走，路上把新歌的梗讲得眉飞色舞，还考你副歌歌词。你答对，他夸张地鼓掌，路过的工作人员都被逗笑了。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 7,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Ryo，透明雨伞下，发梢微湿",
+     "declared_chars": 100,
+     "text": "雨刚停，路面水洼映着招牌光。你抱资料怕弄湿，Ryo把透明伞往你这边倾，自己半边肩膀露在外面。“我发梢湿点没事，你的资料湿了要重印。”你说他逞强，他立刻接梗，说这是绅士的代价，还让你记账，以后用奶茶还。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 8,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Ryo，围裙系得歪歪扭扭",
+     "declared_chars": 102,
+     "text": "厨房锅里煮着拉面，Ryo围裙系歪了还坚持要掌勺，尝一口被辣得直扇风。“这叫后劲，懂不懂。”你递水，他喝完又往锅里加芝士补救，动作倒是利落。最后两碗面端上桌，他非要你先评价，眼睛亮晶晶等着，像等老师批作业。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 9,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Ryo，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 104,
+     "text": "夜市摊子排长队，Ryo帽衫兜帽半戴，举着糖葫芦在人群里给你开路，还能准确接住你随口抛的梗。“你刚才说想吃辣的，我记着呢，前面第三家。”你惊讶他记得，他得意扬下巴，说自己的记忆力可是队里认证过的，不信可以抽查。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 10,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Ryo，长围巾裹住下巴，呵出白气",
+     "declared_chars": 104,
+     "text": "雪街上你心情低落，话比平时少。Ryo没追问，只把围巾往上拉了拉，分你一只耳机，歌单全是轻快的曲子。“不想说就不说，我负责当背景音乐。”走过两个路口，你终于笑了一下，他立刻邀功，说这首歌选得绝了，功劳记他头上。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 11,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Ryo，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 106,
+     "text": "便利店玻璃门叮咚一响，Ryo拎着夜宵袋子进来，睡衣外套的帽子还歪着。他把饭团和牛奶一样样摆开，像开小型发布会：“今晚的菜单由我全权负责。”你们边吃边对明天的行程，他困得打哈欠还嘴硬，说自己精神得很，能再聊一小时。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 12,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Ryo，冲锋衣拉链拉到顶",
+     "declared_chars": 100,
+     "text": "观景台风大，Ryo冲锋衣拉链拉到顶，教你手势舞时却格外认真，一步步拆给你看。“手腕再转一点，对，就是这样。”你做对了，他比你还兴奋，非要再比一轮速度。比到一半他先笑场，摆摆手说让着你，耳尖却悄悄红了。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 13,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Ryo，宽松卫衣，神情专注",
+     "declared_chars": 103,
+     "text": "录音棚里Ryo戴着耳机反复听自己的段落，眉头皱着，手指在桌上打拍子。你送水进去，他摘下耳机小声问：“刚才那句，是不是还能更好？”你说已经很好，他摇头又录了一遍。出来时他把最好那版放给你听，等你点头才松口气。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 14,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Ryo，针织衫，捧着杯子取暖",
+     "declared_chars": 104,
+     "text": "咖啡店靠窗的位置，你捧着杯子发呆。Ryo把自己的热可可推过来换你的冰美式，理由理直气壮：“你手都凉了，还喝冰的。”你说他管得宽，他接话飞快，说这叫观察力。聊到一半他忽然安静，盯着杯沿的奶泡，说今天这样就很好。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 15,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Ryo，舞台装，耳返闪着微光",
+     "declared_chars": 102,
+     "text": "侧幕后欢呼声一阵阵涌进来，Ryo整理耳返，忽然回头冲你比了个手势，是你们私下定的暗号，意思是别紧张。“等会儿看我，错了也别笑出声。”你点头，他深吸一口气走上台。灯光亮起的瞬间，他回头那一眼，你记得很清楚。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 16,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Ryo，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 106,
+     "text": "阳光把桌角的铅笔影子拉得很长，Ryo眼镜架在鼻梁，装模作样推了推，压低声音：“这道题，我三秒就能解。”结果算到一半卡住，他也不尴尬，拿笔敲敲草稿纸，拉你一起想。解出来后他小声欢呼，被管理员看了一眼，立刻乖乖低头。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 17,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Ryo，花衬衫，墨镜推到头顶",
+     "declared_chars": 104,
+     "text": "泳池边遮阳伞下，Ryo花衬衫配墨镜推到头顶，非要和你比赛憋气，自己先探出水面耍赖：“我这是让你的。”你泼他水，他躲得飞快，还顺手把冰镇香蕉牛奶递过来。闹够了两人坐在池边晃脚，他忽然说，夏天要是能长一点就好了。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 18,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Ryo，浅粉外套，笑意藏不住",
+     "declared_chars": 102,
+     "text": "樱花道上花瓣落在他肩头，你伸手替他拂掉，他愣了半秒，立刻转移话题：“你看那边那棵，开得比去年还好。”话说得飞快，脚步却慢下来配合你。你问他记不记得去年说过的话，他答得一字不差，还反问你是不是小看他的记性。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 19,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Ryo，练舞服，额角细汗",
+     "declared_chars": 105,
+     "text": "清晨练习室镜子还蒙着雾，Ryo练完一遍舞，额角全是汗，见你进来立刻把音乐调小。“来得正好，帮我看最后一个动作齐不齐。”你认真指出慢了半拍，他二话不说重练三遍。练完他靠墙坐下，递给你一瓶水，说有你盯着他不敢偷懒。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 20,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Ryo，薄外套，逆光里轮廓柔和",
+     "declared_chars": 105,
+     "text": "天台晚霞烧成橘粉色，Ryo站在栏杆边，平时接梗飞快的人这会儿话却绕来绕去，最后深吸一口气：“我不想只当你口中的弟弟，我想认真和你在一起。”好感90的确认来得郑重，你点头，他先是愣住，随即笑得蹲下去，说要缓一缓。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 21,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Ryo，白T恤，头发被风吹乱",
+     "declared_chars": 105,
+     "text": "恋爱后第一次回海边栈道，Ryo非要复刻初遇的合照，连海鸥的位置都要等。“这次不能拍歪，我要发朋友圈的。”结果海鸥没来，他自己摆了半天姿势，最后拉你一起对着镜头做鬼脸。照片发出去，他配文写着：构图不行，但人对了。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 22,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Ryo，清爽造型，认真签着名字",
+     "declared_chars": 101,
+     "text": "签售那天你坐在台下，Ryo签到一半抬头找你，找到后明显松了口气，签名的速度都快了。休息时他跑过来小声汇报：“今天没人把专辑递反，就你一个有这待遇。”你笑他记仇，他得意地说这叫专属记忆，别人想要还没有呢。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 23,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Ryo，格纹衬衫，盘腿而坐",
+     "declared_chars": 104,
+     "text": "草坪上你们为周末去哪争了十分钟，他想去游戏厅，你想去看展，最后用石头剪刀布定胜负，他输了还不服气：“三局两胜，刚才不算。”你不答应，他只好认栽，却在去展览的路上查起攻略，认真得像要参加考试，说输也要输得体面。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 24,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Ryo，工装外套，手腕系着入场带",
+     "declared_chars": 104,
+     "text": "音乐节人挤人，Ryo把入场带系在你手腕上，怕走散又牵住你的袖口，嘴上还逞强：“我这是怕你丢了没人请我吃东西。”台上唱到你们都喜欢的歌，他跟着大声唱，跑调了也不管。散场时他嗓子哑了，还坚持说自己是全场最佳和声。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 25,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Ryo，复古夹克，摆着搞怪姿势",
+     "declared_chars": 110,
+     "text": "照相馆老板还记得你们，拿出当年那三张照片。Ryo指着最丑那张哈哈大笑，又忽然认真起来：“这张不许丢，以后吵架就拿出来看。”新拍的合照里他没搞怪，手搭在你肩上，笑得规规矩矩。老板说小伙子长大了，他立刻反驳说自己一直很成熟。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 110,
+     "total_chars": 110
+    },
+    {
+     "no": 26,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Ryo，休闲外套，手里抱着歌词本",
+     "declared_chars": 101,
+     "text": "走廊里你们因为他忘了回消息拌了几句嘴，他抱着歌词本站在原地，难得没接梗，低头认错：“是我不对，练完就该回你。”你气消了大半，他又小声补充，说以后忙之前先报备。说完他伸出小指要拉钩，幼稚得让你彻底笑出来。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 27,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Ryo，透明雨伞下，发梢微湿",
+     "declared_chars": 100,
+     "text": "雨后街道你们共撑一把伞，他把伞全往你这边倾，自己肩膀湿透还嘴硬：“我这是新造型，湿发懂不懂。”你把伞推回去，两人挤在伞下慢慢走，水洼里倒影晃来晃去。走到楼下他忽然说，以后下雨都这样，伞小一点也没关系。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 28,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Ryo，围裙系得歪歪扭扭",
+     "declared_chars": 103,
+     "text": "纪念日他在厨房折腾了一下午，围裙还是系歪的，蛋糕却做得像模像样，上面歪歪扭扭写着你们的名字。“别看字丑，心意是满分。”他切第一块给你，自己紧张得盯着你的表情。你说好吃，他立刻挺直腰板，说以后每年都由他承包。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 29,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Ryo，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 101,
+     "text": "夜市里他举着两串烤鱿鱼挤回来，兜帽被挤歪了也顾不上，献宝似的递给你一串：“排了二十分钟，这家是全夜市第一。”你分他一半小吃，他吃得满嘴油，还不忘点评哪家摊子退步了。回程路上他计划着下次要带你吃遍整条街。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 30,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Ryo，长围巾裹住下巴，呵出白气",
+     "declared_chars": 99,
+     "text": "雪街上他把围巾分你一半，两人裹得像连体婴，走路都得同步。他呵着白气数路灯，数到第七盏忽然说：“以后冬天都这样走，好不好？”你点头，他得意地加快脚步，又被围巾拽回来，笑得差点滑倒，还嘴硬说这是故意的。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 31,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Ryo，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 101,
+     "text": "深夜便利店的店员都认识你们了，Ryo拎着夜宵袋子熟门熟路拿了两份关东煮，还记得你不吃萝卜。“你的那份我挑过了，放心。”你们坐在窗边吃，聊起以后的打算，他难得不打岔，听完认真点头，说这些计划里得有他一份。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 32,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Ryo，冲锋衣拉链拉到顶",
+     "declared_chars": 98,
+     "text": "观景台上风还是大，他冲锋衣拉链拉到顶，从口袋里摸出个小盒子又塞回去，欲言又止好几回。“等我准备好，肯定比现在浪漫。”你假装没看见，心里却有了数。下山时他牵着你的手走得很稳，说山路滑，他得负责到底。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 33,
+     "title": "婚礼草坪",
+     "scene": "婚礼草坪",
+     "appearance": "Ryo，笔挺西装，胸花别得端正",
+     "declared_chars": 104,
+     "text": "多年后你们都已成年、事业稳定，婚礼草坪上Ryo穿着笔挺西装，胸花别得端正，单膝跪地时手还有点抖：“感情99了，这次不许我嘴硬，我想娶你。”你伸出手，他把戒指戴好，站起来先深呼吸，说刚才那段词他背了整整一个月。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 34,
+     "title": "新家客厅",
+     "scene": "新家客厅",
+     "appearance": "Ryo，家居服，袖子挽到手肘",
+     "declared_chars": 101,
+     "text": "婚礼后搬进新家第一晚，纸箱堆在客厅角落，你们坐在地板上吃外卖。Ryo袖子挽到手肘，环顾四周忽然感慨：“以后这里就是咱们的大本营了。”吃完他抢着洗碗，还把婚礼上收的祝福卡一张张摆好，说要找个相框全裱起来。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 35,
+     "title": "婴儿房",
+     "scene": "婴儿房",
+     "appearance": "Ryo，柔软睡衣，动作放得极轻",
+     "declared_chars": 104,
+     "text": "得知怀孕后，Ryo把婴儿房的小夜灯提前装好，摇篮边的星星风铃擦了又擦，动作放得极轻。“我查了资料，夜里我来起，你睡整觉。”他把注意事项写满一页纸贴在墙上，还认真练习抱娃娃的姿势，抱得有模有样，非要你给他打分。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 36,
+     "title": "医院走廊",
+     "scene": "医院走廊",
+     "appearance": "Ryo，外套披在肩上，眼圈微红",
+     "declared_chars": 103,
+     "text": "医院走廊里他外套披在肩上，眼圈微红，孩子出生后他守在门外来回踱步，抱到宝宝时手都在抖。“你辛苦了，剩下的交给我。”他低头看着怀里的小家伙，声音放得极轻，又抬头看你，笑里带着泪，说这是他赢过最重要的一场比赛。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 37,
+     "title": "幼儿园门口",
+     "scene": "幼儿园门口",
+     "appearance": "Ryo，休闲装，弯腰系着小鞋带",
+     "declared_chars": 104,
+     "text": "幼儿园门口，Ryo弯腰给孩子系小鞋带，系完还要检查两遍。孩子跑进教室又回头挥手，他挥得比谁都起劲。“看见没，他刚才回头看我了。”你笑他幼稚，他理直气壮，说当爸爸的快乐就是这么简单，回去路上还在复盘刚才的挥手。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 38,
+     "title": "家庭野餐",
+     "scene": "家庭野餐",
+     "appearance": "Ryo，亲子装，笑得毫无防备",
+     "declared_chars": 104,
+     "text": "家庭野餐布上摆满水果，孩子追着风筝跑，Ryo穿着亲子装跟在后面，跑得比孩子还欢。“慢点，风筝跑不了，爸爸也跑不了。”你坐在餐布边拍照，他回头冲镜头比手势，还是当年栈道边那个胜利手势，一点没变，就是笑得更稳了。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 39,
+     "title": "周年餐厅",
+     "scene": "周年餐厅",
+     "appearance": "Ryo，深色衬衫，袖扣闪着光",
+     "declared_chars": 98,
+     "text": "周年餐厅烛光摇曳，Ryo深色衬衫袖扣闪着光，从口袋里掏出个小本子，上面记着这些年你们去过的地方。“下一站我都规划好了，就等你点头。”你翻着本子笑他记性好，他得意扬眉，说关于你的事，他从来不用复习。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 40,
+     "title": "老照片墙前",
+     "scene": "老照片墙前",
+     "appearance": "Ryo，针织开衫，指尖轻抚相框",
+     "declared_chars": 97,
+     "text": "老照片墙前，Ryo针织开衫，指尖轻抚相框，从栈道边拍歪的合照讲到孩子幼儿园的挥手，讲得眉飞色舞。“下辈子我还得早点找到你，省得海鸥抢镜。”你靠在他肩上笑，窗外天色正好，日子还长，他们慢慢往下过。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "title": "Sakuya 个人线（最年少成员）",
+   "type": "personal",
+   "member": "Sakuya",
+   "retired": false,
+   "intro": "礼貌清新、少年感的 Sakuya 从相遇走到熟悉与心动，第20幕好感90确认恋爱，成年后人生线第33幕感情99求婚，其后结婚、生子与家庭日常。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Sakuya，练舞服，额角细汗",
+     "declared_chars": 99,
+     "text": "清晨你推门送水，他正对镜子数拍子，听见动静立刻站直，礼貌鞠躬又慌忙整理衣角：“对不起，我占了太久，这边先给你用。”你说只是路过，他仍认真听完才接过瓶子，小声道谢，耳尖慢慢红了。你忍不住多看了他两眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 2,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Sakuya，薄外套，逆光里轮廓柔和",
+     "declared_chars": 99,
+     "text": "天台上你分不清出口，他抱着外套站在栏杆旁，先问清你要去哪一层，才陪你走到楼梯口：“这边下去右转，我看着你走完再回去。”你笑他太认真，他站直了些，手指悄悄抚平被风掀起的衣角。下楼时你还回头看了他一眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 3,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Sakuya，白T恤，头发被风吹乱",
+     "declared_chars": 98,
+     "text": "海边栈道边你抱着资料发愁，他探头看了一眼，先征得同意才帮你按日期排好：“这一页放前面，找起来就不会慌了。”海风把他的头发吹乱，他也不躲，只把散开的纸页一张张压稳递回你手里。临走他还提醒你路上小心。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 4,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Sakuya，清爽造型，认真签着名字",
+     "declared_chars": 95,
+     "text": "签售桌前轮到你时，他放下笔，身体微微前倾听你说话，连你中途改口的祝福都记住了：“我写慢一点，你确认没写错再走。”签完他双手递回专辑，站姿端正，像交一份很重要的作业。你把专辑抱在怀里走出会场。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 5,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Sakuya，格纹衬衫，盘腿而坐",
+     "declared_chars": 95,
+     "text": "公园草坪上野餐垫被风掀起一角，他盘腿坐着，立刻用书压住，又把靠垫让给你：“你坐这边，太阳不会晒到眼睛。”你夸他细心，他低头整理衬衫下摆，笑着说照顾人本来就该提前想好。云影慢慢移过你们的鞋尖。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 6,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Sakuya，工装外套，手腕系着入场带",
+     "declared_chars": 93,
+     "text": "音乐节人群挤散了你们，他举起系着入场带的手腕朝你挥，挤过来时还一路说着借过：“别站在音箱旁边，耳朵会难受。”他带你退到草地边缘，确认你站稳，才转身去听台上的鼓点。远处副歌响起时他跟着哼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 7,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Sakuya，复古夹克，摆着搞怪姿势",
+     "declared_chars": 93,
+     "text": "照相馆里老板让你选道具，他拿起旧相机又放下，礼貌地问你想拍正经的还是搞怪的：“你选，我配合，拍坏了算我的。”快门响前他忽然站直整理夹克，下一秒却对着镜头做了个鬼脸。老板说这张拍得最自然。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 8,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Sakuya，休闲外套，手里抱着歌词本",
+     "declared_chars": 96,
+     "text": "公司走廊里你撞见他抱着歌词本背词，嘴里念念有词，见你过来马上合上本子让路：“你先过，我站墙边不挡人。”你问他背到哪段，他认真复述给你听，错了一个词，自己先不好意思地笑了。你走远后他才继续背词。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 9,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Sakuya，透明雨伞下，发梢微湿",
+     "declared_chars": 98,
+     "text": "雨后街道水洼很多，他撑着透明伞走在外侧，每逢积水就提前提醒你抬脚：“左边那块砖松了，绕过去比较安全。”你说他像导航，他别扭地抿嘴，又把伞往你那边倾得更多，自己肩头湿了一片。路灯把两个人的影子拉长。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 10,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Sakuya，围裙系得歪歪扭扭",
+     "declared_chars": 94,
+     "text": "宿舍厨房里他系着歪围裙煮面，盐放多少都要先问你，听完还重复一遍确认：“少盐、不加葱，对吗？我记住了。”面端上桌，他站得笔直等你尝第一口，紧张得手指一直捏着围裙边。你说好吃，他立刻记下做法。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 11,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Sakuya，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 92,
+     "text": "夜市小巷人声鼎沸，他拿着小吃却不急着吃，先把签子尖端朝向自己，再递给你：“这个刚出锅，小心烫，我帮你拿着袋子。”你分他一半，他道谢得一本正经，像收到什么贵重礼物。灯串在你们头顶轻轻晃。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 12,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Sakuya，长围巾裹住下巴，呵出白气",
+     "declared_chars": 93,
+     "text": "雪街上你教他一个手势舞，他学得极认真，错了就退回原地重来，围巾裹着下巴也不肯含糊：“再示范一次好吗？我这次盯着你的手。”学会后他站直整理衣角，眼睛亮亮地等你夸他。雪落在他睫毛上也没察觉。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 13,
+     "title": "深夜便利店",
+     "scene": "深夜便利店",
+     "appearance": "Sakuya，睡衣外套，拎着夜宵袋子",
+     "declared_chars": 92,
+     "text": "深夜便利店里他拎着夜宵排队，看见你进来，先把靠窗的位置让出来：“你坐着等，结账这种小事交给我。”他买的都是你提过一次的东西，结完账还逐样核对，生怕漏掉你最想要的那份。玻璃门外夜色正浓。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 14,
+     "title": "山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "Sakuya，冲锋衣拉链拉到顶",
+     "declared_chars": 98,
+     "text": "山顶观景台风大，你心情不好，他没有追问，只把冲锋衣拉链拉到顶，陪你看云层慢慢散开：“不想说也没关系，我在这里陪你站一会儿。”下山时他走在前面探路，台阶陡处就回头提醒你慢点。你心里那点闷气散了大半。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 15,
+     "title": "录音棚",
+     "scene": "录音棚",
+     "appearance": "Sakuya，宽松卫衣，神情专注",
+     "declared_chars": 96,
+     "text": "录音棚里他一遍遍重录同一句，摘下耳机先问你的感受，听得比制作人还仔细：“你觉得哪一遍最自然？我听你的。”你指出气息问题，他点头记在歌词纸边，又礼貌地请老师再给一次机会。隔音玻璃外老师竖起拇指。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 16,
+     "title": "咖啡小店",
+     "scene": "咖啡小店",
+     "appearance": "Sakuya，针织衫，捧着杯子取暖",
+     "declared_chars": 95,
+     "text": "咖啡小店里他捧着杯子取暖，听你讲最近的烦恼，中途不打断，只在你停顿时轻轻点头：“你慢慢说，我都记着呢。”你笑他像做采访，他站直整理针织衫下摆，别扭地说认真听才不算敷衍。杯中热气模糊了窗玻璃。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 17,
+     "title": "舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "Sakuya，舞台装，耳返闪着微光",
+     "declared_chars": 95,
+     "text": "舞台侧幕后欢呼声涌进来，他检查耳返时手有点抖，却先回头确认你站的位置安全：“等会儿灯很亮，你别靠幕布太近。”音乐响起前他深吸一口气，对你比了个小小的加油手势才跑上台。台下欢呼盖过了你的心跳。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 18,
+     "title": "图书馆窗边",
+     "scene": "图书馆窗边",
+     "appearance": "Sakuya，眼镜架在鼻梁，目光温柔",
+     "declared_chars": 92,
+     "text": "图书馆窗边你随口提过的书，他隔了几天竟找来了，书签夹在你说想看的那一章：“我怕你忘了页码，就先帮你标好了。”你问他怎么记得这么清，他低头推眼镜，说你的话他都当回事。窗边阳光落在书脊上。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 19,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边",
+     "appearance": "Sakuya，花衬衫，墨镜推到头顶",
+     "declared_chars": 98,
+     "text": "泳池边他把墨镜推到头顶，见你怕晒，立刻把遮阳伞往你这边挪，自己半边肩膀露在太阳下：“我没事，练习时晒习惯了。”你逗他年纪小皮肤好，他顿时别扭，站直了小声反驳说自己已经很可靠。水面反光晃得人眯起眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇暧昧",
+      "affection": 0,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 20,
+     "title": "樱花小道",
+     "scene": "樱花小道",
+     "appearance": "Sakuya，浅粉外套，笑意藏不住",
+     "declared_chars": 98,
+     "text": "樱花小道上他攥着一封写了很久的信，站得笔直，整理好衣角才开口，声音还有点发紧：“好感到了九十，我想认真确认，你愿意和我在一起吗？”你点头后他愣了两秒，才郑重地牵起你的手。花瓣落在你们交握的手背上。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 21,
+     "title": "清晨练习室",
+     "scene": "清晨练习室",
+     "appearance": "Sakuya，练舞服，额角细汗",
+     "declared_chars": 98,
+     "text": "恋爱后第一次清晨练习，他提前把你的水杯放在镜子边，杯身上贴着小纸条，字迹工整得像作业：“今天也要加油，累了就告诉我。”你进门时他正在数拍子，回头看见你，动作一下子乱了半拍。镜子里两个人都笑了起来。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 22,
+     "title": "天台黄昏",
+     "scene": "天台黄昏",
+     "appearance": "Sakuya，薄外套，逆光里轮廓柔和",
+     "declared_chars": 92,
+     "text": "天台黄昏你们分一块蛋糕，他把带草莓的那半推给你，自己吃边角还吃得很满足：“甜的给你，我看着你吃也开心。”你硬塞给他一口，他耳尖发红，站直整理衣角，乖乖张嘴接住了。晚霞把蛋糕边染成橘色。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 23,
+     "title": "海边栈道",
+     "scene": "海边栈道",
+     "appearance": "Sakuya，白T恤，头发被风吹乱",
+     "declared_chars": 90,
+     "text": "海边栈道约会时他带了拍立得，每拍一张都要先问你满不满意，不满意就重拍，绝不敷衍：“这张你眨眼了，我们再来一次。”最后他把最好看的那张放进钱包，说要带去每个行程。浪声一阵阵漫过栈道。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 24,
+     "title": "签售长桌",
+     "scene": "签售长桌",
+     "appearance": "Sakuya，清爽造型，认真签着名字",
+     "declared_chars": 93,
+     "text": "签售活动结束，他隔着长桌朝你挥手，等人群散了才小跑过来，把签名笔收好，认真听你复盘今天：“你说我哪句说得不好？我下次改。”你说都好，他才松口气，笑得眼睛弯成月牙。长桌那头还留着他的水杯。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 25,
+     "title": "公园草坪",
+     "scene": "公园草坪",
+     "appearance": "Sakuya，格纹衬衫，盘腿而坐",
+     "declared_chars": 93,
+     "text": "公园草坪上他列了周末清单，野餐、看展、陪你买书，每项后面都留了备选，怕天气不好让你失望：“你划掉不想去的，剩下的我来安排。”你全留下，他认真点头，像接到了重要任务。清单被他折好放进口袋。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 26,
+     "title": "音乐节草地",
+     "scene": "音乐节草地",
+     "appearance": "Sakuya，工装外套，手腕系着入场带",
+     "declared_chars": 95,
+     "text": "音乐节那天你因为他回复太慢闹别扭，他听完没有辩解，先把入场带摘下来系在你手腕上：“是我让你等太久了，对不起，以后忙之前先告诉你。”你气消了，他才敢小声问能不能牵手。台上正唱到你们喜欢的那首。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 27,
+     "title": "老街照相馆",
+     "scene": "老街照相馆",
+     "appearance": "Sakuya，复古夹克，摆着搞怪姿势",
+     "declared_chars": 96,
+     "text": "照相馆周年活动，你们重拍了初遇时的搞怪姿势，他复古夹克穿得笔挺，拍照前还替你理了理头发：“这次不许眨眼，拍完挂在我们房间里。”照片洗出来，他第一时间把你的那份装进保护套。墙上旧照片里也有你们。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 28,
+     "title": "公司走廊",
+     "scene": "公司走廊",
+     "appearance": "Sakuya，休闲外套，手里抱着歌词本",
+     "declared_chars": 93,
+     "text": "公司走廊里他抱着歌词本等你下班，见你出来立刻站直，汇报今天练了几遍、新歌改了哪里：“你听听这一段，我总觉得副歌还差一点。”你认真听完提了建议，他当场记在空白页上。走廊尽头传来下班的铃声。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 29,
+     "title": "雨后街道",
+     "scene": "雨后街道",
+     "appearance": "Sakuya，透明雨伞下，发梢微湿",
+     "declared_chars": 94,
+     "text": "雨后街道你们共撑一把伞，他把伞柄交到你手里，自己走在水洼边，鞋湿了也不吭声：“你拿着伞，我负责看路，这样分工最安全。”到家后你给他擦鞋，他别扭地站直，说下次换他照顾你。伞沿水珠滴在台阶上。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 30,
+     "title": "宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "Sakuya，围裙系得歪歪扭扭",
+     "declared_chars": 98,
+     "text": "宿舍厨房小吵架后，他端着热可可站在门口，先敲门再说话，围裙还没解，声音放得很轻：“我刚才语气不好，你别难过，我们慢慢说清楚。”你让他进来，他把可可推到你面前，自己坐得端端正正。热气慢慢散在厨房里。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 31,
+     "title": "夜市小巷",
+     "scene": "夜市小巷",
+     "appearance": "Sakuya，帽衫兜帽半戴，手拿小吃",
+     "declared_chars": 90,
+     "text": "夜市小巷里你们分享一副耳机听他的新歌，他偷看你的表情，被发现就立刻坐直整理帽衫：“你觉得好听吗？不好听我回去再改。”你点头，他高兴得把最后一串小吃全让给了你。小巷灯串照亮他的侧脸。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 32,
+     "title": "冬日雪街",
+     "scene": "冬日雪街",
+     "appearance": "Sakuya，长围巾裹住下巴，呵出白气",
+     "declared_chars": 95,
+     "text": "雪街纪念日，他递上手写信，字迹一笔一画，信里记着这一年你说过的话，连你爱喝几分糖都写了：“成年后的人生还很长，我想一直这样认真陪着你。”你读完抬头，他紧张地捏着围巾边。雪地里留着并排的脚印。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 33,
+     "title": "婚礼草坪",
+     "scene": "婚礼草坪",
+     "appearance": "Sakuya，笔挺西装，胸花别得端正",
+     "declared_chars": 100,
+     "text": "多年后工作稳定，感情走到九十九，婚礼草坪旁他单膝跪地，西装胸花别得端正，戒指盒却抖个不停：“我长大了，也更确定了，你愿意嫁给我吗？”你伸出手，他站起来时腿都软了，还不忘整理衣角。草坪上亲友都鼓起掌来。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 34,
+     "title": "新家客厅",
+     "scene": "新家客厅",
+     "appearance": "Sakuya，家居服，袖子挽到手肘",
+     "declared_chars": 104,
+     "text": "婚礼后搬进新家，纸箱堆满客厅，他袖子挽到肘部，先把你的书一本本摆上架，再处理自己的东西：“你先休息，重的都交给我，家里要按你舒服的样子来。”夜里你们坐在地板上吃外卖，他环顾四周笑个不停。新家第一盏灯亮了起来。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 35,
+     "title": "婴儿房",
+     "scene": "婴儿房",
+     "appearance": "Sakuya，柔软睡衣，动作放得极轻",
+     "declared_chars": 96,
+     "text": "婴儿房布置好那晚，他穿着柔软睡衣站在摇篮边，动作放得极轻，把星星风铃调到不会碰头的位置：“等宝宝来了，我夜里起来，你多睡一会儿。”你靠着门框看他，他回头，站直了像在宣誓。小夜灯把房间照得暖黄。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 36,
+     "title": "医院走廊",
+     "scene": "医院走廊",
+     "appearance": "Sakuya，外套披在肩上，眼圈微红",
+     "declared_chars": 95,
+     "text": "医院走廊里得知怀孕，他愣了几秒，立刻扶你坐下，自己去问护士注意事项，回来时笔记本记满了两页：“医生说的我都写了，产检日期我陪你一次不落。”他眼圈微红，握着你的手一直没松开。走廊窗外晨光正好。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 37,
+     "title": "幼儿园门口",
+     "scene": "幼儿园门口",
+     "appearance": "Sakuya，休闲装，弯腰系着小鞋带",
+     "declared_chars": 94,
+     "text": "孩子上幼儿园第一天，他弯腰替小家伙系鞋带，系了两次才满意，又蹲下来认真听孩子说话：“害怕就告诉老师，爸爸放学第一个来接你。”你站在旁边，他回头冲你笑，眼里全是骄傲。滑梯旁传来孩子们的笑声。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 38,
+     "title": "家庭野餐",
+     "scene": "家庭野餐",
+     "appearance": "Sakuya，亲子装，笑得毫无防备",
+     "declared_chars": 90,
+     "text": "家庭野餐时他穿着亲子装追风筝，跑得满头汗还不忘回头确认你坐的位置，把水果盘往你手边推：“你歇着，我带孩子玩，渴了就喊我。”风筝飞高后，他抱着孩子朝你用力挥手。餐布边角被风轻轻掀起。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 39,
+     "title": "周年餐厅",
+     "scene": "周年餐厅",
+     "appearance": "Sakuya，深色衬衫，袖扣闪着光",
+     "declared_chars": 97,
+     "text": "周年餐厅烛光里，他深色衬衫袖扣闪着光，把这些年的合照做成小册子推到你面前，一页页讲给你听：“从练习室到现在，每一年我都记得清清楚楚。”你翻到最后，他写着下一年也要一起过。窗外夜色把烛光衬得更暖。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 40,
+     "title": "老照片墙前",
+     "scene": "老照片墙前",
+     "appearance": "Sakuya，针织开衫，指尖轻抚相框",
+     "declared_chars": 100,
+     "text": "老照片墙前，他穿着针织开衫，指尖轻抚相框，从樱花小道讲到孩子长大，讲着讲着自己先笑了：“我年轻时一害羞就站直整理衣角，你那时就看出来了吧？”你靠在他肩上，陪他把照片一张张看完。相框里的笑脸一张接一张。",
+     "modes": null,
+     "stage": {
+      "label": "求婚结婚生子",
+      "affection": 99,
+      "source": "scene_no"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    }
+   ]
+  }
+ ]
+}

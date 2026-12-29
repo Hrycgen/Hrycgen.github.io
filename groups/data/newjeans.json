@@ -1,0 +1,3668 @@
+{
+ "group": "NewJeans",
+ "female_group": true,
+ "dual_mode": true,
+ "source_file": "素材-NewJeans润色版.md",
+ "chapters": [
+  {
+   "index": 1,
+   "title": "共通线《兔子洞的约定》",
+   "type": "common",
+   "member": null,
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "清晨兔子洞咖啡馆",
+     "scene": "清晨兔子洞咖啡馆·刚开门",
+     "appearance": "Minji深蓝针织开衫配白裙、低马尾；Hanni粉红卫衣牛仔短裤、双丸子头；Danielle明黄衬衫背带裤、波浪长发；Haerin薄荷绿毛衣长裙、黑长直；Hyein紫色短外套阔腿裤、高马尾",
+     "declared_chars": 112,
+     "text": "风铃响，Minji记下你不加糖；Hanni顶着拉花学兔耳；Danielle说奶泡像小云停杯口；Haerin把吸管转向你；Hyein将拍立得贴上菜单角。",
+     "modes": {
+      "friendship": "约好下周换你选靠窗座。",
+      "romance": "有人小声问，明早能否单独喝一杯。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 102
+    },
+    {
+     "no": 2,
+     "title": "雨后校园林荫道",
+     "scene": "雨后校园林荫道·梧桐滴水",
+     "appearance": "Minji深蓝校服外套格裙、半扎发；Hanni粉红针织背心校服裙、双马尾；Danielle明黄雨靴配校服、卷发披肩；Haerin薄荷绿开衫长裙、侧编发；Hyein紫色棒球帽校服裤、高马尾",
+     "declared_chars": 117,
+     "text": "水洼映裙摆，Minji排好撑伞队形；Hanni踩水花溅湿鞋还喊再来；Danielle说梧桐叶像洗过的扇子；Haerin把伞柄塞给你；Hyein拨湿刘海成时尚中分。",
+     "modes": {
+      "friendship": "六双鞋在合照里排成一列。",
+      "romance": "伞倾过来，有人没躲开你的肩。"
+     },
+     "stage": null,
+     "text_chars": 81,
+     "total_chars": 107
+    },
+    {
+     "no": 3,
+     "title": "练习室镜墙前",
+     "scene": "练习室镜墙前·编舞练习",
+     "appearance": "Minji深蓝运动套装、紧马尾；Hanni粉红短T工装裤、双丸子头；Danielle明黄卫衣束脚裤、蓬松卷发；Haerin薄荷绿宽松T恤、黑长直扎起；Hyein紫色背心阔腿裤、利落高马尾",
+     "declared_chars": 120,
+     "text": "鼓点循环，Minji贴胶带标站位逐个核对；Hanni把转身跳成面包弹跳；Danielle说汗珠像雨落木地板；Haerin只纠正你手腕角度；Hyein检查裤脚造型才肯重来。",
+     "modes": {
+      "friendship": "休息时水瓶摆成你的名字。",
+      "romance": "数拍声在你靠近时慢了半拍。"
+     },
+     "stage": null,
+     "text_chars": 85,
+     "total_chars": 110
+    },
+    {
+     "no": 4,
+     "title": "旧唱片店角落",
+     "scene": "旧唱片店角落·试听蓝调",
+     "appearance": "Minji深蓝风衣白T、低马尾；Hanni粉红格纹衬衫短裙、双马尾；Danielle明黄针织裙、波浪长发；Haerin薄荷绿卫衣牛仔裤、黑长直；Hyein紫色皮外套长裤、侧分长发",
+     "declared_chars": 118,
+     "text": "吊灯昏黄，Minji按年份排好唱片；Hanni戴耳机学萨克斯摇头；Danielle说黑胶纹路像退潮线；Haerin把另一只耳机递你不说话；Hyein翻封套点评字体排版。",
+     "modes": {
+      "friendship": "合买一张轮流保管一周。",
+      "romance": "歌听完，有人舍不得摘耳机。"
+     },
+     "stage": null,
+     "text_chars": 84,
+     "total_chars": 108
+    },
+    {
+     "no": 5,
+     "title": "海边防波堤",
+     "scene": "海边防波堤·晚霞涨潮",
+     "appearance": "Minji深蓝防风外套短裤、半扎发；Hanni粉红条纹T沙滩裤、双丸子头；Danielle明黄连衣裙、卷发被风吹起；Haerin薄荷绿衬衫长裙、黑长直；Hyein紫色防晒衣牛仔裤、高马尾",
+     "declared_chars": 119,
+     "text": "贝壳在堤岸排成兔子，Minji记下涨潮时间；Hanni追浪花跑得拖鞋直响；Danielle说晚霞像橘子汽水冒泡；Haerin挑最完整贝壳给你；Hyein把墨镜架头顶摆拍。",
+     "modes": {
+      "friendship": "脚印被浪冲淡前拍了照。",
+      "romance": "风大时有人站迎风侧替你挡。"
+     },
+     "stage": null,
+     "text_chars": 85,
+     "total_chars": 109
+    },
+    {
+     "no": 6,
+     "title": "深夜便利店",
+     "scene": "深夜便利店·窗边吃宵夜",
+     "appearance": "Minji深蓝连帽卫衣长裤、低马尾；Hanni粉红睡衣风套装、双丸子头；Danielle明黄毛衣牛仔裤、波浪长发；Haerin薄荷绿宽松卫衣、黑长直；Hyein紫色运动外套短裤、高马尾",
+     "declared_chars": 118,
+     "text": "饭团冒热气，Minji核对明早集合时间；Hanni把面包捏成兔脸拍照；Danielle说关东煮汤像小温泉；Haerin靠窗打盹醒来先看你；Hyein抢走你最后一口布丁。",
+     "modes": {
+      "friendship": "小票背面写满宵夜清单。",
+      "romance": "回程有人故意走慢等你并肩。"
+     },
+     "stage": null,
+     "text_chars": 84,
+     "total_chars": 108
+    },
+    {
+     "no": 7,
+     "title": "天台晾衣绳下",
+     "scene": "天台晾衣绳下·白衬衫飘动",
+     "appearance": "Minji深蓝衬衫长裤、低马尾；Hanni粉红T恤背带裤、双马尾；Danielle明黄碎花裙、卷发披肩；Haerin薄荷绿针织衫长裙、侧编发；Hyein紫色短袖阔腿裤、高马尾",
+     "declared_chars": 119,
+     "text": "白衬衫风里鼓起，Minji按颜色叠好收下的衣；Hanni钻衬衫后学幽灵飘过；Danielle说灯火像萤火虫落街道；Haerin扶住掀起的衣角；Hyein把衣夹别成小发饰。",
+     "modes": {
+      "friendship": "晾衣绳下交换今日糗事。",
+      "romance": "耳机线太短，只能靠得更近。"
+     },
+     "stage": null,
+     "text_chars": 85,
+     "total_chars": 109
+    },
+    {
+     "no": 8,
+     "title": "花市清晨",
+     "scene": "花市清晨·挑郁金香",
+     "appearance": "Minji深蓝牛仔外套白裙、半扎发；Hanni粉红连衣裙、双丸子头；Danielle明黄衬衫长裙、波浪长发；Haerin薄荷绿毛衣牛仔裤、黑长直；Hyein紫色短外套短裙、高马尾",
+     "declared_chars": 116,
+     "text": "花摊香气清甜，Minji记下每束花期；Hanni抱雏菊学花农吆喝；Danielle说郁金香像彩色小酒杯；Haerin只选白洋桔梗递你；Hyein拍下花束配色当灵感。",
+     "modes": {
+      "friendship": "六束花拼瓶放宿舍桌上。",
+      "romance": "最好那朵被悄悄换到你怀里。"
+     },
+     "stage": null,
+     "text_chars": 82,
+     "total_chars": 106
+    },
+    {
+     "no": 9,
+     "title": "图书馆靠窗位",
+     "scene": "图书馆靠窗位·查歌词资料",
+     "appearance": "Minji深蓝针织衫长裙、低马尾；Hanni粉红卫衣牛仔裤、双马尾；Danielle明黄开衫格裙、卷发扎起；Haerin薄荷绿衬衫长裤、黑长直；Hyein紫色毛衣短裙、侧分长发",
+     "declared_chars": 118,
+     "text": "阳光落歌词本，Minji用便利贴标页码；Hanni在书架间探头做鬼脸；Danielle说灰尘像星星游泳；Haerin把圈好的句子推给你；Hyein小声吐槽封面设计过时。",
+     "modes": {
+      "friendship": "借书卡上六个名字相连。",
+      "romance": "翻页指尖相碰，没立刻收手。"
+     },
+     "stage": null,
+     "text_chars": 84,
+     "total_chars": 108
+    },
+    {
+     "no": 10,
+     "title": "游乐园旋转木马",
+     "scene": "游乐园旋转木马·彩灯亮起",
+     "appearance": "Minji深蓝牛仔裙外套、半扎发；Hanni粉红蓬蓬裙、双丸子头；Danielle明黄连衣裙、波浪长发；Haerin薄荷绿针织裙、黑长直；Hyein紫色短外套长裤、高马尾",
+     "declared_chars": 120,
+     "text": "音乐盒旋律转圈，Minji确认安全带才挥手；Hanni骑木马喊驾笑扶不稳；Danielle说彩灯像糖豆撒夜空；Haerin选邻座安静看你；Hyein升到最高处摆杂志姿势。",
+     "modes": {
+      "friendship": "下马后挤进同一张纪念照。",
+      "romance": "木马错身，有人伸手又收回。"
+     },
+     "stage": null,
+     "text_chars": 85,
+     "total_chars": 110
+    },
+    {
+     "no": 11,
+     "title": "厨房烘焙台",
+     "scene": "厨房烘焙台·烤兔子面包",
+     "appearance": "Minji深蓝围裙衬衫、低马尾盘起；Hanni粉红围裙T恤、双丸子头；Danielle明黄围裙碎花裙、卷发扎起；Haerin薄荷绿围裙卫衣、黑长直束起；Hyein紫色围裙短袖、高马尾",
+     "declared_chars": 118,
+     "text": "面粉沾台面，Minji称黄油精确到克；Hanni把面团捏成歪耳面包兔；Danielle说烤箱香像太阳晒被子；Haerin补好你捏塌的耳朵；Hyein给成品系紫丝带拍照。",
+     "modes": {
+      "friendship": "失败品切开六人分着吃完。",
+      "romance": "最完整那个单独装盒给你。"
+     },
+     "stage": null,
+     "text_chars": 84,
+     "total_chars": 108
+    },
+    {
+     "no": 12,
+     "title": "地铁末班车",
+     "scene": "地铁末班车·空车厢",
+     "appearance": "Minji深蓝大衣长裤、低马尾；Hanni粉红羽绒服短裙、双马尾；Danielle明黄毛衣牛仔裤、波浪长发；Haerin薄荷绿围巾大衣、黑长直；Hyein紫色棉服阔腿裤、高马尾",
+     "declared_chars": 114,
+     "text": "隧道灯格格掠过，Minji报站防坐过；Hanni靠扶手学播音员腔调；Danielle说车窗倒影像水面月亮；Haerin把外套角盖你膝盖；Hyein对黑玻璃整理刘海。",
+     "modes": {
+      "friendship": "到站互相叫醒没落下谁。",
+      "romance": "你打盹时有人把肩放低。"
+     },
+     "stage": null,
+     "text_chars": 82,
+     "total_chars": 104
+    },
+    {
+     "no": 13,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边·浅水区玩水",
+     "appearance": "Minji深蓝防晒衫短裤、紧马尾；Hanni粉红泳装外搭衬衫、双丸子头；Danielle明黄沙滩裙、卷发湿润；Haerin薄荷绿防晒衣长裤、黑长直扎起；Hyein紫色运动套装、高马尾",
+     "declared_chars": 115,
+     "text": "水面碎光跳，Minji定补防晒时间；Hanni踢水花自称人形喷泉；Danielle说柠檬水像装进阳光；Haerin脚浸水里递你毛巾；Hyein戴墨镜躺椅上摆造型。",
+     "modes": {
+      "friendship": "水枪大战最后全员湿透。",
+      "romance": "冰饮料贴你手背，笑你躲开。"
+     },
+     "stage": null,
+     "text_chars": 81,
+     "total_chars": 105
+    },
+    {
+     "no": 14,
+     "title": "美术馆长廊",
+     "scene": "美术馆长廊·看海浪画",
+     "appearance": "Minji深蓝西装外套长裙、低马尾；Hanni粉红针织裙、双马尾；Danielle明黄衬衫阔腿裤、波浪长发；Haerin薄荷绿长裙、黑长直；Hyein紫色短西装长裤、侧分长发",
+     "declared_chars": 111,
+     "text": "白墙前放轻脚步，Minji读完展签才开口；Hanni学浪花张牙舞爪；Danielle说蓝色像夏天心跳；Haerin站画前久久没动；Hyein研究画框配色搭造型。",
+     "modes": {
+      "friendship": "各自选一幅说像彼此。",
+      "romance": "长廊尽头有人回头等你。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 101
+    },
+    {
+     "no": 15,
+     "title": "生日派对后台",
+     "scene": "生日派对后台·切蛋糕前",
+     "appearance": "Minji深蓝礼服裙、半扎卷发；Hanni粉红蓬蓬裙、双丸子头；Danielle明黄缎面裙、波浪长发；Haerin薄荷绿纱裙、黑长直；Hyein紫色亮片裙、高马尾",
+     "declared_chars": 113,
+     "text": "气球堆沙发，Minji数蜡烛怕少一根；Hanni抹奶油鼻尖装小丑；Danielle说彩带像彩虹落房间；Haerin把第一块蛋糕推给你；Hyein调裙摆角度才合照。",
+     "modes": {
+      "friendship": "许愿内容五人替你保密。",
+      "romance": "吹蜡后暗处轻碰你的手。"
+     },
+     "stage": null,
+     "text_chars": 81,
+     "total_chars": 103
+    },
+    {
+     "no": 16,
+     "title": "雪夜街口",
+     "scene": "雪夜街口·初雪",
+     "appearance": "Minji深蓝长羽绒服围巾、低马尾；Hanni粉红短棉服毛线帽、双马尾；Danielle明黄大衣围巾、卷发披肩；Haerin薄荷绿羽绒服、黑长直；Hyein紫色棉服耳罩、高马尾",
+     "declared_chars": 113,
+     "text": "雪花路灯下旋落，Minji提醒结冰走慢；Hanni哈气在玻璃画兔子；Danielle说雪像天空抖落糖粉；Haerin伸手接雪化了不擦；Hyein把围巾系出新花样。",
+     "modes": {
+      "friendship": "六串脚印雪地并排延伸。",
+      "romance": "暖手宝塞你口袋没松手。"
+     },
+     "stage": null,
+     "text_chars": 81,
+     "total_chars": 103
+    },
+    {
+     "no": 17,
+     "title": "录音棚玻璃后",
+     "scene": "录音棚玻璃后·录副歌",
+     "appearance": "Minji深蓝卫衣牛仔裤、低马尾；Hanni粉红针织衫短裤、双丸子头；Danielle明黄衬衫长裤、波浪长发；Haerin薄荷绿毛衣长裙、黑长直；Hyein紫色外套阔腿裤、高马尾",
+     "declared_chars": 111,
+     "text": "监听音箱低鸣，Minji标好换气点；Hanni隔玻璃比面包手势；Danielle说和声像溪水汇合；Haerin唱副歌时看向玻璃外你；Hyein录完先查耳返造型。",
+     "modes": {
+      "friendship": "试听后一起改了尾音。",
+      "romance": "有一句轻得像只唱给你。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 101
+    },
+    {
+     "no": 18,
+     "title": "宿舍客厅地毯",
+     "scene": "宿舍客厅地毯·看老电影",
+     "appearance": "Minji深蓝家居服长裤、低马尾；Hanni粉红睡衣套装、双丸子头；Danielle明黄宽松毛衣、波浪长发；Haerin薄荷绿卫衣短裤、黑长直；Hyein紫色家居服、高马尾",
+     "declared_chars": 115,
+     "text": "抱枕散地毯，Minji排座位与零食顺序；Hanni学电影台词夸张配音；Danielle说投影光像月亮落墙；Haerin把爆米花推你手边；Hyein暂停点评女主穿搭。",
+     "modes": {
+      "friendship": "片尾曲响起谁也没起身。",
+      "romance": "毯子不够，有人分你一半。"
+     },
+     "stage": null,
+     "text_chars": 82,
+     "total_chars": 105
+    },
+    {
+     "no": 19,
+     "title": "清晨菜市场",
+     "scene": "清晨菜市场·买草莓",
+     "appearance": "Minji深蓝牛仔外套长裤、半扎发；Hanni粉红卫衣短裙、双马尾；Danielle明黄衬衫背带裤、卷发扎起；Haerin薄荷绿开衫长裙、黑长直；Hyein紫色棒球外套牛仔裤、高马尾",
+     "declared_chars": 112,
+     "text": "蒸汽升腾，Minji按清单逐项打钩；Hanni砍价多得一颗草莓；Danielle说草莓像红宝石排队；Haerin挑最大颗擦净递你；Hyein拎购物袋走出秀场感。",
+     "modes": {
+      "friendship": "食材六人分工拎回宿舍。",
+      "romance": "有人记你爱吃的绕路买。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 102
+    },
+    {
+     "no": 20,
+     "title": "山顶观景台",
+     "scene": "山顶观景台·云海之上",
+     "appearance": "Minji深蓝冲锋衣长裤、紧马尾；Hanni粉红防风外套短裤、双丸子头；Danielle明黄冲锋衣、卷发扎起；Haerin薄荷绿外套长裤、黑长直束起；Hyein紫色运动套装、高马尾",
+     "declared_chars": 114,
+     "text": "云海铺天边，Minji查下山缆车时间；Hanni张臂喊山听回声傻笑；Danielle说云像棉花田到天际；Haerin扶栏看你拍照不催；Hyein把登山杖当单品摆拍。",
+     "modes": {
+      "friendship": "观景台喊出各自目标。",
+      "romance": "风乱发时有人替你别耳后。"
+     },
+     "stage": null,
+     "text_chars": 82,
+     "total_chars": 104
+    },
+    {
+     "no": 21,
+     "title": "旧书店二楼",
+     "scene": "旧书店二楼·藤椅晒太阳",
+     "appearance": "Minji深蓝针织长裙、低马尾；Hanni粉红格纹裙、双马尾；Danielle明黄毛衣牛仔裤、波浪长发；Haerin薄荷绿衬衫长裙、黑长直；Hyein紫色西装外套短裙、侧分长发",
+     "declared_chars": 115,
+     "text": "木楼梯吱呀，Minji整理诗集批注；Hanni躲书架后探头吓人；Danielle说旧书味像晒过的叶；Haerin轻声念一页诗给你；Hyein翻旧刊找复古灵感。",
+     "modes": {
+      "friendship": "扉页轮流写下今天日期。",
+      "romance": "藤椅只剩一把，有人坐扶手陪你。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 105
+    },
+    {
+     "no": 22,
+     "title": "夜市灯串下",
+     "scene": "夜市灯串下·吃糖葫芦",
+     "appearance": "Minji深蓝牛仔外套长裙、半扎发；Hanni粉红短T短裙、双丸子头；Danielle明黄连衣裙、波浪长发；Haerin薄荷绿衬衫牛仔裤、黑长直；Hyein紫色短外套阔腿裤、高马尾",
+     "declared_chars": 114,
+     "text": "灯串下人潮涌，Minji定走散集合点；Hanni举糖葫芦学卖货吆喝；Danielle说糖壳像琥珀裹山楂；Haerin把大颗那串换给你；Hyein点评摊主招牌字体。",
+     "modes": {
+      "friendship": "六串糖葫芦碰作干杯。",
+      "romance": "人挤来时有人拉你袖口没放。"
+     },
+     "stage": null,
+     "text_chars": 81,
+     "total_chars": 104
+    },
+    {
+     "no": 23,
+     "title": "舞蹈教室窗边",
+     "scene": "舞蹈教室窗边·练完收尾",
+     "appearance": "Minji深蓝运动服、紧马尾；Hanni粉红短T工装裤、双丸子头；Danielle明黄卫衣束脚裤、卷发扎起；Haerin薄荷绿宽松T恤、黑长直束起；Hyein紫色背心阔腿裤、高马尾",
+     "declared_chars": 107,
+     "text": "夕阳拉长影，Minji复盘错拍次数；Hanni瘫地板喊面包没电；Danielle说汗像小雨停发梢；Haerin拧开水瓶递给你；Hyein调裤脚才肯拍照。",
+     "modes": {
+      "friendship": "收尾练整齐了才离开。",
+      "romance": "毛巾搭你肩上停留稍久。"
+     },
+     "stage": null,
+     "text_chars": 76,
+     "total_chars": 97
+    },
+    {
+     "no": 24,
+     "title": "海岛民宿阳台",
+     "scene": "海岛民宿阳台·看渔船出海",
+     "appearance": "Minji深蓝衬衫短裤、低马尾；Hanni粉红睡衣风套装、双丸子头；Danielle明黄碎花裙、波浪长发；Haerin薄荷绿针织衫长裙、黑长直；Hyein紫色防晒衣牛仔裤、高马尾",
+     "declared_chars": 114,
+     "text": "纱帘被海风掀，Minji摆早餐记船班；Hanni端煎蛋学服务生转圈；Danielle说渔船像白鸟滑海面；Haerin趴栏看日出不说话；Hyein把果汁摆成配色阵列。",
+     "modes": {
+      "friendship": "阳台合照成共同壁纸。",
+      "romance": "日出照片只发给了你一份。"
+     },
+     "stage": null,
+     "text_chars": 82,
+     "total_chars": 104
+    },
+    {
+     "no": 25,
+     "title": "秋日银杏大道",
+     "scene": "秋日银杏大道·落叶铺路",
+     "appearance": "Minji深蓝风衣长裙、低马尾；Hanni粉红毛衣短裙、双马尾；Danielle明黄针织裙、波浪长发；Haerin薄荷绿大衣长裤、黑长直；Hyein紫色皮外套牛仔裤、高马尾",
+     "declared_chars": 113,
+     "text": "金叶铺长椅，Minji改道落叶最厚处；Hanni抛叶学天女散花；Danielle说银杏像扇子扇走夏；Haerin捡完整叶夹你笔记本；Hyein踩落叶走模特步。",
+     "modes": {
+      "friendship": "六片叶拼兔子形状拍照。",
+      "romance": "叶落发间，有人摘下留手心。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 103
+    },
+    {
+     "no": 26,
+     "title": "手工陶艺坊",
+     "scene": "手工陶艺坊·拉坯做杯子",
+     "appearance": "Minji深蓝围裙衬衫、低马尾盘起；Hanni粉红围裙T恤、双丸子头；Danielle明黄围裙连衣裙、卷发扎起；Haerin薄荷绿围裙卫衣、黑长直束起；Hyein紫色围裙短袖、高马尾",
+     "declared_chars": 111,
+     "text": "转盘嗡嗡响，Minji计时防陶泥干；Hanni把杯子捏成面包形；Danielle说陶泥像雨后河边土；Haerin扶正你歪掉的杯口；Hyein刻上时尚波浪纹。",
+     "modes": {
+      "friendship": "六只歪杯烧好摆成一排。",
+      "romance": "杯底刻了只有你懂的记号。"
+     },
+     "stage": null,
+     "text_chars": 78,
+     "total_chars": 101
+    },
+    {
+     "no": 27,
+     "title": "电台直播间",
+     "scene": "电台直播间·读粉丝来信",
+     "appearance": "Minji深蓝西装外套长裤、低马尾；Hanni粉红针织裙、双马尾；Danielle明黄衬衫长裙、波浪长发；Haerin薄荷绿毛衣牛仔裤、黑长直；Hyein紫色短外套阔腿裤、高马尾",
+     "declared_chars": 112,
+     "text": "红灯亮起，Minji核对来信顺序；Hanni念信学播音腔又笑场；Danielle说电波像风送话远方；Haerin念你留言时停顿一下；Hyein对镜头调耳环角度。",
+     "modes": {
+      "friendship": "下播后回信到深夜才散。",
+      "romance": "那句晚安念得比平时慢。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 102
+    },
+    {
+     "no": 28,
+     "title": "冬日温泉小院",
+     "scene": "冬日温泉小院·泡脚看星",
+     "appearance": "Minji深蓝棉服长裤、低马尾；Hanni粉红羽绒服毛线帽、双马尾；Danielle明黄大衣围巾、卷发披肩；Haerin薄荷绿棉服长裙、黑长直；Hyein紫色羽绒服耳罩、高马尾",
+     "declared_chars": 108,
+     "text": "热气漫竹篱，Minji定泡脚时长防晕；Hanni剥橘把皮顶头上；Danielle说星像黑布上的盐；Haerin把橘子分你一半；Hyein摆汽水瓶造型拍照。",
+     "modes": {
+      "friendship": "六双脚晃出桶边水花。",
+      "romance": "水汽里有人悄悄靠近坐。"
+     },
+     "stage": null,
+     "text_chars": 77,
+     "total_chars": 98
+    },
+    {
+     "no": 29,
+     "title": "春日野餐草坪",
+     "scene": "春日野餐草坪·放风筝",
+     "appearance": "Minji深蓝牛仔外套白裙、半扎发；Hanni粉红连衣裙、双丸子头；Danielle明黄衬衫背带裤、波浪长发；Haerin薄荷绿针织裙、黑长直；Hyein紫色短外套短裤、高马尾",
+     "declared_chars": 111,
+     "text": "格子布铺开，Minji清点三明治数；Hanni追风筝跑丢一只鞋；Danielle说风筝像彩鸟挣云；Haerin握线轴等你放线；Hyein压餐布角作拍照背景。",
+     "modes": {
+      "friendship": "风筝升起六人一起欢呼。",
+      "romance": "线缠住，有人绕身后解开。"
+     },
+     "stage": null,
+     "text_chars": 78,
+     "total_chars": 101
+    },
+    {
+     "no": 30,
+     "title": "后台化妆间",
+     "scene": "后台化妆间·上台前",
+     "appearance": "Minji深蓝舞台裙、半扎卷发；Hanni粉红舞台裙、双丸子头；Danielle明黄舞台裙、波浪长发；Haerin薄荷绿舞台裙、黑长直；Hyein紫色舞台裙、高马尾",
+     "declared_chars": 109,
+     "text": "镜前灯亮排，Minji核耳返与歌单；Hanni对镜做夸张表情热身；Danielle说亮片像星落裙摆；Haerin闭眼让你贴亮片；Hyein查鞋带配色才起身。",
+     "modes": {
+      "friendship": "上台前叠手喊了口号。",
+      "romance": "幸运发夹被别进你发里。"
+     },
+     "stage": null,
+     "text_chars": 78,
+     "total_chars": 99
+    },
+    {
+     "no": 31,
+     "title": "江边骑行道",
+     "scene": "江边骑行道·沿江骑行",
+     "appearance": "Minji深蓝运动外套长裤、紧马尾；Hanni粉红卫衣短裤、双丸子头；Danielle明黄防晒衫牛仔裤、卷发扎起；Haerin薄荷绿衬衫长裤、黑长直束起；Hyein紫色运动套装、高马尾",
+     "declared_chars": 110,
+     "text": "车铃清脆，Minji领队控速不落人；Hanni骑前面学卖面包吆喝；Danielle说货船像移动小岛；Haerin放慢等你并排才走；Hyein把头盔带系蝴蝶结。",
+     "modes": {
+      "friendship": "终点分一瓶冰水解渴。",
+      "romance": "上坡有人轻推你的车座。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 100
+    },
+    {
+     "no": 32,
+     "title": "深夜宿舍阳台",
+     "scene": "深夜宿舍阳台·说心事",
+     "appearance": "Minji深蓝家居服披毯、低马尾；Hanni粉红睡衣披毯、双丸子头；Danielle明黄毛衣披毯、波浪长发；Haerin薄荷绿卫衣披毯、黑长直；Hyein紫色家居服披毯、高马尾",
+     "declared_chars": 110,
+     "text": "塔灯远闪，Minji把心事排好逐个安慰；Hanni讲笑话自己先笑；Danielle说月像挂天边的盘；Haerin裹毯靠你旁不插话；Hyein把毯披成斗篷造型。",
+     "modes": {
+      "friendship": "秘密说完约定不外传。",
+      "romance": "有人说想多陪你坐一会。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 100
+    },
+    {
+     "no": 33,
+     "title": "新歌发布会现场",
+     "scene": "新歌发布会现场·闪光灯下",
+     "appearance": "Minji深蓝礼服裙、半扎卷发；Hanni粉红礼服裙、双丸子头；Danielle明黄礼服裙、波浪长发；Haerin薄荷绿礼服裙、黑长直；Hyein紫色礼服裙、高马尾",
+     "declared_chars": 110,
+     "text": "应援棒成蓝海，Minji确认流程每步；Hanni对镜头比面包手势；Danielle说闪光像萤火成群；Haerin台上找到你才移视线；Hyein转身展示裙摆细节。",
+     "modes": {
+      "friendship": "谢幕隔空比了个大心。",
+      "romance": "最后一句看着你唱完。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 100
+    },
+    {
+     "no": 34,
+     "title": "雨天车站站台",
+     "scene": "雨天车站站台·等列车",
+     "appearance": "Minji深蓝风衣长裤、低马尾；Hanni粉红雨衣短裙、双马尾；Danielle明黄雨靴连衣裙、卷发披肩；Haerin薄荷绿大衣长裙、黑长直；Hyein紫色防风外套牛仔裤、高马尾",
+     "declared_chars": 109,
+     "text": "雨棚滴水成线，Minji查列车晚点；Hanni踩水洼学企鹅走路；Danielle说雨声像天空敲鼓；Haerin把伞往你那边倾；Hyein把湿外套搭出造型感。",
+     "modes": {
+      "friendship": "车进站互相拉着上车。",
+      "romance": "湿透半肩的人还说不冷。"
+     },
+     "stage": null,
+     "text_chars": 78,
+     "total_chars": 99
+    },
+    {
+     "no": 35,
+     "title": "纪念日天台餐厅",
+     "scene": "纪念日天台餐厅·小灯串下",
+     "appearance": "Minji深蓝缎面裙、半扎卷发；Hanni粉红纱裙、双丸子头；Danielle明黄连衣裙、波浪长发；Haerin薄荷绿长裙、黑长直；Hyein紫色亮片裙、高马尾",
+     "declared_chars": 110,
+     "text": "灯串围星河，Minji复刻初次点的菜；Hanni把餐巾折成兔耳朵；Danielle说夜空像撒金粉幕布；Haerin推来亲编兔子手链；Hyein调桌花角度拍照。",
+     "modes": {
+      "friendship": "六条手链颜色各不同。",
+      "romance": "戴链时指尖停在你腕上。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 100
+    },
+    {
+     "no": 36,
+     "title": "跨年烟花广场",
+     "scene": "跨年烟花广场·倒计时",
+     "appearance": "Minji深蓝长羽绒服围巾、低马尾；Hanni粉红棉服毛线帽、双马尾；Danielle明黄大衣围巾、卷发披肩；Haerin薄荷绿羽绒服、黑长直；Hyein紫色棉服耳罩、高马尾",
+     "declared_chars": 111,
+     "text": "倒计时声浪涌，Minji先定集合点；Hanni喊数字破音还继续；Danielle说烟花像金雨落头顶；Haerin最亮一秒握住你手；Hyein挥仙女棒画光轨拍照。",
+     "modes": {
+      "friendship": "新年合照六人全闭眼。",
+      "romance": "烟花落幕后还没松开手。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 101
+    },
+    {
+     "no": 37,
+     "title": "清晨机场送别口",
+     "scene": "清晨机场送别口·送行",
+     "appearance": "Minji深蓝风衣长裤、低马尾；Hanni粉红卫衣牛仔裤、双丸子头；Danielle明黄衬衫长裙、波浪长发；Haerin薄荷绿开衫长裤、黑长直；Hyein紫色棒球外套阔腿裤、高马尾",
+     "declared_chars": 110,
+     "text": "广播声遥远，Minji核登机牌证件；Hanni把行李箱当滑板推；Danielle说晨光像蜂蜜涂玻璃；Haerin塞护手霜进你口袋；Hyein拍登机牌留作纪念。",
+     "modes": {
+      "friendship": "安检口约好落地报平安。",
+      "romance": "走出几步又回头看你。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 100
+    },
+    {
+     "no": 38,
+     "title": "回归舞台侧幕",
+     "scene": "回归舞台侧幕·候场倒数",
+     "appearance": "Minji深蓝舞台装、紧马尾；Hanni粉红舞台装、双丸子头；Danielle明黄舞台装、波浪长发；Haerin薄荷绿舞台装、黑长直；Hyein紫色舞台装、高马尾",
+     "declared_chars": 110,
+     "text": "耳返传倒数，Minji最后核站位表；Hanni原地蹦跳给自己打气；Danielle说心跳像鼓敲胸口；Haerin上台前回头对你比心；Hyein整理耳返线条造型。",
+     "modes": {
+      "friendship": "候场叠手压下紧张感。",
+      "romance": "灯亮前有人冲你眨眼。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 100
+    },
+    {
+     "no": 39,
+     "title": "粉丝见面会长桌",
+     "scene": "粉丝见面会长桌·签名环节",
+     "appearance": "Minji深蓝针织裙、低马尾；Hanni粉红连衣裙、双马尾；Danielle明黄衬衫裙、波浪长发；Haerin薄荷绿毛衣长裙、黑长直；Hyein紫色短外套长裤、高马尾",
+     "declared_chars": 111,
+     "text": "签名笔沙沙，Minji整理专辑防错页；Hanni页边画小面包送你；Danielle说花束像春天堆桌角；Haerin多写一行只给你看；Hyein把笔摆成配色阵列。",
+     "modes": {
+      "friendship": "六签名围成兔子形状。",
+      "romance": "递专辑时指尖轻碰掌心。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 101
+    },
+    {
+     "no": 40,
+     "title": "兔子洞秘密花园",
+     "scene": "兔子洞秘密花园·绣球花秋千",
+     "appearance": "Minji深蓝长裙开衫、低马尾；Hanni粉红连衣裙、双丸子头；Danielle明黄碎花裙、波浪长发；Haerin薄荷绿针织裙、黑长直；Hyein紫色短外套长裙、高马尾",
+     "declared_chars": 117,
+     "text": "藤蔓后绣球盛开，Minji记花园开放时；Hanni坐秋千荡高喊飞起；Danielle说绣球像云落枝头；Haerin推秋千力道放很轻；Hyein把花瓣别发间当饰品。",
+     "modes": {
+      "friendship": "秘密花园只带你来写入约定。",
+      "romance": "秋千停下，有人说下次还来。"
+     },
+     "stage": null,
+     "text_chars": 81,
+     "total_chars": 107
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title": "个人线《Minji 金玟池》",
+   "type": "personal",
+   "member": "Minji 金玟池",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "清晨兔子洞咖啡馆",
+     "scene": "清晨兔子洞咖啡馆·刚开门",
+     "appearance": "黑长直披在肩后，深蓝针织开衫配白T恤，珍珠耳钉，袖口整齐挽到手腕",
+     "declared_chars": 117,
+     "text": "Minji提前十分钟到，记事本摊在桌边，今天三件事已按顺序标好。核对杯套上的少冰二字：“计划赶不上变化，所以我多留了二十分钟。”",
+     "modes": {
+      "friendship": "她在清单末尾添上你的名字，旁边画了只小熊。",
+      "romance": "她把多留的时间圈出来，低声说那是特意给你的。"
+     },
+     "stage": null,
+     "text_chars": 64,
+     "total_chars": 107
+    },
+    {
+     "no": 2,
+     "title": "雨后校园林荫道",
+     "scene": "雨后校园林荫道·地面未干",
+     "appearance": "黑长直扎低马尾，深蓝校服外套搭白衬衫，裙摆边沾着细小水点",
+     "declared_chars": 117,
+     "text": "伞只剩一把，Minji先看风向，再把伞骨往你头顶偏了五厘米。她走外侧踩水洼：“队长职责包括挡雨，熊熊防水性能一般。”你笑她，她也抿嘴忍住。",
+     "modes": {
+      "friendship": "到教学楼后，她把干纸巾塞进你书包侧袋。",
+      "romance": "她收伞时碰到你的手，没有立刻松开伞柄。"
+     },
+     "stage": null,
+     "text_chars": 69,
+     "total_chars": 107
+    },
+    {
+     "no": 3,
+     "title": "练习室镜墙前",
+     "scene": "练习室镜墙前·午后练习",
+     "appearance": "黑长直束成高马尾，深蓝短袖训练服配黑色长裤，额前碎发被汗打湿",
+     "declared_chars": 114,
+     "text": "第三遍副歌总慢半拍，Minji暂停音乐，在镜面贴纸上写下八拍拆分。她站到你斜后方数拍：“别盯脚，先听鼓点，错了我陪你重来。”",
+     "modes": {
+      "friendship": "练顺后她在记事本打勾，写下全队今晚加鸡腿。",
+      "romance": "她替你扶正歪掉的发圈，指尖在发尾多停两秒。"
+     },
+     "stage": null,
+     "text_chars": 62,
+     "total_chars": 104
+    },
+    {
+     "no": 4,
+     "title": "旧唱片店角落",
+     "scene": "旧唱片店角落·试听中",
+     "appearance": "黑长直自然垂落，深蓝牛仔衬衫配米白长裙，耳机线绕在指间",
+     "declared_chars": 113,
+     "text": "Minji按年份把唱片排好，才抽出你多看两眼的那张。她分你一只耳机，确认音量不会刺耳：“我查过歌单，第三首最适合现在听。”",
+     "modes": {
+      "friendship": "结账时她把小票夹进记事本，说要存档今日品味。",
+      "romance": "耳机线拉近距离，她小声问能不能听完整张。"
+     },
+     "stage": null,
+     "text_chars": 61,
+     "total_chars": 103
+    },
+    {
+     "no": 5,
+     "title": "海边防波堤",
+     "scene": "海边防波堤·黄昏涨潮",
+     "appearance": "黑长直被海风吹向一侧，深蓝防风外套配浅色短裤，运动鞋沾着沙粒",
+     "declared_chars": 113,
+     "text": "Minji先看潮汐表，确认退潮时间才带你坐上防波堤。最大一枚像熊耳朵：“别笑，我的收藏也有编号。”浪花扑近，她先拉你往后挪。",
+     "modes": {
+      "friendship": "她把贝壳装进小袋，标签写着海边巡逻纪念。",
+      "romance": "她把熊耳贝壳放你掌心，说只此一枚，不外借。"
+     },
+     "stage": null,
+     "text_chars": 62,
+     "total_chars": 103
+    },
+    {
+     "no": 6,
+     "title": "深夜便利店",
+     "scene": "深夜便利店·窗边夜宵",
+     "appearance": "黑长直松松披散，深蓝连帽卫衣配灰色长裤，帽绳打了整齐的结",
+     "declared_chars": 113,
+     "text": "凌晨一点，Minji对着货架核对保质期，像在审演出流程。她拿两份饭团，又添一盒热牛奶：“你胃不好，冰的取消，别跟队长申诉。”",
+     "modes": {
+      "friendship": "她把牛奶推给你，自己啃饭团边列明日清单。",
+      "romance": "她撕开包装先递你，问今晚能不能陪她走回去。"
+     },
+     "stage": null,
+     "text_chars": 62,
+     "total_chars": 103
+    },
+    {
+     "no": 7,
+     "title": "天台晾衣绳下",
+     "scene": "天台晾衣绳下·晚风初起",
+     "appearance": "黑长直半扎起，深蓝宽松衬衫配白长裤，衣角被风轻轻掀动",
+     "declared_chars": 112,
+     "text": "白衬衫在绳上鼓成帆，Minji逐件摸过袖口确认干透。她把你的外套夹到最通风处：“晾衣服和排队形一样，留缝才不打架。”",
+     "modes": {
+      "friendship": "她把耳机挂到你颈上，歌单第一首是你们的暗号。",
+      "romance": "风把衬衫吹向你们，她隔着布料轻轻握住你的手。"
+     },
+     "stage": null,
+     "text_chars": 58,
+     "total_chars": 102
+    },
+    {
+     "no": 8,
+     "title": "花市清晨",
+     "scene": "花市清晨·摊位刚摆好",
+     "appearance": "黑长直别在耳后，深蓝碎花连衣裙配薄开衫，手腕系着细银链",
+     "declared_chars": 114,
+     "text": "Minji抱着洋桔梗逐朵检查花瓣，挑剔得摊主都笑了。她记下养护天数，又问清换水频率：“送花不能只管好看，后续也要负责。”",
+     "modes": {
+      "friendship": "她在花束卡片写下姐妹专属，字迹工整得像公文。",
+      "romance": "她抽出一枝别在你包带上，说这枝不算在计划内。"
+     },
+     "stage": null,
+     "text_chars": 60,
+     "total_chars": 104
+    },
+    {
+     "no": 9,
+     "title": "图书馆靠窗位",
+     "scene": "图书馆靠窗位·阳光正好",
+     "appearance": "黑长直垂在胸前一侧，深蓝针织背心配白衬衫，袖口别着小熊胸针",
+     "declared_chars": 117,
+     "text": "Minji把歌词本摊开，铅笔在页边列了三处待确认的断句。她压低声音逐句念给你听，读到别扭处自己先笑：“这句像熊熊写情书，认真过头了。”",
+     "modes": {
+      "friendship": "她把修改稿誊清一份，塞进你的文件夹当备份。",
+      "romance": "她圈住你的名字缩写，抬眼问你看懂没有。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 107
+    },
+    {
+     "no": 10,
+     "title": "游乐园旋转木马",
+     "scene": "游乐园旋转木马·彩灯亮起",
+     "appearance": "黑长直扎双低辫，深蓝背带裙配白短袖，斜挎小包贴着熊贴纸",
+     "declared_chars": 114,
+     "text": "Minji先数清出口和集合点，才肯排旋转木马的队。她选了你旁边的木马，升到最高处还不忘提醒抓稳：“刺激项目也要有安全须知。”",
+     "modes": {
+      "friendship": "下来后她买两张合照，一张进相册一张进记事本。",
+      "romance": "她把你的手按在扶杆上，说抓紧我也算抓稳。"
+     },
+     "stage": null,
+     "text_chars": 62,
+     "total_chars": 104
+    },
+    {
+     "no": 11,
+     "title": "厨房烘焙台",
+     "scene": "厨房烘焙台·烤箱预热",
+     "appearance": "黑长直盘成低丸子头，深蓝围裙罩着浅灰卫衣，脸颊沾了一点面粉",
+     "declared_chars": 120,
+     "text": "Minji把配方抄在小黑板上，克数精确到个位。面团捏成熊耳朵时塌了一边，她盯着看了三秒：“它在思考，不算失败。”烤箱叮的一声，她先戴好隔热手套。",
+     "modes": {
+      "friendship": "第一块饼干掰成两半，她把大块的塞给你。",
+      "romance": "她擦掉你鼻尖的面粉，动作慢得不像顺手。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 110
+    },
+    {
+     "no": 12,
+     "title": "地铁末班车",
+     "scene": "地铁末班车·车厢安静",
+     "appearance": "黑长直有些松散，深蓝长风衣配黑长裤，围巾整齐搭在臂弯",
+     "declared_chars": 112,
+     "text": "末班车晃得人犯困，Minji却先确认换乘站和末班接驳。她把记事本合上，肩膀往你这边倾了倾：“靠吧，我设了到站提醒，熊熊闹钟很可靠。”",
+     "modes": {
+      "friendship": "到站前她叫醒你，还递上提前买好的温水。",
+      "romance": "你靠着她睡着，她一路没动那侧肩膀。"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 102
+    },
+    {
+     "no": 13,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边·午后戏水",
+     "appearance": "黑长直编成侧辫，深蓝防晒罩衫配泳装，脚踝系着细绳",
+     "declared_chars": 117,
+     "text": "Minji下水前先看水深标识，又把毛巾和柠檬水摆到阴凉处。她坐在池边踢水，水花溅到你脚背：“队长先试水温，确认安全再批准你下来。”",
+     "modes": {
+      "friendship": "她教你漂浮时托着你后背，数拍子哄你放松。",
+      "romance": "她拉你到浅水区并肩坐下，脚尖在水里轻轻碰你。"
+     },
+     "stage": null,
+     "text_chars": 65,
+     "total_chars": 107
+    },
+    {
+     "no": 14,
+     "title": "美术馆长廊",
+     "scene": "美术馆长廊·人少安静",
+     "appearance": "黑长直垂顺如缎，深蓝西装外套配白连衣裙，珍珠耳钉在灯下发亮",
+     "declared_chars": 108,
+     "text": "海浪画前，Minji先读完展签的年份和作者，才说自己的感受。她指着深蓝颜料层：“这颜色像我们练习到深夜的窗外。”",
+     "modes": {
+      "friendship": "她在留言本写下日期，说下次带全队来补课。",
+      "romance": "她站得离你很近，问你愿不愿意陪她看完下一厅。"
+     },
+     "stage": null,
+     "text_chars": 56,
+     "total_chars": 98
+    },
+    {
+     "no": 15,
+     "title": "生日派对后台",
+     "scene": "生日派对后台·蜡烛未点",
+     "appearance": "黑长直卷出柔和弧度，深蓝亮片上衣配黑裙，耳边别着小发夹",
+     "declared_chars": 113,
+     "text": "后台乱成一团，Minji拿着流程表逐项打勾，连打火机都备了两个。她把第一块蛋糕切得方方正正：“许愿前先确认蜡烛数量，少一根都不行。”",
+     "modes": {
+      "friendship": "她把奶油抹你鼻尖，难得笑出声说寿星特权。",
+      "romance": "吹蜡烛时她闭眼很久，睁眼先看向你。"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 103
+    },
+    {
+     "no": 16,
+     "title": "雪夜街口",
+     "scene": "雪夜街口·路灯昏黄",
+     "appearance": "黑长直藏进围巾里，深蓝长羽绒服配毛线帽，手套上落着雪花",
+     "declared_chars": 112,
+     "text": "雪落得密，Minji先查末班公交，再把你的围巾绕紧一圈。她在雪地踩出并排脚印，步距都差不多：“跟紧，熊熊导航只服务一位乘客。”",
+     "modes": {
+      "friendship": "她把暖手宝塞你口袋，自己把手揣进袖子。",
+      "romance": "过马路时她牵住你的手套，绿灯过了也没松。"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 102
+    },
+    {
+     "no": 17,
+     "title": "录音棚玻璃后",
+     "scene": "录音棚玻璃后·副歌录制",
+     "appearance": "黑长直束在脑后，深蓝卫衣配牛仔裤，耳机挂在脖子上",
+     "declared_chars": 115,
+     "text": "玻璃那侧，Minji对着歌词纸逐行核对气口，红笔圈满页边。唱到副歌她抬眼找你，音准稳得制作人点头。间奏里她比口型：“刚才那遍，留着。”",
+     "modes": {
+      "friendship": "录完她把废稿折成纸飞机，写上纪念首录。",
+      "romance": "她隔着玻璃把掌心贴上来，等你也贴上去。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 105
+    },
+    {
+     "no": 18,
+     "title": "宿舍客厅地毯",
+     "scene": "宿舍客厅地毯·老电影夜",
+     "appearance": "黑长直松松散着，深蓝家居服套装，裤脚印着小熊图案",
+     "declared_chars": 112,
+     "text": "Minji把抱枕按人数摆好，爆米花分成等份，连遥控器都放在正中。电影放到好笑处，她倒回去重看，还认真记时间点：“这段以后哄人专用。”",
+     "modes": {
+      "friendship": "她把毯子分你一半，脚丫在毯下碰来碰去。",
+      "romance": "灯关了以后，她悄悄把头靠向你的肩。"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 102
+    },
+    {
+     "no": 19,
+     "title": "清晨菜市场",
+     "scene": "清晨菜市场·草莓上市",
+     "appearance": "黑长直扎成麻花辫，深蓝格纹衬衫配卡其裤，帆布袋挂在肩上",
+     "declared_chars": 119,
+     "text": "Minji的购物清单按摊位顺序排好，连讨价还价的预算都写了。她挑草莓时逐颗看蒂，最大一颗擦净递你：“先尝，甜度达标再批量采购。”蒸汽里她笑得很家常。",
+     "modes": {
+      "friendship": "她多买一盒，说要给你宿舍冰箱留库存。",
+      "romance": "她把第二颗草莓也喂给你，问甜不甜。"
+     },
+     "stage": null,
+     "text_chars": 74,
+     "total_chars": 109
+    },
+    {
+     "no": 20,
+     "title": "山顶观景台",
+     "scene": "山顶观景台·云海翻涌",
+     "appearance": "黑长直束成马尾，深蓝冲锋衣配登山裤，背包侧袋插着水壶",
+     "declared_chars": 111,
+     "text": "登顶前Minji核对了路线和下山时间，登顶后才肯张开手臂。风把外套吹得猎猎作响，她回头喊你：“喊出来吧，山顶不收音量费。”",
+     "modes": {
+      "friendship": "她把登顶照打印成小卡，背面写着姐妹远征成功。",
+      "romance": "她握住你的手一起喊，喊完耳朵先红了。"
+     },
+     "stage": null,
+     "text_chars": 61,
+     "total_chars": 101
+    },
+    {
+     "no": 21,
+     "title": "旧书店二楼",
+     "scene": "旧书店二楼·藤椅晒暖",
+     "appearance": "黑长直垂在肩头，深蓝针织长裙配薄外套，指尖沾着旧书的灰",
+     "declared_chars": 108,
+     "text": "木楼梯吱呀作响，Minji扶着栏杆先确认你跟上。她翻到写满批注的诗集，念之前先看页码：“前任读者很有想法，我们不能输。”",
+     "modes": {
+      "friendship": "她买下诗集，在扉页写你们的名字和日期。",
+      "romance": "她念到情诗那页停住，把书推给你接着读。"
+     },
+     "stage": null,
+     "text_chars": 60,
+     "total_chars": 98
+    },
+    {
+     "no": 22,
+     "title": "夜市灯串下",
+     "scene": "夜市灯串下·人潮正热",
+     "appearance": "黑长直半扎公主头，深蓝短上衣配白长裤，手里攥着零钱袋",
+     "declared_chars": 116,
+     "text": "夜市挤得走不动，Minji先约定走散集合点，才拉你往里钻。她举着两串糖葫芦护在胸前，像护送重要文件：“山楂大的归你，掉一颗算我失职。”",
+     "modes": {
+      "friendship": "她把你拉到灯串下拍照，说这是姐妹夜游存证。",
+      "romance": "人群推搡时她环住你肩膀，一路没放下。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 106
+    },
+    {
+     "no": 23,
+     "title": "舞蹈教室窗边",
+     "scene": "舞蹈教室窗边·夕阳拉长影子",
+     "appearance": "黑长直汗湿贴在颈侧，深蓝练功服配黑裤，毛巾搭在肩上",
+     "declared_chars": 109,
+     "text": "节拍器还在响，Minji坐在地板上把训练记录补完才喝水。她把水瓶先递你，瓶盖已经拧松：“今天你的转身进步了，我记在表里了。”",
+     "modes": {
+      "friendship": "她拉你做放松拉伸，数拍子像哄小孩。",
+      "romance": "她靠着窗边看你，累极了还说再陪你练一遍。"
+     },
+     "stage": null,
+     "text_chars": 62,
+     "total_chars": 99
+    },
+    {
+     "no": 24,
+     "title": "海岛民宿阳台",
+     "scene": "海岛民宿阳台·日出早餐",
+     "appearance": "黑长直被晨风吹乱，深蓝睡衣外搭针织衫，拖鞋上沾着细沙",
+     "declared_chars": 114,
+     "text": "Minji昨晚就查好日出时刻，闹钟比太阳早五分钟。她把煎蛋分成两份，果汁杯沿擦得干干净净：“假期也要有仪式感，这是队长条例。”",
+     "modes": {
+      "friendship": "她把日出照发进姐妹群，配文写查收今日份好运。",
+      "romance": "她把椅子挪近你，说日出以后都想这样看。"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 104
+    },
+    {
+     "no": 25,
+     "title": "秋日银杏大道",
+     "scene": "秋日银杏大道·落叶铺地",
+     "appearance": "黑长直垂顺发亮，深蓝风衣配格纹围巾，靴子踩过金黄叶片",
+     "declared_chars": 119,
+     "text": "Minji捡银杏叶时挑了又挑，完整的才配进记事本。她把叶片夹进你的笔记本，页码都替你记好：“秋天存档，冬天翻出来不许哭。”叶片在风里沙沙作响。",
+     "modes": {
+      "friendship": "她把另一片做成书签，写上姐妹秋游限定。",
+      "romance": "她替你拂掉肩上的落叶，手在肩头停了停。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 109
+    },
+    {
+     "no": 26,
+     "title": "手工陶艺坊",
+     "scene": "手工陶艺坊·转盘嗡鸣",
+     "appearance": "黑长直盘起，深蓝围裙沾着陶泥，袖口卷到手肘",
+     "declared_chars": 120,
+     "text": "Minji先问清烧制天数和取件方式，才坐上转盘。她扶正歪掉的杯口，陶泥沾满指缝：“杯子可以歪，底座必须稳，做人同理。”老师夸她手稳，她只点头。",
+     "modes": {
+      "friendship": "她在杯底刻了你们的缩写，说烧好一人一个。",
+      "romance": "她握住你的手一起扶泥，杯口慢慢正过来。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 110
+    },
+    {
+     "no": 27,
+     "title": "电台直播间",
+     "scene": "电台直播间·红灯亮起",
+     "appearance": "黑长直别在耳后，深蓝衬衫配黑西裤，耳机压住一侧头发",
+     "declared_chars": 114,
+     "text": "直播前Minji把来信按顺序排好，敏感问题提前标了记号。念到你的留言她停顿半秒，笑意没藏住：“这位听众的问题，我要认真回答。”",
+     "modes": {
+      "friendship": "下播后她把你的留言折好，夹进记事本最后一页。",
+      "romance": "她对着麦克风多说一句，今晚月亮很好看。"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 104
+    },
+    {
+     "no": 28,
+     "title": "冬日温泉小院",
+     "scene": "冬日温泉小院·热气漫竹篱",
+     "appearance": "黑长直挽成发髻，深蓝浴衣外搭厚外套，脸颊被热气蒸红",
+     "declared_chars": 110,
+     "text": "Minji先试水温，又把橘子汽水摆到伸手够得着的地方。她泡着脚剥橘子，橘络撕得干干净净：“吃橘子也要完整，这叫熊熊式体面。”",
+     "modes": {
+      "friendship": "她把剥好的橘子分你一半，自己吃酸的那瓣。",
+      "romance": "她把脚靠向你那边，水面泛起小小涟漪。"
+     },
+     "stage": null,
+     "text_chars": 62,
+     "total_chars": 100
+    },
+    {
+     "no": 29,
+     "title": "春日野餐草坪",
+     "scene": "春日野餐草坪·风筝升空",
+     "appearance": "黑长直扎高马尾，深蓝卫衣配白短裙，运动鞋沾着草屑",
+     "declared_chars": 116,
+     "text": "Minji的野餐清单列了防晒、湿巾和备用垃圾袋，一样不缺。风筝升空后她把线轴交你，自己退后看高度：“你掌舵，我负责喊加油，分工明确。”",
+     "modes": {
+      "friendship": "风筝落下时她追过草坡，笑着喊你快跟上。",
+      "romance": "她站在你身后扶住线轴，呼吸轻轻落在耳边。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 106
+    },
+    {
+     "no": 30,
+     "title": "后台化妆间",
+     "scene": "后台化妆间·镜前灯亮",
+     "appearance": "黑长直做成大波浪，深蓝舞台裙配银色耳饰，眼妆细闪发亮",
+     "declared_chars": 112,
+     "text": "上台前Minji逐项确认耳返、鞋带和走位标记，最后才坐到镜前。她闭眼让你贴亮片，睫毛轻轻颤：“贴歪了也别慌，我有备用方案。”",
+     "modes": {
+      "friendship": "她把多余的亮片贴你手背，说姐妹同台认证。",
+      "romance": "她睁眼时先看镜子里的你，笑意比亮片还亮。"
+     },
+     "stage": null,
+     "text_chars": 62,
+     "total_chars": 102
+    },
+    {
+     "no": 31,
+     "title": "江边骑行道",
+     "scene": "江边骑行道·货船缓行",
+     "appearance": "黑长直束在头盔下，深蓝骑行外套配运动裤，袖口反光条发亮",
+     "declared_chars": 118,
+     "text": "出发前Minji检查了两辆车的刹车和胎压，路线也提前看好。她骑在前面又放慢，等你并排才继续：“速度不重要，整队到达才重要。”江风把车铃吹得清脆。",
+     "modes": {
+      "friendship": "休息时她分你能量棒，包装纸都收进小袋。",
+      "romance": "她骑到你外侧挡风，说这样比较安心。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 108
+    },
+    {
+     "no": 32,
+     "title": "深夜宿舍阳台",
+     "scene": "深夜宿舍阳台·塔灯闪烁",
+     "appearance": "黑长直散在毯子外，深蓝睡衣配针织外搭，眼下有淡淡倦意",
+     "declared_chars": 112,
+     "text": "城市睡去，Minji裹着毯子把明天的安排在心里过了一遍。她声音放得很轻：“有件事我没写进记事本，怕写了就不敢说了。”",
+     "modes": {
+      "friendship": "她最终说的是谢谢你，谢谢你一直站在她这边。",
+      "romance": "她说完盯着塔灯，问你能不能也别把她写进计划外。"
+     },
+     "stage": null,
+     "text_chars": 58,
+     "total_chars": 102
+    },
+    {
+     "no": 33,
+     "title": "新歌发布会现场",
+     "scene": "新歌发布会现场·应援棒成海",
+     "appearance": "黑长直披散垂顺，深蓝定制舞台装配银链，耳返线藏在发间",
+     "declared_chars": 115,
+     "text": "闪光灯此起彼伏，Minji在台上先扫过全场站位，才找到你的位置。唱完最后一句她才移开视线，下台后她第一句问：“刚才没出错吧？”",
+     "modes": {
+      "friendship": "她把应援棒塞给你，说这是姐妹见证席的票根。",
+      "romance": "她在人群外找到你，低声说那句是唱给你听的。"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 105
+    },
+    {
+     "no": 34,
+     "title": "雨天车站站台",
+     "scene": "雨天车站站台·列车进站",
+     "appearance": "黑长直发尾微湿，深蓝雨衣外套配长裙，鞋面溅着雨点",
+     "declared_chars": 106,
+     "text": "雨棚滴水成线，Minji把伞往你那边倾，自己半边肩膀湿透。她还惦记确认车次和座位号：“上车先坐好，行李我来放。”",
+     "modes": {
+      "friendship": "她把干毛巾递你，自己甩甩头发说熊熊不怕雨。",
+      "romance": "她站在靠雨的一侧，牵着你走完整段站台。"
+     },
+     "stage": null,
+     "text_chars": 56,
+     "total_chars": 96
+    },
+    {
+     "no": 35,
+     "title": "纪念日天台餐厅",
+     "scene": "纪念日天台餐厅·小灯串亮起",
+     "appearance": "黑长直卷成柔顺波浪，深蓝缎面连衣裙配珍珠项链，手腕系着细链",
+     "declared_chars": 115,
+     "text": "Minji提前订了靠边的位置，菜单还是你们第一次点的那几样。她推来小盒子，里面是亲手编的手链：“纪念日也要验收，合格才送出。”",
+     "modes": {
+      "friendship": "她把手链戴你腕上，说这是姐妹年限的证明。",
+      "romance": "她扣好链扣没松手，问以后每个纪念日都在不在。"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 105
+    },
+    {
+     "no": 36,
+     "title": "跨年烟花广场",
+     "scene": "跨年烟花广场·倒计时开始",
+     "appearance": "黑长直藏在毛线帽下，深蓝大衣配红围巾，手套上别着小熊徽章",
+     "declared_chars": 117,
+     "text": "倒计时前Minji先确认回程路线和集合点，才肯抬头看烟花。最亮的那一秒她握住你的手，笑得眼睛弯弯：“新年计划第一条，继续当你的队长。”",
+     "modes": {
+      "friendship": "她把愿望写在小卡上，塞进你的大衣口袋。",
+      "romance": "零点钟声里她凑近说，第二条计划是只对你好。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 107
+    },
+    {
+     "no": 37,
+     "title": "清晨机场送别口",
+     "scene": "清晨机场送别口·广播遥远",
+     "appearance": "黑长直扎低马尾，深蓝旅行外套配牛仔裤，行李牌写得工工整整",
+     "declared_chars": 115,
+     "text": "Minji把登机牌和证件按顺序放好，又确认了一遍行李重量。她把备用充电线塞进你包里：“巡演路上不许失联，每天报平安，这是命令。”",
+     "modes": {
+      "friendship": "她抱了抱你，拍拍后背说姐妹在场才算完整。",
+      "romance": "安检口前她回头三次，最后跑回来又抱了一下。"
+     },
+     "stage": null,
+     "text_chars": 64,
+     "total_chars": 105
+    },
+    {
+     "no": 38,
+     "title": "回归舞台侧幕",
+     "scene": "回归舞台侧幕·倒数十秒",
+     "appearance": "黑长直高束马尾，深蓝打歌服配长靴，耳返里传来倒数声",
+     "declared_chars": 112,
+     "text": "候场区心跳声盖过音乐，Minji最后核对一遍走位和道具位置。她回头冲你比心，把紧张都变成笑容：“数到三我就上，你在台下数好。”",
+     "modes": {
+      "friendship": "她把幸运发圈套你手腕，说借你保管三分钟。",
+      "romance": "灯亮前她望向你的方向，嘴型说等我回来。"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 102
+    },
+    {
+     "no": 39,
+     "title": "粉丝见面会长桌",
+     "scene": "粉丝见面会长桌·签名进行中",
+     "appearance": "黑长直别着深蓝发夹，深蓝针织上衣配白裙，签名笔握得稳稳的",
+     "declared_chars": 112,
+     "text": "长桌前Minji签得认真，每本专辑都确认名字拼写。轮到你时她多写一行小字，还用手挡住不让旁人看：“这行是队长特批，只给你。”",
+     "modes": {
+      "friendship": "她在小字末尾画了熊头，说这是姐妹暗号。",
+      "romance": "她把专辑推回来时指尖碰到你，停了两秒才收。"
+     },
+     "stage": null,
+     "text_chars": 62,
+     "total_chars": 102
+    },
+    {
+     "no": 40,
+     "title": "兔子洞秘密花园",
+     "scene": "兔子洞秘密花园·绣球盛开",
+     "appearance": "黑长直垂在秋千绳边，深蓝碎花长裙配薄开衫，裙摆沾着花瓣",
+     "declared_chars": 114,
+     "text": "藤蔓拱门后藏着秋千和绣球花，Minji先检查绳索牢不牢，才让你坐下。她轻轻推你，记事本放在膝上：“最后一页我留白了，以后慢慢写。”",
+     "modes": {
+      "friendship": "她把留白页写上姐妹花园，约定每年都来。",
+      "romance": "她停住秋千俯身看你，问留白能不能写你们。"
+     },
+     "stage": null,
+     "text_chars": 65,
+     "total_chars": 104
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title": "个人线《Hanni 范玉欣》",
+   "type": "personal",
+   "member": "Hanni 范玉欣",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "花市清晨",
+     "scene": "花市清晨·刚开摊",
+     "appearance": "Hanni粉棕长发低马尾、星星发夹，粉白条纹针织开衫配牛仔短裙，怀里抱着洋桔梗",
+     "declared_chars": 117,
+     "text": "Hanni蹲在洋桔梗摊前打了个喷嚏，笑着：“Okay okay，这束！白得像奶油面包。”她把花塞进你怀里，顺手往你发间别了朵小雏菊。",
+     "modes": {
+      "friendship": "“走，闺蜜花环大赛，你负责丑，我负责救场！”",
+      "romance": "她歪头看你，忽然哼起情歌，唱错也不停。"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 107
+    },
+    {
+     "no": 2,
+     "title": "图书馆靠窗位",
+     "scene": "图书馆靠窗位·午后安静",
+     "appearance": "Hanni粉棕长发披肩、粉色蝴蝶结发圈，奶油粉卫衣配格纹长裙，趴在歌词本边",
+     "declared_chars": 120,
+     "text": "图书馆不能大声，Hanni把话写在便利贴上推过来：“这句好！”“像面包刚出炉！”“你念！”你刚念出声，她捂嘴笑到肩膀直抖，页角画着吐舌头的自己。",
+     "modes": {
+      "friendship": "最后一张写着：“以后歌词本，咱俩共用。”",
+      "romance": "最后一张只画颗心，她推来就趴下装睡。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 110
+    },
+    {
+     "no": 3,
+     "title": "游乐园旋转木马",
+     "scene": "游乐园旋转木马·彩灯初亮",
+     "appearance": "Hanni双麻花辫系粉丝带，粉黑条纹裙配白色短靴，坐在相邻木马上挥手",
+     "declared_chars": 118,
+     "text": "木马一升起来，Hanni就开始给每匹马起名字：“你这匹叫可颂！我这匹叫菠萝包！冲啊——”音乐盒一响她乱编词唱起来，还冲你做鬼脸。",
+     "modes": {
+      "friendship": "下来时她拽你去拍四格照，姿势一个比一个夸张。",
+      "romance": "她扶你下马，手没松：“下一圈，还坐我旁边。”"
+     },
+     "stage": null,
+     "text_chars": 64,
+     "total_chars": 108
+    },
+    {
+     "no": 4,
+     "title": "厨房烘焙台",
+     "scene": "厨房烘焙台·烤箱预热",
+     "appearance": "Hanni头发盘成丸子头，粉色格纹围裙罩着白T恤，鼻尖沾着面粉",
+     "declared_chars": 113,
+     "text": "Hanni把面团捏成歪兔耳，举着宣布：“新品！歪耳面包，限量一只，试吃员是你！”面粉扑簌簌掉，她还哼起烘焙歌。",
+     "modes": {
+      "friendship": "出炉后她掰开分你一半：“难看归难看，咱俩的招牌。”",
+      "romance": "她把热乎的那半吹凉才递你：“第一口，留给你。”"
+     },
+     "stage": null,
+     "text_chars": 55,
+     "total_chars": 103
+    },
+    {
+     "no": 5,
+     "title": "地铁末班车",
+     "scene": "地铁末班车·车厢空荡",
+     "appearance": "Hanni粉棕长发散着，浅粉连帽卫衣配黑色长裤，抱着帆布包靠扶手",
+     "declared_chars": 117,
+     "text": "Hanni靠扶手打盹，醒来发现你的外套在肩上，立刻坐直连发：“我没睡！我闭眼听歌！真的！”掏出压扁的红豆面包掰开分你。",
+     "modes": {
+      "friendship": "她把耳机塞你一只：“到站叫我，闺蜜闹钟上线。”",
+      "romance": "她裹紧外套小声说：“……那我再眯五分钟，你别走。”"
+     },
+     "stage": null,
+     "text_chars": 59,
+     "total_chars": 107
+    },
+    {
+     "no": 6,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边·水光刺眼",
+     "appearance": "Hanni高马尾扎粉色大肠发圈，粉白防晒衫配牛仔短裤，脚尖点着浅水区",
+     "declared_chars": 115,
+     "text": "Hanni把脚浸进水里，踢起水花配音：“哗啦！哗啦！夏日限定版Hanni！”她拿冰柠檬水贴你脸颊，笑得墨镜滑到鼻尖。",
+     "modes": {
+      "friendship": "“比赛憋气？输的请面包，三个！”她已经开始数数。",
+      "romance": "她忽然安静，看着倒影：“你看，咱俩挨得好近。”"
+     },
+     "stage": null,
+     "text_chars": 58,
+     "total_chars": 105
+    },
+    {
+     "no": 7,
+     "title": "美术馆长廊",
+     "scene": "美术馆长廊·脚步放轻",
+     "appearance": "Hanni粉棕长发别珍珠发夹，雾粉针织裙配小白鞋，站在海浪画前",
+     "declared_chars": 111,
+     "text": "Hanni学海浪画的弧度扭了扭，被你瞪才站好，压低声音：“这蓝，像我上次烤糊的蓝莓面包边边。”说完憋笑憋得脸都红了。",
+     "modes": {
+      "friendship": "她拉你在画前自拍，约定以后每幅名画都来打卡。",
+      "romance": "她凑近耳语：“以后看展，只想跟你慢慢逛。”"
+     },
+     "stage": null,
+     "text_chars": 58,
+     "total_chars": 101
+    },
+    {
+     "no": 8,
+     "title": "生日派对后台",
+     "scene": "生日派对后台·蜡烛未点",
+     "appearance": "Hanni卷发别粉色小皇冠发夹，粉色蓬蓬裙配银色玛丽珍鞋，指尖沾奶油",
+     "declared_chars": 109,
+     "text": "Hanni偷挖奶油抹在鼻尖装小丑：“Surprise！寿星先自黑！”她把第一块蛋糕推给你，草莓摆成歪笑脸。",
+     "modes": {
+      "friendship": "“愿望我许好了：明年还得你陪我吹蜡烛。”",
+      "romance": "她把草莓喂到你嘴边，眼睛亮亮的：“甜不甜？说实话。”"
+     },
+     "stage": null,
+     "text_chars": 53,
+     "total_chars": 99
+    },
+    {
+     "no": 9,
+     "title": "雪夜街口",
+     "scene": "雪夜街口·路灯落雪",
+     "appearance": "Hanni粉色毛线帽压住长发，粉白羽绒服配格纹围巾，围巾裹住半张脸",
+     "declared_chars": 107,
+     "text": "Hanni哈着白气，在雪地踩出面包形状的脚印：“看！雪地可颂，米其林三星！”她转圈接雪花，笑个不停。",
+     "modes": {
+      "friendship": "她把暖手宝塞你兜里：“一人一只手，公平！”",
+      "romance": "雪落在她睫毛上，她凑近让你看：“帮我吹掉，轻轻的。”"
+     },
+     "stage": null,
+     "text_chars": 50,
+     "total_chars": 97
+    },
+    {
+     "no": 10,
+     "title": "录音棚玻璃后",
+     "scene": "录音棚玻璃后·红笔圈满歌词",
+     "appearance": "Hanni粉棕长发扎半丸子头，粉色oversize卫衣配耳机，隔玻璃比手势",
+     "declared_chars": 117,
+     "text": "隔着玻璃唱到副歌，Hanni对你挤眉弄眼，举起歌词纸，背面画着大面包：“录完吃这个！你请！”她清清嗓子，唱得格外认真。",
+     "modes": {
+      "friendship": "休息时她冲出来勾你肩：“刚才那遍，是唱给闺蜜的。”",
+      "romance": "她摘下耳机小声说：“副歌那句，我看着你唱的。”"
+     },
+     "stage": null,
+     "text_chars": 59,
+     "total_chars": 107
+    },
+    {
+     "no": 11,
+     "title": "宿舍客厅地毯",
+     "scene": "宿舍客厅地毯·老电影放映",
+     "appearance": "Hanni头发松松挽起，粉色家居服配毛绒袜，盘腿坐在抱枕堆里",
+     "declared_chars": 111,
+     "text": "Hanni抱着爆米花，把最好笑的片段倒回去三遍，提前剧透：“来了来了！他要摔了！”她学主角唱插曲，跑调到你捂耳朵。",
+     "modes": {
+      "friendship": "她把抱枕分你一半：“今晚地毯就是咱俩的领地。”",
+      "romance": "电影到吻戏，她偷瞄你一眼，爆米花都忘了吃。"
+     },
+     "stage": null,
+     "text_chars": 57,
+     "total_chars": 101
+    },
+    {
+     "no": 12,
+     "title": "清晨菜市场",
+     "scene": "清晨菜市场·蒸汽升腾",
+     "appearance": "Hanni低马尾系粉格子发圈，粉白棒球外套配运动裤，拎着竹篮",
+     "declared_chars": 118,
+     "text": "Hanni蹲在草莓摊前，挑出最大一颗举过头顶：“冠军草莓！颁奖典礼开始！”摊主多塞两颗。她擦净递你嘴边，自己咬口热烧饼。",
+     "modes": {
+      "friendship": "她把竹篮塞你手里：“分工！你拎菜，我负责夸你。”",
+      "romance": "她咬着烧饼含糊说：“以后买菜，都想跟你一起来。”"
+     },
+     "stage": null,
+     "text_chars": 60,
+     "total_chars": 108
+    },
+    {
+     "no": 13,
+     "title": "山顶观景台",
+     "scene": "山顶观景台·云海翻涌",
+     "appearance": "Hanni粉棕长发被风吹乱，粉色冲锋衣配登山鞋，张开手臂迎风",
+     "declared_chars": 105,
+     "text": "Hanni对着云海山谷喊：“面包——我来啦——”回声传回，她笑得蹲下，又对着风唱起歌，词被吹散。",
+     "modes": {
+      "friendship": "她把登山杖递你：“下山你带路，闺蜜导航靠你了。”",
+      "romance": "她靠着栏杆看你：“这么高的地方，你在就不怕。”"
+     },
+     "stage": null,
+     "text_chars": 48,
+     "total_chars": 95
+    },
+    {
+     "no": 14,
+     "title": "旧书店二楼",
+     "scene": "旧书店二楼·藤椅晒暖",
+     "appearance": "Hanni侧编发垂在肩头，浅粉针织开衫配碎花长裙，抱着诗集",
+     "declared_chars": 112,
+     "text": "Hanni翻到写满批注的诗集，念两句改成唱的，还加了段rap：“yo，这页写得绝！”她趴在藤椅上笑，晒得眯起眼。",
+     "modes": {
+      "friendship": "她在扉页写下你俩名字：“这本，咱俩的传家宝。”",
+      "romance": "她把诗集推给你：“这页，我想读给你一个人听。”"
+     },
+     "stage": null,
+     "text_chars": 56,
+     "total_chars": 102
+    },
+    {
+     "no": 15,
+     "title": "夜市灯串下",
+     "scene": "夜市灯串下·人声鼎沸",
+     "appearance": "Hanni双丸子头系粉丝带，粉色短款上衣配牛仔裙，举着两串糖葫芦",
+     "declared_chars": 115,
+     "text": "Hanni举着糖葫芦挤出人群，大串先递你：“大串归你！小串归我！别感动！”她咬口糖壳眯起眼，哼着摊主放的歌扭起来。",
+     "modes": {
+      "friendship": "她拉你去套圈：“套中那个面包玩偶，咱俩一人一半。”",
+      "romance": "灯串下她忽然说：“人这么多，我一眼就找到你。”"
+     },
+     "stage": null,
+     "text_chars": 57,
+     "total_chars": 105
+    },
+    {
+     "no": 16,
+     "title": "舞蹈教室窗边",
+     "scene": "舞蹈教室窗边·夕阳拉长影子",
+     "appearance": "Hanni高马尾、粉色发带，粉白练习服配运动长裤，坐在地板上喘气",
+     "declared_chars": 114,
+     "text": "Hanni累得坐地板上，却先把水瓶递你：“教练Hanni宣布：休息五分钟，吃面包！”她掏出压扁吐司撕成两半，脚还打着拍子。",
+     "modes": {
+      "friendship": "“刚才那段你跳得比我好，朋友认证，盖章！”",
+      "romance": "夕阳里她靠过来：“累的时候，就想挨着你坐。”"
+     },
+     "stage": null,
+     "text_chars": 61,
+     "total_chars": 104
+    },
+    {
+     "no": 17,
+     "title": "海岛民宿阳台",
+     "scene": "海岛民宿阳台·海风掀帘",
+     "appearance": "Hanni粉棕长发披散、草编帽系粉带，粉色碎花连衣裙，趴在栏杆上",
+     "declared_chars": 106,
+     "text": "Hanni把煎蛋摆成笑脸，面包片当头发：“看！这是你，睡醒的样子！”她趴栏杆看渔船，对海面唱起歌，海鸥盘旋。",
+     "modes": {
+      "friendship": "她把日出照片发你：“壁纸换上，闺蜜同款。”",
+      "romance": "海风里她轻声说：“想跟你在这儿多住几天。”"
+     },
+     "stage": null,
+     "text_chars": 54,
+     "total_chars": 96
+    },
+    {
+     "no": 18,
+     "title": "秋日银杏大道",
+     "scene": "秋日银杏大道·落叶铺地",
+     "appearance": "Hanni粉棕长发别银杏叶发夹，粉色针织毛衣配咖色长裙，踩着落叶",
+     "declared_chars": 111,
+     "text": "Hanni踩着银杏叶沙沙响，故意踩出节奏：“哒、哒哒，这是秋天的鼓点！”她捡片完整银杏叶夹进你笔记本，画个小面包。",
+     "modes": {
+      "friendship": "“明年秋天还来，叶子我帮你留着。”她认真保证。",
+      "romance": "落叶落在你肩上，她伸手拂掉，动作放得很慢。"
+     },
+     "stage": null,
+     "text_chars": 57,
+     "total_chars": 101
+    },
+    {
+     "no": 19,
+     "title": "手工陶艺坊",
+     "scene": "手工陶艺坊·转盘嗡嗡",
+     "appearance": "Hanni头发扎成低丸子，粉色围裙沾着陶泥，袖口卷到手肘",
+     "declared_chars": 111,
+     "text": "Hanni的杯子越捏越歪，干脆捏出面包纹路：“歪杯配面包，绝配！”陶泥沾满她指缝，她举着手学招财猫，还哼起即兴小调。",
+     "modes": {
+      "friendship": "“烧好了一人一个，丑也得用，闺蜜款！”",
+      "romance": "她把你的手按在陶泥上：“一起捏，这个算咱俩的。”"
+     },
+     "stage": null,
+     "text_chars": 58,
+     "total_chars": 101
+    },
+    {
+     "no": 20,
+     "title": "电台直播间",
+     "scene": "电台直播间·红灯亮起",
+     "appearance": "Hanni粉棕长发别星星发夹，粉色衬衫配耳机，坐在麦克风前",
+     "declared_chars": 118,
+     "text": "Hanni念到你的留言，停顿一下，笑意藏不住：“这位听众说……让我少吃面包？不行！驳回！”她对麦克风清唱两句，导播直摆手。",
+     "modes": {
+      "friendship": "下播后她冲出来：“刚才那句，是说给闺蜜听的。”",
+      "romance": "她摘下耳机，耳尖发烫：“你的留言，我念了三遍。”"
+     },
+     "stage": null,
+     "text_chars": 61,
+     "total_chars": 108
+    },
+    {
+     "no": 21,
+     "title": "冬日温泉小院",
+     "scene": "冬日温泉小院·热气漫竹篱",
+     "appearance": "Hanni头发盘起插粉色发簪，粉白浴衣外搭针织披肩，泡着脚看星星",
+     "declared_chars": 120,
+     "text": "Hanni泡着脚晃来晃去，把剥好的橘子分你一半：“橘子汽水配温泉，冬天就该这么过！”她仰头看星星，唱起跑调摇篮曲，自己先笑场。",
+     "modes": {
+      "friendship": "她把橘子皮摆成笑脸：“闺蜜温泉日，记进日历！”",
+      "romance": "雾气里她轻声说：“冷的时候，就想跟你待一块儿。”"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 110
+    },
+    {
+     "no": 22,
+     "title": "春日野餐草坪",
+     "scene": "春日野餐草坪·风筝高飞",
+     "appearance": "Hanni双马尾系粉格子丝带，粉白格子裙配帆布鞋，追着风筝跑",
+     "declared_chars": 111,
+     "text": "Hanni追风筝跑过草坡，回头喊：“快跟上！风筝要去买面包了！”她发带都松了，躺草地上哼歌，云飘一朵报一朵。",
+     "modes": {
+      "friendship": "她把三明治塞你手里：“野餐大厨Hanni，闺蜜专供。”",
+      "romance": "她枕着手臂看你：“春天真好，你在更好。”"
+     },
+     "stage": null,
+     "text_chars": 54,
+     "total_chars": 101
+    },
+    {
+     "no": 23,
+     "title": "后台化妆间",
+     "scene": "后台化妆间·镜前灯亮",
+     "appearance": "Hanni粉棕卷发披肩，粉色舞台裙配亮片眼妆，闭眼坐在镜前",
+     "declared_chars": 115,
+     "text": "Hanni闭眼让你贴亮片，嘴还不停：“左边一点！右边一点！Okay，完美！”睫毛轻颤，她小声唱上台的歌打气，还偷吃面包。",
+     "modes": {
+      "friendship": "她睁眼冲镜子里的你比心：“闺蜜化妆师，出道吧！”",
+      "romance": "她握住你手腕：“别动，让我多看你一会儿。”"
+     },
+     "stage": null,
+     "text_chars": 60,
+     "total_chars": 105
+    },
+    {
+     "no": 24,
+     "title": "江边骑行道",
+     "scene": "江边骑行道·货船缓行",
+     "appearance": "Hanni高马尾甩在脑后，粉色骑行外套配白色头盔，骑在前面回头",
+     "declared_chars": 112,
+     "text": "Hanni骑在前面放慢速度，等你并排：“并排骑！不许超车！超车罚面包！”江风吹散她的话，她干脆唱歌，铃声打拍子。",
+     "modes": {
+      "friendship": "她伸手跟你击掌：“闺蜜骑行队，目标江边小吃摊！”",
+      "romance": "她放慢到与你同速：“这样骑，好像能骑很久。”"
+     },
+     "stage": null,
+     "text_chars": 56,
+     "total_chars": 102
+    },
+    {
+     "no": 25,
+     "title": "深夜宿舍阳台",
+     "scene": "深夜宿舍阳台·塔灯闪烁",
+     "appearance": "Hanni头发松松披着，粉色睡衣外裹毛毯，抱着热可可",
+     "declared_chars": 119,
+     "text": "只剩远处塔灯闪烁，Hanni裹毯子说心事，声音轻得怕惊动月亮，说一半忽然笑：“我太能说了？Okay，最后一个秘密：枕头下藏了面包。”",
+     "modes": {
+      "friendship": "她把毯子分你一半：“闺蜜夜话，不许睡着。”",
+      "romance": "她靠着栏杆看你：“深夜的话，只想说给你听。”"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 109
+    },
+    {
+     "no": 26,
+     "title": "新歌发布会现场",
+     "scene": "新歌发布会现场·应援棒成海",
+     "appearance": "Hanni粉棕长发大波浪，粉银亮片舞台裙，在台上寻找你的位置",
+     "declared_chars": 111,
+     "text": "应援棒汇成海，Hanni在台上找到你，唱完最后一句才移开视线，间奏还对你夸张wink，笑得差点忘词。",
+     "modes": {
+      "friendship": "下台后她第一句话：“看见没？那个wink，闺蜜专属。”",
+      "romance": "她握着话筒小声说：“最后一句，我是唱给你听的。”"
+     },
+     "stage": null,
+     "text_chars": 50,
+     "total_chars": 101
+    },
+    {
+     "no": 27,
+     "title": "雨天车站站台",
+     "scene": "雨天车站站台·雨棚滴水",
+     "appearance": "Hanni粉棕长发微湿，粉色风衣配透明雨伞，半边肩膀湿透",
+     "declared_chars": 115,
+     "text": "Hanni把伞往你那边倾，自己半边肩湿透，还嘴硬：“我这是时尚！湿肩造型！”列车进站起风，她护着面包袋像护宝贝。",
+     "modes": {
+      "friendship": "她把干毛巾塞给你：“先擦你，闺蜜优先，听话。”",
+      "romance": "伞下空间很小，她轻声说：“……再靠近一点，没关系。”"
+     },
+     "stage": null,
+     "text_chars": 56,
+     "total_chars": 105
+    },
+    {
+     "no": 28,
+     "title": "纪念日天台餐厅",
+     "scene": "纪念日天台餐厅·小灯串成河",
+     "appearance": "Hanni粉棕长发别珍珠发夹，粉色缎面连衣裙，推来小盒子",
+     "declared_chars": 117,
+     "text": "桌上是你们第一次点的菜，Hanni推来小盒子，里面是亲手编的兔子手链，耳朵一大一小：“编了三天！丑是丑了点，心意满分！”",
+     "modes": {
+      "friendship": "她举杯：“纪念日快乐，闺蜜也要过纪念日！”",
+      "romance": "她替你戴上手链，指尖有点抖：“……别摘下来，好吗？”"
+     },
+     "stage": null,
+     "text_chars": 60,
+     "total_chars": 107
+    },
+    {
+     "no": 29,
+     "title": "跨年烟花广场",
+     "scene": "跨年烟花广场·倒计时声浪",
+     "appearance": "Hanni粉色毛线帽配粉白围巾，羽绒服拉链拉到顶，仰头看烟花",
+     "declared_chars": 100,
+     "text": "烟花炸开金雨，Hanni在最亮一秒握住你的手，笑弯眼睛，喊完倒计时，又现编词唱新年歌。",
+     "modes": {
+      "friendship": "“新年愿望：面包管够，闺蜜管够！”她大声宣布。",
+      "romance": "烟花落下时她没松手：“新的一年，也陪我，好吗？”"
+     },
+     "stage": null,
+     "text_chars": 43,
+     "total_chars": 90
+    },
+    {
+     "no": 30,
+     "title": "清晨机场送别口",
+     "scene": "清晨机场送别口·广播遥远",
+     "appearance": "Hanni粉棕长发扎低马尾，粉色卫衣配行李箱，登机牌塞在口袋",
+     "declared_chars": 111,
+     "text": "Hanni把登机牌塞回口袋，短句连发：“下次巡演！你必须在场！前排！说好了！”她掏出面包塞给你，像护身符。",
+     "modes": {
+      "friendship": "她抱了抱你：“落地就发消息，闺蜜查岗，不许漏。”",
+      "romance": "她走了两步又回头：“……等我回来，第一个见你。”"
+     },
+     "stage": null,
+     "text_chars": 53,
+     "total_chars": 101
+    },
+    {
+     "no": 31,
+     "title": "回归舞台侧幕",
+     "scene": "回归舞台侧幕·耳返倒数",
+     "appearance": "Hanni粉棕长发编成拳击辫，粉黑舞台装配耳返，上台前回头",
+     "declared_chars": 114,
+     "text": "耳返里传来倒数，Hanni上台前回头比心，快速啃口面包压惊：“Okay！能量满格！看我炸场！”说完蹦跳着冲上台。",
+     "modes": {
+      "friendship": "下台后她扑过来：“刚才那个比心，闺蜜接收到了吗？”",
+      "romance": "她喘着气说：“上台前看你一眼，我就不紧张了。”"
+     },
+     "stage": null,
+     "text_chars": 56,
+     "total_chars": 104
+    },
+    {
+     "no": 32,
+     "title": "粉丝见面会长桌",
+     "scene": "粉丝见面会长桌·花束堆满桌角",
+     "appearance": "Hanni粉棕长发别粉色蝴蝶结，粉白针织套装，签名笔沙沙作响",
+     "declared_chars": 110,
+     "text": "Hanni在你的专辑内页多写一行小字，画个面包：“这行只给你看，别人没有！”她抬头冲你挤眼睛，工作人员在旁边憋笑。",
+     "modes": {
+      "friendship": "小字写着：“闺蜜特权，下次见面请你吃面包。”",
+      "romance": "小字写着：“今天的人群里，我只记住了你。”"
+     },
+     "stage": null,
+     "text_chars": 57,
+     "total_chars": 100
+    },
+    {
+     "no": 33,
+     "title": "兔子洞秘密花园",
+     "scene": "兔子洞秘密花园·绣球花开满",
+     "appearance": "Hanni粉棕长发别绣球花发夹，粉色碎花裙，坐在秋千上轻轻晃",
+     "declared_chars": 113,
+     "text": "Hanni坐在绣球花边的秋千上轻轻晃：“这里以后只带你来，秘密基地，密码是面包！”她晃着唱起歌，惊起一只蝴蝶。",
+     "modes": {
+      "friendship": "她把秋千让给你：“闺蜜轮流坐，我推你，抓稳！”",
+      "romance": "她停下秋千，认真看你：“秘密基地，只想跟你分享。”"
+     },
+     "stage": null,
+     "text_chars": 55,
+     "total_chars": 103
+    },
+    {
+     "no": 34,
+     "title": "清晨兔子洞咖啡馆",
+     "scene": "清晨兔子洞咖啡馆·蜂蜜色晨光",
+     "appearance": "Hanni粉棕长发低马尾，粉白条纹衬衫配牛仔裙，推开玻璃门",
+     "declared_chars": 113,
+     "text": "兔子拉花在奶泡上晃，Hanni推门进来，桌上是她提前写的手写座位卡：“专座！靠窗！面包马上到！”她晃着菜单。",
+     "modes": {
+      "friendship": "她把可颂推给你：“闺蜜早餐会，每周一次，不许缺席。”",
+      "romance": "她托腮看你喝咖啡：“这个位置，以后只留给你。”"
+     },
+     "stage": null,
+     "text_chars": 54,
+     "total_chars": 103
+    },
+    {
+     "no": 35,
+     "title": "雨后校园林荫道",
+     "scene": "雨后校园林荫道·梧桐叶反光",
+     "appearance": "Hanni粉棕长发扎高马尾，粉白校服外套配格纹裙，共撑透明伞",
+     "declared_chars": 111,
+     "text": "Hanni和你共撑透明伞，鞋尖避水洼总往一侧偏，干脆跳着走：“水洼障碍赛！踩中罚唱歌！”她先踩中了，乖乖唱了两句。",
+     "modes": {
+      "friendship": "她把伞柄塞你手里：“你撑伞，我负责搞笑，分工明确。”",
+      "romance": "伞下她轻声说：“雨停了也不想分开。”"
+     },
+     "stage": null,
+     "text_chars": 57,
+     "total_chars": 101
+    },
+    {
+     "no": 36,
+     "title": "练习室镜墙前",
+     "scene": "练习室镜墙前·鼓点循环",
+     "appearance": "Hanni粉棕长发扎丸子头，粉色练习T恤配运动裤，汗珠落在地板",
+     "declared_chars": 115,
+     "text": "音响循环鼓点，Hanni数拍纠正你的手势：“一、二、三、四——停！手再高一点，像举面包！”她示范一遍先笑场，镜里全是鬼脸。",
+     "modes": {
+      "friendship": "“跳对了请你喝奶茶，闺蜜教练说话算话。”",
+      "romance": "她扶正你的手臂，声音放轻：“……这样，就对了。”"
+     },
+     "stage": null,
+     "text_chars": 61,
+     "total_chars": 105
+    },
+    {
+     "no": 37,
+     "title": "旧唱片店角落",
+     "scene": "旧唱片店角落·暖黄吊灯",
+     "appearance": "Hanni粉棕长发披肩，雾粉毛衣配长裙，抽出一张蓝调唱片",
+     "declared_chars": 97,
+     "text": "Hanni抽出蓝调唱片，邀你戴另一只耳机，摇头晃脑小声跟唱，还加了段口技鼓点。",
+     "modes": {
+      "friendship": "她把唱片塞你怀里：“这张归你，闺蜜的品味认证。”",
+      "romance": "耳机线很短，她凑得很近：“这首歌，想跟你听完。”"
+     },
+     "stage": null,
+     "text_chars": 39,
+     "total_chars": 87
+    },
+    {
+     "no": 38,
+     "title": "海边防波堤",
+     "scene": "海边防波堤·晚霞橘子汽水色",
+     "appearance": "Hanni粉棕长发被海风吹乱，粉色防晒衫配短裙，坐在堤岸边晃脚",
+     "declared_chars": 116,
+     "text": "晚霞染红海面，Hanni坐堤岸晃脚，把贝壳排成小兔子：“兔子贝壳，限量版，送你！”海风吹乱她头发，她对海唱歌，浪声伴奏。",
+     "modes": {
+      "friendship": "她把贝壳装进你口袋：“闺蜜信物，丢了要赔面包。”",
+      "romance": "她望着晚霞轻声说：“以后看海，都想叫上你。”"
+     },
+     "stage": null,
+     "text_chars": 60,
+     "total_chars": 106
+    },
+    {
+     "no": 39,
+     "title": "深夜便利店",
+     "scene": "深夜便利店·冷白灯光",
+     "appearance": "Hanni粉棕长发松松扎起，粉色连帽卫衣配运动裤，坐在窗边高脚凳",
+     "declared_chars": 111,
+     "text": "热饮冒白气，Hanni挑两份饭团在窗边拆，拆坏一个，干脆捏成饭团面包：“新品诞生！深夜限定！”她举着热饮跟你碰杯。",
+     "modes": {
+      "friendship": "“深夜便利店，闺蜜的秘密食堂，记住了吗？”",
+      "romance": "她咬着饭团含糊说：“这么晚了，还好有你陪我。”"
+     },
+     "stage": null,
+     "text_chars": 57,
+     "total_chars": 101
+    },
+    {
+     "no": 40,
+     "title": "天台晾衣绳下",
+     "scene": "天台晾衣绳下·城市灯火初亮",
+     "appearance": "Hanni粉棕长发披散，浅粉衬衫配牛仔裤，靠着栏杆看晚霞",
+     "declared_chars": 100,
+     "text": "城市灯火刚亮，Hanni靠栏杆看晚霞，绕着耳机线，忽然唱起没唱完那句，转头冲你笑弯眼睛。",
+     "modes": {
+      "friendship": "她把耳机分你一只：“最后一首歌，闺蜜一起听完。”",
+      "romance": "晚风里她轻声说：“明天，也在这里见，好吗？”"
+     },
+     "stage": null,
+     "text_chars": 44,
+     "total_chars": 90
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title": "个人线《Danielle 牟智慧》",
+   "type": "personal",
+   "member": "Danielle 牟智慧",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "生日派对后台",
+     "scene": "生日派对后台·蜡烛未点",
+     "appearance": "黑色双丸子头系明黄丝带，黄白条纹针织裙，鼻尖沾着奶油",
+     "declared_chars": 120,
+     "text": "Danielle把一朵向日葵插在蛋糕旁，许愿时多许了一个，把最大块草莓蛋糕推给你：“一个给舞台，一个分你，像太阳分一半光。”她笑得双丸子直晃。",
+     "modes": {
+      "friendship": "她勾住你小指，约好每年陪彼此吹蜡烛。",
+      "romance": "她举着叉子停在你唇边，问第一口能不能喂你。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 110
+    },
+    {
+     "no": 2,
+     "title": "雪夜街口",
+     "scene": "雪夜街口·路灯初亮",
+     "appearance": "低双丸子头藏在奶黄毛线帽下，米白长羽绒配明黄围巾",
+     "declared_chars": 119,
+     "text": "雪落在Danielle睫毛上，她仰头哈出白气，指着路灯光晕说：“你看，雪花像云朵拆开的棉花糖，一片片落。”她踩出两排并排脚印，回头招手让你跟上。",
+     "modes": {
+      "friendship": "她把围巾绕你脖子一圈，笑称闺蜜同款雪人。",
+      "romance": "她牵住你袖口不松，说这条路想走完。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 109
+    },
+    {
+     "no": 3,
+     "title": "录音棚玻璃后",
+     "scene": "录音棚玻璃后·副歌录制",
+     "appearance": "高双丸子头，鹅黄卫衣配牛仔背带裤，耳机挂在颈间",
+     "declared_chars": 119,
+     "text": "隔着玻璃，Danielle唱到副歌忽然指向你，把歌词本翻到写满小太阳的那页。录音师喊停，她摘下耳机跑出来：“那句是唱给你的，像把晴天装进旋律里。”",
+     "modes": {
+      "friendship": "她把废稿折成纸飞机，写上“我的头号听众”。",
+      "romance": "她凑近问，那句告白听出来没有。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 109
+    },
+    {
+     "no": 4,
+     "title": "宿舍客厅地毯",
+     "scene": "宿舍客厅地毯·老电影夜",
+     "appearance": "松散双丸子头，明黄格纹睡衣，抱着向日葵抱枕",
+     "declared_chars": 115,
+     "text": "Danielle盘腿坐在地毯上，把爆米花按大小排成一朵花，专挑最蓬松的塞给你。电影放到雨天重逢，她抱紧抱枕感叹：“难过像乌云，晒一晒总会散的。”",
+     "modes": {
+      "friendship": "她靠在你肩上，约好下周还办电影夜。",
+      "romance": "她把抱枕挪开，悄悄挨得更近了些。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 105
+    },
+    {
+     "no": 5,
+     "title": "清晨菜市场",
+     "scene": "清晨菜市场·草莓摊前",
+     "appearance": "双丸子头系小雏菊发圈，柠檬黄短袖配白裙，挎着藤编篮",
+     "declared_chars": 119,
+     "text": "清晨的菜市场满是蒸汽，Danielle蹲在草莓筐前挑了半天，举起最红一颗对着太阳照：“它把阳光都存进去了，甜的肯定是这颗。”她擦净草莓，先递到你手里。",
+     "modes": {
+      "friendship": "她把藤篮分你提一半，说逛市场也要并肩。",
+      "romance": "她看着你咬下草莓，笑问甜不甜。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 109
+    },
+    {
+     "no": 6,
+     "title": "山顶观景台",
+     "scene": "山顶观景台·云海翻涌",
+     "appearance": "双丸子头被风吹散几缕，明黄冲锋衣配白色运动裤",
+     "declared_chars": 120,
+     "text": "云海铺到天边，Danielle张开手臂迎风，深吸一口气喊出你的名字，声音被风送得很远。她回头眼睛发亮：“云朵在脚下散步，我们像站在天空的花园里。”",
+     "modes": {
+      "friendship": "她拉你拍下背影照，说这是登顶纪念章。",
+      "romance": "她握住你的手举高，说想和你一起够到云。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 110
+    },
+    {
+     "no": 7,
+     "title": "旧书店二楼",
+     "scene": "旧书店二楼·藤椅晒阳",
+     "appearance": "低双丸子头，奶黄开衫配碎花长裙，怀里抱着诗集",
+     "declared_chars": 114,
+     "text": "木楼梯吱呀作响，Danielle在藤椅边晒着太阳翻诗集，念到写云的那页停下来，在页边画了朵小向日葵：“这句像你，读着读着心里就亮了。”",
+     "modes": {
+      "friendship": "她把诗集借你带走，约定各自划一句交换。",
+      "romance": "她把画了花的那页折角，说只折给你看。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 104
+    },
+    {
+     "no": 8,
+     "title": "夜市灯串下",
+     "scene": "夜市灯串下·糖葫芦摊",
+     "appearance": "双丸子头系黄格发带，明黄针织背心配牛仔短裙",
+     "declared_chars": 114,
+     "text": "灯串下人声鼎沸，Danielle举着两串糖葫芦挤出来，山楂最大那串先给你。她咬下糖壳，含糊地说：“灯光像星星掉进人间，甜的要分你一半才完整。”",
+     "modes": {
+      "friendship": "她拉你去捞金鱼，誓要赢个大奖回来。",
+      "romance": "她擦掉你嘴角糖渣，指尖停了两秒。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 104
+    },
+    {
+     "no": 9,
+     "title": "舞蹈教室窗边",
+     "scene": "舞蹈教室窗边·夕阳收尾",
+     "appearance": "高双丸子头汗湿碎发，鹅黄短款卫衣配灰色练功裤",
+     "declared_chars": 115,
+     "text": "夕阳把影子拉得老长，Danielle练完最后一遍瘫坐在窗边，却先把水瓶递给你。她望着窗外晚霞喘气：“累的时候看云，它飘得多慢，我们也可以慢一点。”",
+     "modes": {
+      "friendship": "她靠着你肩膀数云，说休息也是训练。",
+      "romance": "她小声说，你在旁边就不觉得累。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 105
+    },
+    {
+     "no": 10,
+     "title": "海岛民宿阳台",
+     "scene": "海岛民宿阳台·日出早餐",
+     "appearance": "双丸子头系明黄头巾，白色吊带裙外搭黄格衬衫",
+     "declared_chars": 113,
+     "text": "海风掀动纱帘，Danielle趴在栏杆上看渔船，把煎蛋摆成太阳的形状推给你：“早餐也要有日出，吃完我们去海边散步，捡贝壳做项链。”",
+     "modes": {
+      "friendship": "她把日出照发你，说屏保要换成同款。",
+      "romance": "她托着腮看你吃完，问明天还能一起看日出吗。"
+     },
+     "stage": null,
+     "text_chars": 65,
+     "total_chars": 103
+    },
+    {
+     "no": 11,
+     "title": "秋日银杏大道",
+     "scene": "秋日银杏大道·落叶铺路",
+     "appearance": "双丸子头别银杏叶发夹，芥末黄风衣配米白长裙",
+     "declared_chars": 119,
+     "text": "金黄叶片铺满长椅，Danielle捡起最完整一片银杏叶，对着阳光转了转，夹进你的笔记本：“它像一把小扇子，把秋天的风都扇给你。”她踩着落叶沙沙往前走。",
+     "modes": {
+      "friendship": "她约你每年秋天都来这条路捡叶子。",
+      "romance": "她把另一片叶放进你掌心，说这是信物。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 109
+    },
+    {
+     "no": 12,
+     "title": "手工陶艺坊",
+     "scene": "手工陶艺坊·转盘转动",
+     "appearance": "双丸子头系防污黄头巾，明黄围裙沾着陶泥，袖口挽起",
+     "declared_chars": 119,
+     "text": "转盘嗡嗡响，Danielle扶着歪掉的杯口不肯重做，用指尖在杯身压出一圈小太阳纹：“歪一点才像云朵，没有两朵云长得一样。”陶泥沾满她指缝，她笑得很得意。",
+     "modes": {
+      "friendship": "她提议烧一对闺蜜杯，刻上彼此名字。",
+      "romance": "她把杯子转个面，太阳纹正对着你。"
+     },
+     "stage": null,
+     "text_chars": 76,
+     "total_chars": 109
+    },
+    {
+     "no": 13,
+     "title": "电台直播间",
+     "scene": "电台直播间·红灯亮起",
+     "appearance": "双丸子头系黄丝巾，明黄针织衫配白衬衫领，戴着监听耳机",
+     "declared_chars": 117,
+     "text": "红灯亮起，Danielle念到你的留言时停顿一下，对着麦克风笑出声：“这位听众像向日葵，总是朝着光，也把光分给别人。”导播在玻璃外冲她比手势。",
+     "modes": {
+      "friendship": "下播后她把留言卡珍藏进包里，说要裱起来。",
+      "romance": "她摘下耳机问，刚才那句听懂了吗。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 107
+    },
+    {
+     "no": 14,
+     "title": "冬日温泉小院",
+     "scene": "冬日温泉小院·热气漫篱",
+     "appearance": "双丸子头盘高，奶黄浴衣外搭明黄披肩，脸颊被热气蒸红",
+     "declared_chars": 118,
+     "text": "热气漫过竹篱，Danielle泡着脚剥橘子，橘皮在水面漂成小船。她把一半橘子递给你，仰头看星星：“冬天也有太阳味的东西，橘子算一个，你也算一个。”",
+     "modes": {
+      "friendship": "她约你下次带面膜来，边泡边聊到深夜。",
+      "romance": "她把脚尖轻轻碰了碰你的，笑着躲开。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 108
+    },
+    {
+     "no": 15,
+     "title": "春日野餐草坪",
+     "scene": "春日野餐草坪·风筝升空",
+     "appearance": "双丸子头系黄缎带，明黄碎花连衣裙，赤脚踩在草地上",
+     "declared_chars": 119,
+     "text": "格子餐布上摆满三明治，Danielle追着风筝跑过草坡，线轴塞进你手里：“你牵着它，我去追风，云朵会帮我们把风筝送高一点。”她喊你跟上，裙摆沾了草屑。",
+     "modes": {
+      "friendship": "她躺在餐布上，约你下周还来放风筝。",
+      "romance": "她握住你牵线的手，说一起放得更高。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 109
+    },
+    {
+     "no": 16,
+     "title": "后台化妆间",
+     "scene": "后台化妆间·镜前灯亮",
+     "appearance": "双丸子头已定型，明黄舞台裙配珍珠耳环，妆面清透",
+     "declared_chars": 118,
+     "text": "镜前灯一排亮起，Danielle闭眼让你帮忙贴眼下亮片，睫毛轻轻颤。她睁开眼对着镜子笑：“亮片像把星星摘下来了，上台前要先给你看，讨个好彩头。”",
+     "modes": {
+      "friendship": "她把多余亮片贴你手背，说闺蜜同款妆。",
+      "romance": "她望着镜中并排的你们，耳尖悄悄热了。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 108
+    },
+    {
+     "no": 17,
+     "title": "江边骑行道",
+     "scene": "江边骑行道·货船驶过",
+     "appearance": "双丸子头压在明黄骑行帽下，黄白拼色运动外套配短裤",
+     "declared_chars": 112,
+     "text": "自行车铃清脆，Danielle骑在前面又放慢速度，等你并排才继续蹬。她指着江面货船说：“它走得慢悠悠，像云朵在水里散步，我们也别赶路。”",
+     "modes": {
+      "friendship": "她提议骑到江尾去吃冰，输的人请客。",
+      "romance": "她伸手扶稳你的车把，笑说别怕有她。"
+     },
+     "stage": null,
+     "text_chars": 68,
+     "total_chars": 102
+    },
+    {
+     "no": 18,
+     "title": "深夜宿舍阳台",
+     "scene": "深夜宿舍阳台·塔灯闪烁",
+     "appearance": "松散双丸子头，鹅黄连帽睡衣，裹着向日葵图案毯子",
+     "declared_chars": 120,
+     "text": "城市睡去，只剩远处塔灯闪烁。Danielle裹着毯子说起想家，又自己笑起来：“想家像乌云飘过，明天太阳出来，我就又满格啦。”她把毯子分你一半。",
+     "modes": {
+      "friendship": "她靠着你数塔灯闪烁，约好难过时就来阳台。",
+      "romance": "她把头轻轻靠上你肩，说这样就不想家了。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 110
+    },
+    {
+     "no": 19,
+     "title": "新歌发布会现场",
+     "scene": "新歌发布会现场·应援成海",
+     "appearance": "双丸子头系明黄蝴蝶结，黄白舞台装配亮片短裙",
+     "declared_chars": 120,
+     "text": "闪光灯此起彼伏，Danielle在台上找到你的位置，唱完最后一句才移开视线。下台后她跑过来，裙摆带着风：“你举的向日葵灯牌，我一眼就看见了，像太阳。”",
+     "modes": {
+      "friendship": "她把舞台手环套你腕上，说这是专属应援。",
+      "romance": "她小声说，最后一句是看着你唱的。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 110
+    },
+    {
+     "no": 20,
+     "title": "雨天车站站台",
+     "scene": "雨天车站站台·列车进站",
+     "appearance": "双丸子头微湿，明黄雨衣配白雨靴，抱着透明伞",
+     "declared_chars": 115,
+     "text": "雨棚滴水成线，Danielle把伞往你那边倾斜，自己半边肩膀湿透还笑：“雨是云朵在洗澡，洗完明天就是大晴天啦。”列车进站带起一阵风，吹乱她的碎发。",
+     "modes": {
+      "friendship": "她把干毛巾塞给你，催你先擦头发。",
+      "romance": "她躲进你伞下，说这样就不淋雨了。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 105
+    },
+    {
+     "no": 21,
+     "title": "纪念日天台餐厅",
+     "scene": "纪念日天台餐厅·灯串星河",
+     "appearance": "双丸子头别小太阳发卡，明黄缎面连衣裙配细高跟",
+     "declared_chars": 117,
+     "text": "小灯串围成星河，桌上是你们第一次点的菜。Danielle推来小盒子，里面是亲手编的向日葵手链：“编了三个晚上，花瓣歪歪的，像真的花在晒太阳。”",
+     "modes": {
+      "friendship": "她把同款手链戴上，晃着手腕和你碰杯。",
+      "romance": "她替你系好手链，指尖在腕上多停一会。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 107
+    },
+    {
+     "no": 22,
+     "title": "跨年烟花广场",
+     "scene": "跨年烟花广场·倒计时响",
+     "appearance": "双丸子头系金黄发圈，明黄羽绒服配白色围巾手套",
+     "declared_chars": 114,
+     "text": "倒计时声浪涌来，烟花在头顶炸开金雨。Danielle仰头数着秒，最后一秒握住你的手举高：“新年第一束光要一起接，像向日葵一起朝太阳。”",
+     "modes": {
+      "friendship": "她拉你对烟花许愿，说愿望要说给彼此听。",
+      "romance": "她在烟花下看着你，说新年想离你更近。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 104
+    },
+    {
+     "no": 23,
+     "title": "清晨机场送别口",
+     "scene": "清晨机场送别口·广播遥远",
+     "appearance": "双丸子头扎得利落，明黄卫衣配牛仔裤，拖着小行李箱",
+     "declared_chars": 113,
+     "text": "广播声遥远，行李箱轮子滚过地砖。Danielle把登机牌塞回口袋，抱了抱你才松开：“巡演像云朵去旅行，飘再远也会飘回来，你要等我。”",
+     "modes": {
+      "friendship": "她把机场买的明信片塞给你，约好每天报平安。",
+      "romance": "她走出几步又回头，冲你比了个心。"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 103
+    },
+    {
+     "no": 24,
+     "title": "回归舞台侧幕",
+     "scene": "回归舞台侧幕·耳返倒数",
+     "appearance": "高双丸子头定型喷雾闪光，明黄打歌服配白色长靴",
+     "declared_chars": 116,
+     "text": "候场区心跳声盖过音乐，耳返里传来倒数。Danielle深吸一口气，回头冲你比心，把紧张笑成小太阳：“上台就像向日葵转身，朝着光就对了。”",
+     "modes": {
+      "friendship": "她把备用发圈套你腕上，说替她保管好运。",
+      "romance": "她上台前飞快握了下你的手，才跑向灯光。"
+     },
+     "stage": null,
+     "text_chars": 68,
+     "total_chars": 106
+    },
+    {
+     "no": 25,
+     "title": "粉丝见面会长桌",
+     "scene": "粉丝见面会长桌·花束堆角",
+     "appearance": "双丸子头系黄格发带，奶黄针织裙配珍珠发夹",
+     "declared_chars": 115,
+     "text": "签名笔沙沙作响，花束堆满桌角。Danielle在你的专辑内页多写一行，又画了朵小向日葵，压低声音：“这行只给你，别人问就说是我画着玩的。”",
+     "modes": {
+      "friendship": "她把粉丝送的花分你一束，说快乐要共享。",
+      "romance": "她合上专辑时眨眨眼，让你回家再看。"
+     },
+     "stage": null,
+     "text_chars": 69,
+     "total_chars": 105
+    },
+    {
+     "no": 26,
+     "title": "兔子洞秘密花园",
+     "scene": "秘密花园·绣球花开",
+     "appearance": "双丸子头沾花瓣，明黄碎花裙配草编帽，赤脚踩草地",
+     "declared_chars": 116,
+     "text": "藤蔓拱门后藏着秋千与一整片绣球花，Danielle坐在秋千上轻轻晃，脚尖点地：“这里像云朵落在地上的花园，以后只带你来散步。”花香混着青草气。",
+     "modes": {
+      "friendship": "她把秋千让给你，推得高高的笑出声。",
+      "romance": "她坐到你身旁，秋千晃得两个人都笑了。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 106
+    },
+    {
+     "no": 27,
+     "title": "清晨兔子洞咖啡馆",
+     "scene": "兔子洞咖啡馆·晨光洒窗",
+     "appearance": "双丸子头系明黄丝巾，鹅黄毛衣配白裙，端着拉花咖啡",
+     "declared_chars": 119,
+     "text": "落地窗洒进蜂蜜色晨光，兔子拉花在奶泡上晃。Danielle把靠窗座位留给你，座位卡上画着太阳：“晨光最好的位置要留给重要的人，像花留给太阳。”",
+     "modes": {
+      "friendship": "她把拉花那杯推给你，说闺蜜先喝第一口。",
+      "romance": "她托腮看你喝，问能不能每天一起吃早餐。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 109
+    },
+    {
+     "no": 28,
+     "title": "雨后校园林荫道",
+     "scene": "校园林荫道·雨后放晴",
+     "appearance": "双丸子头别黄发夹，明黄针织背心配白衬衫校服裙",
+     "declared_chars": 116,
+     "text": "湿润梧桐叶反着微光，水洼映出裙摆。Danielle收起透明伞，踩着水洼边缘走，忽然指天：“彩虹出来了！雨后总有好事，像难过之后总有晴天。”",
+     "modes": {
+      "friendship": "她拉你站在彩虹下自拍，说这是幸运合照。",
+      "romance": "她把伞柄递你一半，说晴天也想和你撑。"
+     },
+     "stage": null,
+     "text_chars": 69,
+     "total_chars": 106
+    },
+    {
+     "no": 29,
+     "title": "练习室镜墙前",
+     "scene": "练习室镜墙前·鼓点循环",
+     "appearance": "高双丸子头，明黄短袖练功服配黑色束脚裤，额角有汗",
+     "declared_chars": 120,
+     "text": "午后阳光切过百叶窗，音响循环着新编舞鼓点。Danielle数着节拍纠正你的手势，汗珠落在木地板上：“动作像向日葵伸懒腰，舒展开就对了，再来一遍。”",
+     "modes": {
+      "friendship": "她陪你加练到傍晚，说闺蜜就是互相托底。",
+      "romance": "她扶住你手腕调整角度，呼吸近得发烫。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 110
+    },
+    {
+     "no": 30,
+     "title": "旧唱片店角落",
+     "scene": "旧唱片店角落·吊灯暖黄",
+     "appearance": "双丸子头系黄头巾，芥末黄复古衬衫配牛仔裙",
+     "declared_chars": 120,
+     "text": "暖黄吊灯照着黑胶封套，Danielle抽出一张蓝调唱片，把另一只耳机递给你。旋律响起，她闭眼轻晃：“这首歌像傍晚的云，慢悠悠的，听着心里就软了。”",
+     "modes": {
+      "friendship": "她买下唱片送你，说以后一起听一百遍。",
+      "romance": "她靠在唱片架边，跟着旋律小声哼给你听。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 110
+    },
+    {
+     "no": 31,
+     "title": "海边防波堤",
+     "scene": "海边防波堤·晚霞橘红",
+     "appearance": "双丸子头被海风吹乱，明黄防晒衣配白色短裤，拖鞋沾沙",
+     "declared_chars": 115,
+     "text": "晚霞把海面染成橘子汽水色，Danielle坐在堤岸边晃着脚，把贝壳排成向日葵形状：“海浪一遍遍来，像云朵在天上散步，慢慢的，不着急。”",
+     "modes": {
+      "friendship": "她把最完整的贝壳给你，说这是大海的礼物。",
+      "romance": "她把贝壳花推到你面前，问能不能收下。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 105
+    },
+    {
+     "no": 32,
+     "title": "深夜便利店",
+     "scene": "深夜便利店·热饮冒气",
+     "appearance": "松散双丸子头，鹅黄连帽卫衣配格纹长裤，抱着热饮",
+     "declared_chars": 117,
+     "text": "冷白灯光与窗外霓虹交叠，Danielle挑了两份饭团，在窗边高脚凳上慢慢拆。她把热饮推给你：“深夜也要有太阳味，热乎乎的喝下去，烦恼就化啦。”",
+     "modes": {
+      "friendship": "她分你一半饭团，约好加班夜都来这家店。",
+      "romance": "她把热饮杯壁贴你手背，说先暖暖手。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 107
+    },
+    {
+     "no": 33,
+     "title": "天台晾衣绳下",
+     "scene": "天台晾衣绳下·晚霞初亮",
+     "appearance": "双丸子头系黄发圈，明黄T恤配白色家居裤，抱着衣篮",
+     "declared_chars": 118,
+     "text": "白衬衫在风里鼓起，远处城市灯火刚亮。Danielle靠着栏杆看晚霞，把耳机线在指尖绕了又松：“衣服晒过太阳的味道最好闻，像把晴天穿在身上。”",
+     "modes": {
+      "friendship": "她拉你一起收衣服，笑说这是生活气息。",
+      "romance": "她把晒暖的衬衫披你肩上，说像抱了抱太阳。"
+     },
+     "stage": null,
+     "text_chars": 70,
+     "total_chars": 108
+    },
+    {
+     "no": 34,
+     "title": "花市清晨",
+     "scene": "花市清晨·郁金香开",
+     "appearance": "双丸子头别小雏菊，明黄连衣裙配藤编包，怀抱花束",
+     "declared_chars": 116,
+     "text": "郁金香与小雏菊挤满摊位，空气里全是清甜香气。Danielle抱起一束向日葵，认真比较哪朵开得最好：“要挑最朝太阳的那朵，送给你，它和你一样亮。”",
+     "modes": {
+      "friendship": "她又挑一束小雏菊，说闺蜜花要成对。",
+      "romance": "她把向日葵递你怀里，笑得比花还亮。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 106
+    },
+    {
+     "no": 35,
+     "title": "图书馆靠窗位",
+     "scene": "图书馆靠窗位·光柱浮尘",
+     "appearance": "低双丸子头，奶黄开衫配格纹裙，铅笔别在耳后",
+     "declared_chars": 120,
+     "text": "阳光落在摊开的歌词本上，灰尘在光柱里浮动。Danielle用铅笔圈出一句歌词，推到你面前，页边画着小云朵：“这句写的时候想到你，像云飘过就想起晴天。”",
+     "modes": {
+      "friendship": "她把歌词本借你，说灵感要和闺蜜分享。",
+      "romance": "她压低声音问，这句能不能唱给你听。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 110
+    },
+    {
+     "no": 36,
+     "title": "游乐园旋转木马",
+     "scene": "游乐园旋转木马·彩灯亮起",
+     "appearance": "双丸子头系明黄蝴蝶结，黄白条纹裙配小皮鞋",
+     "declared_chars": 110,
+     "text": "彩灯一圈圈亮起，音乐盒旋律混着笑声。Danielle选了相邻两匹木马，升到最高处冲你挥手：“我们像云朵在转圈，晕乎乎的快乐最真实啦！”",
+     "modes": {
+      "friendship": "她拉你再坐一轮，说快乐要双倍。",
+      "romance": "木马降下来时她伸手扶你，笑说抓紧她。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 100
+    },
+    {
+     "no": 37,
+     "title": "厨房烘焙台",
+     "scene": "厨房烘焙台·黄油飘香",
+     "appearance": "双丸子头系黄头巾，明黄围裙沾面粉，袖口卷到手肘",
+     "declared_chars": 117,
+     "text": "面粉沾在围裙边，烤箱飘出黄油香。Danielle把面团捏成向日葵花瓣，失败了也笑得停不下来：“歪歪的花也是花，晒到太阳就会开，你尝尝这块。”",
+     "modes": {
+      "friendship": "她把第一块饼干掰半分你，说烘焙搭档认证。",
+      "romance": "她举着饼干喂到你嘴边，眼睛亮晶晶。"
+     },
+     "stage": null,
+     "text_chars": 70,
+     "total_chars": 107
+    },
+    {
+     "no": 38,
+     "title": "地铁末班车",
+     "scene": "地铁末班车·隧道灯掠",
+     "appearance": "双丸子头微乱，鹅黄大衣配白色围巾，抱着帆布包打盹",
+     "declared_chars": 115,
+     "text": "车厢空荡，窗外隧道灯一格格掠过。Danielle靠着扶手打盹，醒来发现外套披在自己肩上，揉着眼睛笑：“你像太阳，睡着了也能把人暖醒。”",
+     "modes": {
+      "friendship": "她把帆布包里的橘子分你，说末班车也要有夜宵。",
+      "romance": "她把头靠回你肩上，说到站再叫她。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 105
+    },
+    {
+     "no": 39,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边·水光跳跃",
+     "appearance": "双丸子头系防水黄发圈，明黄泳衣外搭白衬衫，脚尖点水",
+     "declared_chars": 115,
+     "text": "水面碎光跳跃，Danielle把脚浸进浅水区，踢起一串亮晶晶水花，笑声溅得比水还高：“夏天就是要晒太阳玩水，烦恼泡一泡就化啦，你也下来。”",
+     "modes": {
+      "friendship": "她拉你坐在池边吃冰棍，约好每周都来。",
+      "romance": "她捧起水花洒向你，又笑着躲到你身后。"
+     },
+     "stage": null,
+     "text_chars": 69,
+     "total_chars": 105
+    },
+    {
+     "no": 40,
+     "title": "美术馆长廊",
+     "scene": "美术馆长廊·蓝天巨画",
+     "appearance": "双丸子头别珍珠发夹，明黄针织长裙配白球鞋，背着帆布包",
+     "declared_chars": 120,
+     "text": "白墙与巨幅蓝天画作，脚步声被地毯吞没。Danielle停在向日葵画前，仰头看了很久：“画里的花永远朝着太阳，我们也要这样，朝着喜欢的生活走。”",
+     "modes": {
+      "friendship": "她买下同款明信片，说一人一张留作纪念。",
+      "romance": "她站在画前回头看你，说想和你一起朝光走。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 110
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title": "个人线《Haerin 姜海粼》",
+   "type": "personal",
+   "member": "Haerin 姜海粼",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "夜市灯串下",
+     "scene": "夜市灯串下·人潮边缘",
+     "appearance": "黑长直中分垂肩，薄荷绿针织开衫配白裙，猫系眼尾安静下垂",
+     "declared_chars": 119,
+     "text": "灯串晃着，Haerin在糖葫芦摊前站很久，挑中糖壳最亮的一串递给你，自己那串只咬一颗。她不催你说话，目光追着钻进纸箱的猫，忽然开口：“它刚才也在看你。”",
+     "modes": {
+      "friendship": "她把橘猫照片发你，备注第三个朋友。",
+      "romance": "她放慢半步，让灯影落在你们中间。"
+     },
+     "stage": null,
+     "text_chars": 76,
+     "total_chars": 109
+    },
+    {
+     "no": 2,
+     "title": "舞蹈教室窗边",
+     "scene": "舞蹈教室窗边·夕阳收尾",
+     "appearance": "低马尾束在颈侧，薄荷绿短袖练功服配灰色束脚裤，额前碎发微湿",
+     "declared_chars": 114,
+     "text": "节拍器还在响，Haerin坐在地板喘气，先把水瓶推到你脚边。她盯着窗玻璃上你们的倒影，好一会儿才说：“你刚才数拍子，嘴唇一直在动。”说得理所当然。",
+     "modes": {
+      "friendship": "她把练舞视频只发给你，请你挑错。",
+      "romance": "她挪近一点，肩膀靠上你的手臂。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 104
+    },
+    {
+     "no": 3,
+     "title": "海岛民宿阳台",
+     "scene": "海岛民宿阳台·清晨海风",
+     "appearance": "海风吹乱的黑长发披在肩后，薄荷绿条纹衬衫配米白短裤，光脚踩着木地板",
+     "declared_chars": 116,
+     "text": "纱帘被海风掀起，Haerin趴在栏杆上看渔船，煎蛋凉了也没动。她指着远处小黑点：“那只海鸥，绕了三圈还没走。”你什么都没看见，她只把果汁推向你。",
+     "modes": {
+      "friendship": "她约你明天五点起来，只为验证那只鸟。",
+      "romance": "她把下巴搁在手臂上，侧脸朝向你。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 106
+    },
+    {
+     "no": 4,
+     "title": "秋日银杏大道",
+     "scene": "秋日银杏大道·落叶正厚",
+     "appearance": "侧分长发别一枚薄荷绿发夹，奶油色风衣配格纹长裙，怀里抱着笔记本",
+     "declared_chars": 120,
+     "text": "银杏叶铺满长椅，Haerin蹲下来翻找，捡到一片完整的，夹进你的笔记本。她踩着落叶慢慢走，听见脆响才说：“你走路比叶子还安静。”说完先停下，等你跟上。",
+     "modes": {
+      "friendship": "她在叶柄旁写下日期，说这是秋天存档。",
+      "romance": "她把手插进口袋，空着的那只留给你。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 110
+    },
+    {
+     "no": 5,
+     "title": "手工陶艺坊",
+     "scene": "手工陶艺坊·转盘嗡鸣",
+     "appearance": "低双辫垂在胸前，薄荷绿围裙罩着白T恤，指缝沾着浅灰陶泥",
+     "declared_chars": 120,
+     "text": "转盘嗡嗡转，Haerin的杯口歪向一边，她看了半天，没有扶正，只在歪处刻了个小猫头。“这样就知道是我的。”她把陶泥推给你，指尖在你手背上留下一个灰印，也没擦。",
+     "modes": {
+      "friendship": "她决定两个杯子烧好后交换着用。",
+      "romance": "她说杯子要放在你桌上，天天见面。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 110
+    },
+    {
+     "no": 6,
+     "title": "电台直播间",
+     "scene": "电台直播间·红灯亮起",
+     "appearance": "黑长直别到耳后，薄荷绿针织衫配耳机，桌前摊着粉丝来信",
+     "declared_chars": 113,
+     "text": "红灯亮起，Haerin念到你的留言时停了两秒，导播在玻璃外比手势。她念完才补一句：“这条，我想多读一遍。”她低头把那张纸折好，放进自己口袋。",
+     "modes": {
+      "friendship": "下播后她把折好的留言拍照发你留念。",
+      "romance": "她问你，刚才那两秒有没有听出来。"
+     },
+     "stage": null,
+     "text_chars": 70,
+     "total_chars": 103
+    },
+    {
+     "no": 7,
+     "title": "冬日温泉小院",
+     "scene": "冬日温泉小院·热气漫篱",
+     "appearance": "长发束成低马尾，薄荷绿发带系在发尾，米白浴衣外搭针织披肩，脚泡在木桶里",
+     "declared_chars": 119,
+     "text": "热气漫过竹篱，Haerin泡着脚看星星，剥橘子慢得像在数瓣。她分你一半，忽然说：“你刚才叹气了。”你自己都没察觉，她却把橘子汽水也推了过来，什么都没再问。",
+     "modes": {
+      "friendship": "她陪你坐到水凉，谁也不提回去。",
+      "romance": "她把脚轻轻碰了碰你的脚背，又收回。"
+     },
+     "stage": null,
+     "text_chars": 77,
+     "total_chars": 109
+    },
+    {
+     "no": 8,
+     "title": "春日野餐草坪",
+     "scene": "春日野餐草坪·风筝升空",
+     "appearance": "半扎长发系薄荷绿丝带，浅绿碎花裙配白球鞋，裙摆沾了草屑",
+     "declared_chars": 119,
+     "text": "风筝线绷得笔直，Haerin没有追着跑，只仰头看着，线轴在她手里稳稳的。“它飞得比我想象中远。”她把线轴递给你，三明治还剩最后一块，她推到餐布中间，谁也不先拿。",
+     "modes": {
+      "friendship": "她提议把风筝线留一截，做成书签。",
+      "romance": "她躺下看云，头偏向你这边。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 109
+    },
+    {
+     "no": 9,
+     "title": "后台化妆间",
+     "scene": "后台化妆间·镜灯全亮",
+     "appearance": "舞台妆未卸，黑长直垂落，薄荷绿亮片上衣配黑短裙，睫毛上还沾着细闪",
+     "declared_chars": 119,
+     "text": "镜前灯一排亮着，Haerin闭眼让你贴眼下亮片，呼吸放得很轻。贴歪了，她睁眼看了看，没让重贴：“歪的比较像星星。”她转头看你，亮片在灯下闪了一下。",
+     "modes": {
+      "friendship": "她把多余的亮片贴在你手腕上，说是同款。",
+      "romance": "她没立刻起身，就那样近近地看着你。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 109
+    },
+    {
+     "no": 10,
+     "title": "江边骑行道",
+     "scene": "江边骑行道·货船缓行",
+     "appearance": "低马尾随骑行轻晃，薄荷绿防晒衣配白色骑行裤，车把挂着小猫挂件",
+     "declared_chars": 117,
+     "text": "江面货船缓缓驶过，Haerin骑在前面，听见你的车铃才放慢，等你并排。她不看你，只说：“你刚才落后，是在看船还是看我？”问完就加速，留你在原地想答案。",
+     "modes": {
+      "friendship": "她在终点买了两瓶水，先拧开你的那瓶。",
+      "romance": "她回头等你，车铃轻响了一声。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 107
+    },
+    {
+     "no": 11,
+     "title": "深夜宿舍阳台",
+     "scene": "深夜宿舍阳台·塔灯闪烁",
+     "appearance": "长发披散，薄荷绿睡衣外裹着灰色毯子，怀里抱着抱枕",
+     "declared_chars": 116,
+     "text": "只剩远处塔灯一闪一闪。Haerin裹着毯子，半天才说一句：“我其实不喜欢太安静。”你愣住，她又补：“但和你一起，可以。”说完她低头抠抱枕边角。",
+     "modes": {
+      "friendship": "她把毯子分你一半，约好以后失眠就来这儿。",
+      "romance": "她靠过来，毯子下的手找到你的。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 106
+    },
+    {
+     "no": 12,
+     "title": "新歌发布会现场",
+     "scene": "新歌发布会现场·应援成海",
+     "appearance": "黑长直配薄荷绿缎面发带，薄荷绿短款礼服裙，耳返还挂在颈边",
+     "declared_chars": 118,
+     "text": "闪光灯此起彼伏，Haerin在台上扫过人群，目光在你这里停住，唱完最后一句才移开。后台她只说了一句：“第三排靠走道，我看见了。”原来她连你的座位都记住了。",
+     "modes": {
+      "friendship": "她把舞台花束里的一支抽出来塞给你。",
+      "romance": "她问下次能不能坐得再近一点。"
+     },
+     "stage": null,
+     "text_chars": 77,
+     "total_chars": 108
+    },
+    {
+     "no": 13,
+     "title": "雨天车站站台",
+     "scene": "雨天车站站台·列车进站",
+     "appearance": "湿了发尾的长发贴在肩上，薄荷绿雨衣配长裙，伞沿滴着水",
+     "declared_chars": 118,
+     "text": "雨棚滴水成线，Haerin把伞往你那边倾，自己半边肩膀湿透，你提醒她，她只说：“我这边雨小。”列车进站带起风，她下意识抓住你的袖口，又慢慢松开。",
+     "modes": {
+      "friendship": "她把干毛巾塞进你包里，自己用袖子擦脸。",
+      "romance": "她说下次下雨，还想和你等同一班车。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 108
+    },
+    {
+     "no": 14,
+     "title": "纪念日天台餐厅",
+     "scene": "纪念日天台餐厅·小灯成河",
+     "appearance": "侧编发垂在一边，薄荷绿针织连衣裙配小猫项链，指尖沾着一点奶油",
+     "declared_chars": 117,
+     "text": "天台小灯一串串亮着，旧菜单摊在桌边。Haerin推来小盒子，里面是她编的薄荷绿手绳，编得不太整齐。“练了五次。”她说得很平静，手却一直没收回去，等你伸手。",
+     "modes": {
+      "friendship": "她也给自己留了一条，说是姐妹款。",
+      "romance": "她亲自替你系上，结打得很慢。"
+     },
+     "stage": null,
+     "text_chars": 77,
+     "total_chars": 107
+    },
+    {
+     "no": 15,
+     "title": "跨年烟花广场",
+     "scene": "跨年烟花广场·倒计时中",
+     "appearance": "长发被风吹起，薄荷绿羽绒服配白围巾，鼻尖冻得微红",
+     "declared_chars": 118,
+     "text": "倒计时声浪涌来，Haerin没有跟着喊，只仰头等烟花。最亮的那一秒她握住你的手，眼睛还看着天上：“刚才许的愿，和你有关。”说完就不肯再透露，手指却一直没松。",
+     "modes": {
+      "friendship": "她把新年第一张合照设成聊天背景。",
+      "romance": "她说愿望实现前，你不许走远。"
+     },
+     "stage": null,
+     "text_chars": 78,
+     "total_chars": 108
+    },
+    {
+     "no": 16,
+     "title": "清晨机场送别口",
+     "scene": "清晨机场送别口·广播遥远",
+     "appearance": "低马尾配棒球帽，薄荷绿卫衣配牛仔裤，行李箱上贴着猫咪贴纸",
+     "declared_chars": 120,
+     "text": "广播声遥远，Haerin拖着行李箱走得很慢，在安检口前停下。她从口袋掏出一张写了航班号的纸条：“落地我发消息，你别秒回，显得等很久。”说完自己先笑了一下。",
+     "modes": {
+      "friendship": "她约好带当地零食回来，清单让你列。",
+      "romance": "她走出几步又回头，确认你还在看。"
+     },
+     "stage": null,
+     "text_chars": 77,
+     "total_chars": 110
+    },
+    {
+     "no": 17,
+     "title": "回归舞台侧幕",
+     "scene": "回归舞台侧幕·耳返倒数",
+     "appearance": "高半扎长发，薄荷绿舞台装配银色腰链，耳返线垂在颈侧",
+     "declared_chars": 116,
+     "text": "侧幕后耳返里传来倒数。Haerin闭眼站了三秒，睁眼时先看你，伸手比了个小小的猫爪：“紧张的时候，我就想这个。”灯光亮起，她走出去，步子一下子稳了。",
+     "modes": {
+      "friendship": "下台她第一个找你，问刚才有没有出错。",
+      "romance": "她说那三秒里，想的是你的脸。"
+     },
+     "stage": null,
+     "text_chars": 74,
+     "total_chars": 106
+    },
+    {
+     "no": 18,
+     "title": "粉丝见面会长桌",
+     "scene": "粉丝见面会长桌·花束堆角",
+     "appearance": "黑长直别薄荷绿发夹，奶白针织衫配格纹裙，签名笔握得很稳",
+     "declared_chars": 113,
+     "text": "长桌堆着花束，笔尖划过纸面。轮到你时，Haerin在内页多写一行小字，用手挡住，只让你看。她抬头，声音压得很低：“别拍照，记在脑子里。”",
+     "modes": {
+      "friendship": "小字写着下次见面要检查你有没有好好吃饭。",
+      "romance": "小字只有一句：今天也找到你了。"
+     },
+     "stage": null,
+     "text_chars": 68,
+     "total_chars": 103
+    },
+    {
+     "no": 19,
+     "title": "兔子洞秘密花园",
+     "scene": "兔子洞秘密花园·绣球盛开",
+     "appearance": "长发垂落肩头，薄荷绿棉布裙配草编包，裙角沾着花瓣",
+     "declared_chars": 118,
+     "text": "藤蔓拱门后藏着秋千与绣球。Haerin坐在秋千上轻轻晃，脚尖点地，忽然说：“这里我只带你来过。”她说得像在陈述天气，你听懂了分量，秋千晃得更慢。",
+     "modes": {
+      "friendship": "她把花园位置存进你的地图，命名为秘密基地。",
+      "romance": "她拍拍身边的空位，让你坐近些。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 108
+    },
+    {
+     "no": 20,
+     "title": "清晨兔子洞咖啡馆",
+     "scene": "清晨兔子洞咖啡馆·晨光落地",
+     "appearance": "低双马尾，薄荷绿针织背心配白衬衫，桌边放着猫咪拉花拿铁",
+     "declared_chars": 118,
+     "text": "落地窗洒进晨光，Haerin推门进来，风铃响了一声。她在你对面坐下，看着拉花半天不喝：“猫的耳朵歪了，像你刚睡醒。”说完才小口抿掉，奶泡沾在唇边。",
+     "modes": {
+      "friendship": "她把这家店列进你们的周末清单第一位。",
+      "romance": "她把自己那杯推过来，让你尝第一口。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 108
+    },
+    {
+     "no": 21,
+     "title": "雨后校园林荫道",
+     "scene": "雨后校园林荫道·水洼映天",
+     "appearance": "长发束成低马尾，薄荷绿校服针织外套配百褶裙，鞋边沾着水珠",
+     "declared_chars": 119,
+     "text": "梧桐叶反着微光，水洼映出裙摆。Haerin和你共撑一把透明伞，鞋尖总往你这边偏。她忽然停下，指着水洼里的倒影：“你看，我们在一个框里。”雨已经停了，伞却没收。",
+     "modes": {
+      "friendship": "她把伞借你，说下次下雨你来撑。",
+      "romance": "她走得更慢，让这条路再长一点。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 109
+    },
+    {
+     "no": 22,
+     "title": "练习室镜墙前",
+     "scene": "练习室镜墙前·鼓点循环",
+     "appearance": "高马尾束起长发，薄荷绿短款上衣配黑色练功裤，汗珠落在锁骨边",
+     "declared_chars": 120,
+     "text": "百叶窗切过午后阳光，音响循环着鼓点。Haerin对着镜子纠正你的手势，指尖托住你的手腕，停两拍才松开。“刚才那个角度，对了。”她说得很准，像早看穿你会错在哪。",
+     "modes": {
+      "friendship": "她把分解动作录成视频，只发给你。",
+      "romance": "她说以后这个位置，只留给你站。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 110
+    },
+    {
+     "no": 23,
+     "title": "旧唱片店角落",
+     "scene": "旧唱片店角落·吊灯暖黄",
+     "appearance": "长发披肩，薄荷绿复古针织衫配棕色长裙，怀里抱着黑胶唱片",
+     "declared_chars": 117,
+     "text": "暖黄吊灯照着黑胶封套，Haerin抽出一张蓝调唱片，把另一只耳机递给你。她听歌时不说话，手指在膝盖上轻轻打拍，忽然说：“这一段，像下雨天躲在屋檐下。”",
+     "modes": {
+      "friendship": "她买下唱片，说以后去你家一起听。",
+      "romance": "耳机线不够长，她自然地靠得更近。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 107
+    },
+    {
+     "no": 24,
+     "title": "海边防波堤",
+     "scene": "海边防波堤·晚霞橘红",
+     "appearance": "海风扬起长发，薄荷绿防晒衬衫配白短裙，脚边排着贝壳",
+     "declared_chars": 119,
+     "text": "晚霞把海面染成橘子汽水色，Haerin坐在堤岸边晃着脚，把贝壳排成小猫形状，排到一半少只耳朵。她盯着缺口说：“留着吧，下次来补。”风把她的头发吹向你这边。",
+     "modes": {
+      "friendship": "她把最完整的那枚贝壳塞进你口袋。",
+      "romance": "她说下次补耳朵时，只能你陪她来。"
+     },
+     "stage": null,
+     "text_chars": 77,
+     "total_chars": 109
+    },
+    {
+     "no": 25,
+     "title": "深夜便利店",
+     "scene": "深夜便利店·冷白灯光",
+     "appearance": "长发松松披着，薄荷绿连帽卫衣配运动裤，手里捏着饭团包装",
+     "declared_chars": 120,
+     "text": "冷白灯光和窗外霓虹叠在一起，Haerin挑了两份饭团，在窗边高脚凳上慢慢拆。她拆得很仔细，忽然说：“你饿的时候，话会变少。”你这才发现，她连这个都观察到了。",
+     "modes": {
+      "friendship": "她把多买的布丁推给你，说是夜宵基金。",
+      "romance": "她把凳子往你这边挪了几厘米。"
+     },
+     "stage": null,
+     "text_chars": 78,
+     "total_chars": 110
+    },
+    {
+     "no": 26,
+     "title": "天台晾衣绳下",
+     "scene": "天台晾衣绳下·晚霞将熄",
+     "appearance": "低马尾，薄荷绿T恤配浅色长裤，耳机线绕在指尖",
+     "declared_chars": 119,
+     "text": "白衬衫在风里鼓起，城市灯火刚亮。Haerin靠着栏杆，耳机线在指尖绕了又松，半天才说：“今天练习，我错了三次。”她不看你，像把这句话说给晚霞听，却偏偏等你回应。",
+     "modes": {
+      "friendship": "你陪她把动作在天台重跳了一遍。",
+      "romance": "她说能说出口的，只有你这里。"
+     },
+     "stage": null,
+     "text_chars": 80,
+     "total_chars": 109
+    },
+    {
+     "no": 27,
+     "title": "花市清晨",
+     "scene": "花市清晨·清甜香气",
+     "appearance": "侧分长发别小花发夹，薄荷绿碎花裙配针织开衫，怀里抱着洋桔梗",
+     "declared_chars": 115,
+     "text": "郁金香和小雏菊挤满摊位，Haerin抱起一束白色洋桔梗，比较哪朵开得最好。她抽出一支没全开的递给你：“这个像你，慢慢来。”摊主笑了，她却一脸认真。",
+     "modes": {
+      "friendship": "她买了两束，一束放你家一束放宿舍。",
+      "romance": "她说花开那天，要第一个告诉她。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 105
+    },
+    {
+     "no": 28,
+     "title": "图书馆靠窗位",
+     "scene": "图书馆靠窗位·光柱浮尘",
+     "appearance": "长发垂在肩前，薄荷绿针织衫配米白长裙，铅笔夹在指间",
+     "declared_chars": 114,
+     "text": "窗边光柱斜落，歌词本摊在她手边。Haerin用铅笔圈出一句歌词，悄悄推到你面前，圈得很用力，纸都快破了。她低声说：“这句，我唱的时候会想你。”",
+     "modes": {
+      "friendship": "她把歌词本借你，扉页写了归还日期。",
+      "romance": "她在那句旁边，画了个小小的猫头。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 104
+    },
+    {
+     "no": 29,
+     "title": "游乐园旋转木马",
+     "scene": "游乐园旋转木马·彩灯成圈",
+     "appearance": "双低马尾系薄荷绿发圈，浅绿连衣裙配白袜小皮鞋，怀里抱着棉花糖",
+     "declared_chars": 120,
+     "text": "彩灯圈圈亮起，音乐混着笑声。Haerin选了相邻两匹木马，升到最高处时没有挥手，只转头确认你还在，棉花糖被风吹歪。“你没掉下去就好。”她说得一本正经。",
+     "modes": {
+      "friendship": "她把棉花糖分你一半，约定下次坐摩天轮。",
+      "romance": "木马落下时，她的手搭上你的扶手。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 110
+    },
+    {
+     "no": 30,
+     "title": "厨房烘焙台",
+     "scene": "厨房烘焙台·黄油香气",
+     "appearance": "长发束成低马尾，薄荷绿围裙配白衬衫，鼻尖沾了一点面粉",
+     "declared_chars": 120,
+     "text": "围裙沾着面粉，黄油香从烤箱缝里冒。Haerin把面团捏成猫耳朵，塌了一边，她盯着看了很久，忽然说：“它在睡觉。”失败被她说成设计，你笑出声，她也弯了眼睛。",
+     "modes": {
+      "friendship": "她把第一块饼干装袋，写上你的名字。",
+      "romance": "她喂你尝边角料，指尖停在你唇边。"
+     },
+     "stage": null,
+     "text_chars": 77,
+     "total_chars": 110
+    },
+    {
+     "no": 31,
+     "title": "地铁末班车",
+     "scene": "地铁末班车·隧道灯影",
+     "appearance": "长发披散，薄荷绿风衣配长裤，靠着扶手微微打盹",
+     "declared_chars": 118,
+     "text": "车厢空荡，隧道灯掠过。Haerin靠着扶手打盹，醒来发现你的外套披在肩上，她没道谢，只把外套拉紧一点，低声说：“你刚才一直没睡。”她闭着眼，也知道你在看她。",
+     "modes": {
+      "friendship": "她把外套叠好还你，口袋里塞了颗糖。",
+      "romance": "她把头偏过来，靠上你的肩。"
+     },
+     "stage": null,
+     "text_chars": 78,
+     "total_chars": 108
+    },
+    {
+     "no": 32,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边·碎光跳跃",
+     "appearance": "湿发贴在颈侧，薄荷绿防晒外套罩着泳装，脚尖点着水面",
+     "declared_chars": 120,
+     "text": "水面碎光跳跃，Haerin把脚浸进浅水区，踢起一串水花，冰镇柠檬水凝着水珠。她看着水里的倒影说：“夏天过得快，你别跑太远。”说完又踢了一下，水花溅到你脚边。",
+     "modes": {
+      "friendship": "她约你每周来一次，直到夏天结束。",
+      "romance": "她把柠檬水递你，吸管转向你这边。"
+     },
+     "stage": null,
+     "text_chars": 78,
+     "total_chars": 110
+    },
+    {
+     "no": 33,
+     "title": "美术馆长廊",
+     "scene": "美术馆长廊·脚步无声",
+     "appearance": "黑长直垂落，薄荷绿针织长裙配平底鞋，站在巨幅海浪画前",
+     "declared_chars": 120,
+     "text": "白墙与巨幅蓝天画作之间，脚步声被地毯吞没。Haerin停在一幅海浪画前，看了很久才说：“这颜色，像我们去海边那天。”你没提过，她却记得，你站在她旁边，忽然说不出话。",
+     "modes": {
+      "friendship": "她买了同款明信片，一人一张。",
+      "romance": "她说下次看展，还想走你右边。"
+     },
+     "stage": null,
+     "text_chars": 82,
+     "total_chars": 110
+    },
+    {
+     "no": 34,
+     "title": "生日派对后台",
+     "scene": "生日派对后台·蜡烛未点",
+     "appearance": "长发别薄荷绿蝴蝶结，奶油色连衣裙配针织披肩，奶油沾在指尖",
+     "declared_chars": 120,
+     "text": "气球彩带堆满沙发，蜡烛还没点。Haerin把第一块蛋糕推给你，奶油沾到指尖，她没擦，认真说：“愿望我许了两个，一个给你。”问她是什么，她摇头，只把叉子递过来。",
+     "modes": {
+      "friendship": "她把愿望写在纸条里，塞进你的包。",
+      "romance": "她说第二个愿望，要你陪她实现。"
+     },
+     "stage": null,
+     "text_chars": 79,
+     "total_chars": 110
+    },
+    {
+     "no": 35,
+     "title": "雪夜街口",
+     "scene": "雪夜街口·路灯旋雪",
+     "appearance": "长发藏进围巾，薄荷绿羽绒服配白围巾，手套上落着雪花",
+     "declared_chars": 116,
+     "text": "路灯下雪花慢慢旋落，Haerin哈出一团白气，在雪地上踩出并排的脚印，踩完回头检查，歪了一步就退回去重踩。“要整齐。”她说，像在完成什么重要的事。",
+     "modes": {
+      "friendship": "她拍下脚印照片，说这是冬天的证据。",
+      "romance": "她把手套摘下一只，塞进你的手里。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 106
+    },
+    {
+     "no": 36,
+     "title": "录音棚玻璃后",
+     "scene": "录音棚玻璃后·红笔圈词",
+     "appearance": "长发别到耳后戴着监听耳机，薄荷绿卫衣配牛仔裤，歌词纸握在手里",
+     "declared_chars": 112,
+     "text": "歌词纸被红笔圈满。Haerin隔着玻璃比了个OK，唱到副歌时看向你，尾音拖得比平时长。录音师喊停，她摘下耳机第一句是：“刚才那遍，是唱给你的。”",
+     "modes": {
+      "friendship": "她把未公开的小样只发给你听。",
+      "romance": "她问你听出来没有，哪句最不一样。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 102
+    },
+    {
+     "no": 37,
+     "title": "宿舍客厅地毯",
+     "scene": "宿舍客厅地毯·老电影夜",
+     "appearance": "长发松松披着，薄荷绿家居服配毛绒袜，怀里抱着爆米花碗",
+     "declared_chars": 116,
+     "text": "抱枕散了一地，投影亮着老电影。Haerin盘腿坐着分爆米花，把最好笑的片段倒回去重看，笑点还没到她先看你：“你上次笑出声了。”她记得比电影还清楚。",
+     "modes": {
+      "friendship": "她把电影清单排好，说要一部部看完。",
+      "romance": "她把抱枕挪开，空出你身边的位置。"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 106
+    },
+    {
+     "no": 38,
+     "title": "清晨菜市场",
+     "scene": "清晨菜市场·蒸汽升腾",
+     "appearance": "低马尾，薄荷绿针织衫配牛仔裙，手里提着布袋",
+     "declared_chars": 120,
+     "text": "摊位蒸汽升腾，草莓在竹筐里红得发亮。Haerin挑了最大一颗，擦干净递到你嘴边，动作自然得像做过很多次。她看着你咬下去，才说：“甜的给你，酸的我吃。”",
+     "modes": {
+      "friendship": "她把购物清单分你一半，说要一起做饭。",
+      "romance": "她把第二颗也留给你，自己只吃小的。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 110
+    },
+    {
+     "no": 39,
+     "title": "山顶观景台",
+     "scene": "山顶观景台·云海铺天",
+     "appearance": "长发被山风扬起，薄荷绿冲锋衣配运动裤，站在栏杆边",
+     "declared_chars": 118,
+     "text": "云海铺到天边，风把外套吹得猎猎作响。Haerin没有喊，只是站了很久，忽然说：“站这么高，话反而说不出口。”她转头看你，眼睛被风吹得微眯，却笑了一下。",
+     "modes": {
+      "friendship": "她把登山杖递你，说下山也要一起。",
+      "romance": "她伸手拉住你的袖口，怕风把你吹远。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 108
+    },
+    {
+     "no": 40,
+     "title": "旧书店二楼",
+     "scene": "旧书店二楼·藤椅暖阳",
+     "appearance": "长发垂在肩前，薄荷绿针织开衫配碎花长裙，膝上摊着诗集",
+     "declared_chars": 116,
+     "text": "窗边藤椅晒得暖烘烘。Haerin翻到一本写满批注的诗集，念给你听其中一页，念到一半停下：“这句批注，像你写的。”阳光落在书页上，她把书往你那边偏了偏。",
+     "modes": {
+      "friendship": "她买下诗集，说轮流在页边留言。",
+      "romance": "她在那一页，夹了片薄荷叶做记号。"
+     },
+     "stage": null,
+     "text_chars": 75,
+     "total_chars": 106
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "title": "个人线《Hyein 李惠仁》",
+   "type": "personal",
+   "member": "Hyein 李惠仁",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "春日野餐草坪",
+     "scene": "春日野餐草坪·风筝升起",
+     "appearance": "Hyein低双马尾系淡紫发带，穿薰衣草色针织开衫配白裙和帆布鞋",
+     "declared_chars": 116,
+     "text": "风筝线在Hyein手里绷直，她倒退着指挥你收线，格子布上的饭团还没拆。她把淡紫丝巾系到你包带上，认真点评：“配色顺眼多了，别总把我当小孩哄。”",
+     "modes": {
+      "friendship": "她把你拍歪的合照设成聊天背景。",
+      "romance": "她在你身旁坐下：“每个春天，都先约你。”"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 106
+    },
+    {
+     "no": 2,
+     "title": "后台化妆间",
+     "scene": "后台化妆间·镜前补妆",
+     "appearance": "Hyein红棕长发别紫色蝴蝶夹，穿深紫亮片短外套配黑裙",
+     "declared_chars": 112,
+     "text": "镜前灯亮得刺眼，Hyein闭眼等你贴眼角亮片，还不忘提醒左右要对称。她睁眼检查半秒，立刻把歪掉的耳饰扶正：“审美这门课，我可以当你老师。”",
+     "modes": {
+      "friendship": "她在你的化妆包上贴了同款星星贴纸。",
+      "romance": "“上台前看见你，我心里就稳了。”"
+     },
+     "stage": null,
+     "text_chars": 69,
+     "total_chars": 102
+    },
+    {
+     "no": 3,
+     "title": "江边骑行道",
+     "scene": "江边骑行道·并排慢骑",
+     "appearance": "Hyein高马尾束紫色发圈，穿葡萄紫防风外套配灰色骑行裤",
+     "declared_chars": 109,
+     "text": "Hyein先冲到桥影下，又捏闸等你，车铃敲出两短一长。她嫌你的歌单太吵，边骑边给你排了三首适合江风的歌：“顺序也有讲究，听我的。”",
+     "modes": {
+      "friendship": "她把备用头盔贴纸分你一半，凑成一对。",
+      "romance": "她放慢速度，只想和你多骑一段路。"
+     },
+     "stage": null,
+     "text_chars": 65,
+     "total_chars": 99
+    },
+    {
+     "no": 4,
+     "title": "深夜宿舍阳台",
+     "scene": "深夜宿舍阳台·裹毯谈心",
+     "appearance": "Hyein长发松松披着，穿浅紫睡衣外搭奶白毛毯，素颜清爽",
+     "declared_chars": 117,
+     "text": "远处塔灯一闪一闪，Hyein裹着毯子问你最近累不累，语气不像忙内倒像同龄朋友。她把热可可分你一半，听完烦恼才说：“先睡一觉，明天我陪你拆问题。”",
+     "modes": {
+      "friendship": "她把阳台小夜灯留给你，说想聊随时来。",
+      "romance": "她轻声道：“和你待着不用装懂事。”"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 107
+    },
+    {
+     "no": 5,
+     "title": "新歌发布会现场",
+     "scene": "新歌发布会现场·台上寻人",
+     "appearance": "Hyein波浪长发挑染紫色发尾，穿紫黑拼接舞台裙配短靴",
+     "declared_chars": 111,
+     "text": "闪光灯连成一片，Hyein唱到桥段时在人群里找到你，耳返差点滑落也被她稳稳按住。散场后她追问新歌编曲：“副歌的合成器是不是太满？你说真话。”",
+     "modes": {
+      "friendship": "她把签名海报卷好，塞进你包里。",
+      "romance": "“台上那一眼，是特意留给你的。”"
+     },
+     "stage": null,
+     "text_chars": 70,
+     "total_chars": 101
+    },
+    {
+     "no": 6,
+     "title": "雨天车站站台",
+     "scene": "雨天车站站台·等车避雨",
+     "appearance": "Hyein湿发尾扎低辫，穿雾紫雨衣外套配牛仔裤和雨靴",
+     "declared_chars": 115,
+     "text": "雨棚边缘滴水成线，Hyein把透明伞偏向你，自己左肩洇出一小片深色。她却先笑你的鞋带配色，蹲下帮你换成紫色备用带：“淋雨也要好看，这是原则。”",
+     "modes": {
+      "friendship": "她把车票夹进你的笔记本当书签。",
+      "romance": "列车进站时她叹气：“真希望它晚点来。”"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 105
+    },
+    {
+     "no": 7,
+     "title": "纪念日天台餐厅",
+     "scene": "纪念日天台餐厅·小灯串下",
+     "appearance": "Hyein半扎发别珍珠紫夹，穿丁香紫吊带裙外搭薄纱开衫",
+     "declared_chars": 106,
+     "text": "小灯串在头顶晃，桌上还是你们第一次点的意面。Hyein推来亲手编的紫绳手链，尺寸量得刚好：“我记性好吧，你的手腕围我早记住了。”",
+     "modes": {
+      "friendship": "她举杯庆祝你们认识的第几百天。",
+      "romance": "“往后的纪念日，也陪我一起过吧。”"
+     },
+     "stage": null,
+     "text_chars": 64,
+     "total_chars": 96
+    },
+    {
+     "no": 8,
+     "title": "跨年烟花广场",
+     "scene": "跨年烟花广场·倒计时",
+     "appearance": "Hyein长发编侧辫缀银紫发链，穿深紫羽绒服配格纹围巾",
+     "declared_chars": 118,
+     "text": "倒计时喊到三，Hyein举着手机却没拍烟花，先把镜头对准你的侧脸。她嫌广场音响太闷，哼起自己编的跨年旋律：“新一年歌单第一首，必须是我选的。”",
+     "modes": {
+      "friendship": "她把写满愿望的卡片折好交你保管。",
+      "romance": "烟花最亮时，她望着你：“想陪你一起长大。”"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 108
+    },
+    {
+     "no": 9,
+     "title": "清晨机场送别口",
+     "scene": "清晨机场送别口·临行叮嘱",
+     "appearance": "Hyein丸子头戴紫色棒球帽，穿薰衣草卫衣配宽松长裤",
+     "declared_chars": 114,
+     "text": "广播催着登机，Hyein拖着行李箱倒走两步，还在检查你的围巾有没有戴好。她把耳机盒塞给你，里面存了巡演城市的歌单：“想我的时候按顺序听，不许跳。”",
+     "modes": {
+      "friendship": "她约你落地视频，先看酒店窗外。",
+      "romance": "“回来那天，我想第一个见到你。”"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 104
+    },
+    {
+     "no": 10,
+     "title": "回归舞台侧幕",
+     "scene": "回归舞台侧幕·候场倒数",
+     "appearance": "Hyein高双马尾系紫丝带，穿电光紫短夹克配银色短裙",
+     "declared_chars": 114,
+     "text": "耳返里倒数声越来越近，Hyein在侧幕活动脚踝，紧张时反而话更密。她让你看她新改的 ending 姿势，角度精确到下巴：“这样拍出来最好看，信我。”",
+     "modes": {
+      "friendship": "她把幸运发夹别在你袖口上。",
+      "romance": "她上台前回头：“唱完我就来找你。”"
+     },
+     "stage": null,
+     "text_chars": 74,
+     "total_chars": 104
+    },
+    {
+     "no": 11,
+     "title": "粉丝见面会长桌",
+     "scene": "粉丝见面会长桌·签名中",
+     "appearance": "Hyein长直发别紫色发箍，穿浅紫衬衫裙配白色玛丽珍鞋",
+     "declared_chars": 111,
+     "text": "桌角花束挤成一团，签名笔不停。轮到你时，Hyein在专辑内页多写一行小字，还画了个挑眉的兔子：“这页不许给别人看，是朋友专属版。”",
+     "modes": {
+      "friendship": "她悄悄把桌上的糖果推到你手边。",
+      "romance": "她抬起头，眼睛弯起来：“今天等你好久啦。”"
+     },
+     "stage": null,
+     "text_chars": 65,
+     "total_chars": 101
+    },
+    {
+     "no": 12,
+     "title": "兔子洞秘密花园",
+     "scene": "兔子洞秘密花园·秋千旁",
+     "appearance": "Hyein卷发戴紫色花环，穿淡紫碎花裙配针织小披肩",
+     "declared_chars": 107,
+     "text": "藤蔓拱门后绣球开满，Hyein坐在秋千上轻轻晃，鞋尖点着落花。她给你讲花色搭配，紫的深浅要错开才不俗：“以后布置房间，先来问我。”",
+     "modes": {
+      "friendship": "她把花园位置存进你们的秘密地图。",
+      "romance": "“这片花开时，我只想带你来看。”"
+     },
+     "stage": null,
+     "text_chars": 65,
+     "total_chars": 97
+    },
+    {
+     "no": 13,
+     "title": "清晨兔子洞咖啡馆",
+     "scene": "清晨兔子洞咖啡馆·晨光靠窗",
+     "appearance": "Hyein低马尾系紫格发带，穿奶紫毛衣配米白长裙",
+     "declared_chars": 114,
+     "text": "风铃响起，靠窗桌上留着Hyein手写的座位卡，字迹工整得不像随手写的。她把兔子拉花推给你，先拍照再准你喝：“构图我调好了，你负责夸。”",
+     "modes": {
+      "friendship": "她把菜单上新品全圈出来约你逐个试。",
+      "romance": "她托着腮笑：“清晨见到你，一天都顺了。”"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 104
+    },
+    {
+     "no": 14,
+     "title": "雨后校园林荫道",
+     "scene": "雨后校园林荫道·水洼边",
+     "appearance": "Hyein长发别紫色小夹，穿紫白校服风针织衫配百褶裙",
+     "declared_chars": 113,
+     "text": "梧桐叶还滴着水，Hyein撑伞避开水洼，步子却总和你踩在同一拍。她指着倒影里的天空说这组蓝紫配色能做专辑封面：“灵感要记下来，借我手机。”",
+     "modes": {
+      "friendship": "她把湿透的纸巾换成干的递给你。",
+      "romance": "雨停后她收起伞：“再陪我慢慢走一段。”"
+     },
+     "stage": null,
+     "text_chars": 69,
+     "total_chars": 103
+    },
+    {
+     "no": 15,
+     "title": "练习室镜墙前",
+     "scene": "练习室镜墙前·纠正动作",
+     "appearance": "Hyein高马尾束深紫发带，穿紫色短T配黑色束脚裤",
+     "declared_chars": 116,
+     "text": "鼓点循环到第三遍，Hyein停在镜前纠正你的手腕角度，汗珠落在木地板上。她数拍子比节拍器还稳，末了挑眉：“我这个小老师，是不是比姐姐们严格？”",
+     "modes": {
+      "friendship": "她把练习视频剪好发你，标注了进步处。",
+      "romance": "“练到你会为止，我一点都不嫌慢。”"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 106
+    },
+    {
+     "no": 16,
+     "title": "旧唱片店角落",
+     "scene": "旧唱片店角落·试听黑胶",
+     "appearance": "Hyein长发戴紫色贝雷帽，穿葡萄紫针织衫配格纹长裙",
+     "declared_chars": 117,
+     "text": "暖黄吊灯下，Hyein抽出一张蓝调黑胶，先看封套设计再看曲目。她把一只试听耳机递给你，讲解贝斯线怎么托住人声：“听懂这一层，歌就立体了。”",
+     "modes": {
+      "friendship": "她把唱片列入你们的共同收藏清单。",
+      "romance": "耳机里副歌响起，她小声道：“好歌要一起听。”"
+     },
+     "stage": null,
+     "text_chars": 69,
+     "total_chars": 107
+    },
+    {
+     "no": 17,
+     "title": "海边防波堤",
+     "scene": "海边防波堤·晚霞时分",
+     "appearance": "Hyein海风吹乱的长发别紫夹，穿淡紫防晒衫配牛仔短裤",
+     "declared_chars": 113,
+     "text": "晚霞把海面染成橘紫色，Hyein坐在堤边晃脚，把贝壳按大小排成一排。她挑出最完整的一枚放你掌心，认真得像选珠宝：“这颗的纹路最特别，归你。”",
+     "modes": {
+      "friendship": "她在沙上写下你们的名字又笑着抹平。",
+      "romance": "海风掀起发梢，她往你这边挪了挪。"
+     },
+     "stage": null,
+     "text_chars": 70,
+     "total_chars": 103
+    },
+    {
+     "no": 18,
+     "title": "深夜便利店",
+     "scene": "深夜便利店·窗边夜宵",
+     "appearance": "Hyein松散丸子头，穿紫色连帽卫衣配灰色运动裤",
+     "declared_chars": 112,
+     "text": "冷白灯光照着货架，Hyein挑饭团先看配料表，再比较包装设计。她先把热牛奶塞进你手里，自己拆开金枪鱼口味：“熬夜可以，胃不能跟着受罪，听我的。”",
+     "modes": {
+      "friendship": "她把第二件半价的布丁留给你。",
+      "romance": "“深夜有你陪着，这里也不冷清。”"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 102
+    },
+    {
+     "no": 19,
+     "title": "天台晾衣绳下",
+     "scene": "天台晾衣绳下·黄昏闲聊",
+     "appearance": "Hyein长发被风吹起，穿浅紫衬衫配白色阔腿裤",
+     "declared_chars": 120,
+     "text": "白衬衫在风里鼓起，Hyein靠着栏杆看城市灯火一点点亮。她把耳机线绕在指尖，忽然问你长大想住什么样的房子，还先报了自己的答案：“要有大窗户，紫色窗帘。”",
+     "modes": {
+      "friendship": "她约你以后合租先抢靠窗的房间。",
+      "romance": "她望着灯：“以后的日子，想有你在场。”"
+     },
+     "stage": null,
+     "text_chars": 76,
+     "total_chars": 110
+    },
+    {
+     "no": 20,
+     "title": "花市清晨",
+     "scene": "花市清晨·挑花中",
+     "appearance": "Hyein编发缀小紫花，穿丁香紫连衣裙配编织凉鞋",
+     "declared_chars": 111,
+     "text": "郁金香和小雏菊挤满摊位，Hyein抱起一束洋桔梗，逐朵检查花瓣。她嫌你挑的配色太满，抽掉两枝才点头：“留白也是审美，别什么都往里塞。”",
+     "modes": {
+      "friendship": "她把多买的一小束插进你包侧袋。",
+      "romance": "她把花递近些：“送你，就是想看你笑。”"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 101
+    },
+    {
+     "no": 21,
+     "title": "图书馆靠窗位",
+     "scene": "图书馆靠窗位·读歌词本",
+     "appearance": "Hyein长直发别紫色细夹，穿雾紫开衫配米色长裙",
+     "declared_chars": 110,
+     "text": "阳光落在歌词本上，Hyein用铅笔圈出一句，悄悄推到你面前。她压低声音讲押韵的窍门，眼睛亮得像发现宝藏：“这一句我改了五遍，你评评。”",
+     "modes": {
+      "friendship": "她把借书卡夹在你们共读的那页。",
+      "romance": "铅笔停在纸边，她承认写歌时总想起你。"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 100
+    },
+    {
+     "no": 22,
+     "title": "游乐园旋转木马",
+     "scene": "游乐园旋转木马·彩灯亮起",
+     "appearance": "Hyein双马尾系紫色蝴蝶结，穿紫白蓬蓬裙配小皮鞋",
+     "declared_chars": 110,
+     "text": "彩灯一圈圈亮起，Hyein选了相邻两匹木马，升到最高处冲你挥手。她还不忘指挥拍照角度，手势比摄影师专业：“等灯转到我脸侧再按，快。”",
+     "modes": {
+      "friendship": "她把门票根贴进你们的游乐园手账。",
+      "romance": "木马转过彩灯，她朝你伸出手比了个心。"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 100
+    },
+    {
+     "no": 23,
+     "title": "厨房烘焙台",
+     "scene": "厨房烘焙台·揉面团",
+     "appearance": "Hyein头发盘起戴紫色发网，穿淡紫围裙配白T恤",
+     "declared_chars": 107,
+     "text": "面粉沾在围裙边，Hyein把面团捏成兔子耳朵，塌了一只也笑得停不下来。她尝了口奶油，立刻调整糖量：“甜度差一点，我的舌头不会骗人。”",
+     "modes": {
+      "friendship": "她把第一块饼干掰开，和你一人一半。",
+      "romance": "“下次下厨，还要和你一起。”"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 97
+    },
+    {
+     "no": 24,
+     "title": "地铁末班车",
+     "scene": "地铁末班车·空荡车厢",
+     "appearance": "Hyein长发垂肩，穿深紫大衣配灰色围巾和短靴",
+     "declared_chars": 112,
+     "text": "车厢空荡，隧道灯一格格掠过。Hyein靠着扶手打盹，醒来发现外套披在肩上，立刻把另一半搭回你身上：“公平点，冷要一起冷，暖也一起。”",
+     "modes": {
+      "friendship": "她把到站提醒设成你们的合唱片段。",
+      "romance": "她看着窗外倒退的灯：“有你，路就不远。”"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 102
+    },
+    {
+     "no": 25,
+     "title": "夏日泳池边",
+     "scene": "夏日泳池边·浅水区",
+     "appearance": "Hyein湿发扎高马尾，穿紫色防晒外套配白色沙滩裤",
+     "declared_chars": 112,
+     "text": "水面碎光跳跃，Hyein把脚浸进浅水区，踢起一串水花又赶紧道歉。她把冰镇柠檬水递给你，杯壁凝满水珠：“我调的比例，酸甜刚好，你鉴定。”",
+     "modes": {
+      "friendship": "她教你用泳圈摆出拍照最好看的姿势。",
+      "romance": "她踢起水花笑道：“夏天有你才好玩。”"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 102
+    },
+    {
+     "no": 26,
+     "title": "美术馆长廊",
+     "scene": "美术馆长廊·看海浪画",
+     "appearance": "Hyein低盘发别紫色簪，穿紫灰色长裙配平底鞋",
+     "declared_chars": 109,
+     "text": "白墙前巨幅海浪扑面，Hyein停住脚步，指尖悬在画框边描摹浪尖。她说这抹蓝紫像你们的夏天，还分析笔触方向：“画家把风都藏进颜色里了。”",
+     "modes": {
+      "friendship": "她在留言本上写下你们的缩写。",
+      "romance": "“看不懂也没关系，有你陪着就好看。”"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 99
+    },
+    {
+     "no": 27,
+     "title": "生日派对后台",
+     "scene": "生日派对后台·切蛋糕前",
+     "appearance": "Hyein卷发戴紫色生日发箍，穿亮紫礼服裙配银色凉鞋",
+     "declared_chars": 104,
+     "text": "气球堆满沙发，蛋糕蜡烛还没点。Hyein先检查你的礼物包装，夸配色过关才拆，拆开眼睛一下亮了：“你居然记得我提过一次的东西。”",
+     "modes": {
+      "friendship": "她把许愿的机会分你一半。",
+      "romance": "蜡烛点亮前，她许愿新一岁和你一起长大。"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 94
+    },
+    {
+     "no": 28,
+     "title": "雪夜街口",
+     "scene": "雪夜街口·路灯下",
+     "appearance": "Hyein长发藏进紫色毛线帽，穿葡萄紫长羽绒服配雪地靴",
+     "declared_chars": 115,
+     "text": "路灯下雪花慢慢旋落，Hyein哈出白气，在雪地上踩出并排的脚印。她把暖手宝塞给你，自己把手揣进口袋装酷：“忙内也是会照顾人的，别小看我。”",
+     "modes": {
+      "friendship": "她堆了个小雪兔，耳朵歪向你那边。",
+      "romance": "她踩着你的脚印走：“雪夜也要和你同路。”"
+     },
+     "stage": null,
+     "text_chars": 69,
+     "total_chars": 105
+    },
+    {
+     "no": 29,
+     "title": "录音棚玻璃后",
+     "scene": "录音棚玻璃后·录副歌",
+     "appearance": "Hyein长发戴监听耳机，穿紫色卫衣配黑色工装裤",
+     "declared_chars": 106,
+     "text": "监听音箱低鸣，歌词纸被红笔圈满。Hyein隔着玻璃比了个手势，唱到副歌时看向你，尾音收得干净利落。出来她先问：“转音那处，情绪够不够？”",
+     "modes": {
+      "friendship": "她把试听小样先发给你听。",
+      "romance": "“这首歌里，有一句是唱给你的。”"
+     },
+     "stage": null,
+     "text_chars": 68,
+     "total_chars": 96
+    },
+    {
+     "no": 30,
+     "title": "宿舍客厅地毯",
+     "scene": "宿舍客厅地毯·看老电影",
+     "appearance": "Hyein松散低马尾，穿浅紫家居服配毛绒袜",
+     "declared_chars": 112,
+     "text": "地毯上抱枕乱堆，幕布放着老电影。Hyein盘腿分爆米花，把最好笑的片段倒回去重看，还点评女主角的穿搭：“这套紫裙子放现在也时髦。”",
+     "modes": {
+      "friendship": "她把毯子分你一半，脚尖碰着脚尖。",
+      "romance": "她把爆米花推近你：“有你陪，电影不无聊。”"
+     },
+     "stage": null,
+     "text_chars": 65,
+     "total_chars": 102
+    },
+    {
+     "no": 31,
+     "title": "清晨菜市场",
+     "scene": "清晨菜市场·挑草莓",
+     "appearance": "Hyein编发戴紫色头巾，穿薰衣草色衬衫配牛仔背带裤",
+     "declared_chars": 108,
+     "text": "早市蒸汽白茫茫，竹筐草莓红透。Hyein挑了最大一颗，擦干净递给你，还和摊主讨价还价成功，得意地扬下巴：“生活技能，我也不输姐姐们。”",
+     "modes": {
+      "friendship": "她把购物清单撕一半给你分工。",
+      "romance": "“逛市场这种小事，我也想带上你。”"
+     },
+     "stage": null,
+     "text_chars": 67,
+     "total_chars": 98
+    },
+    {
+     "no": 32,
+     "title": "山顶观景台",
+     "scene": "山顶观景台·云海之上",
+     "appearance": "Hyein高马尾被风吹散，穿紫色冲锋衣配登山鞋",
+     "declared_chars": 109,
+     "text": "云海铺到天边，Hyein张开手臂迎风，外套猎猎作响。她回头问你要不要一起喊出来，还先清了清嗓子示范发声：“喊也要喊得好听，跟我学。”",
+     "modes": {
+      "friendship": "她在观景台合照里比了你们的专属手势。",
+      "romance": "风再大，她也紧紧攥着你的袖口。"
+     },
+     "stage": null,
+     "text_chars": 66,
+     "total_chars": 99
+    },
+    {
+     "no": 33,
+     "title": "旧书店二楼",
+     "scene": "旧书店二楼·藤椅边",
+     "appearance": "Hyein长发别紫色书签夹，穿雾紫针织长裙配乐福鞋",
+     "declared_chars": 117,
+     "text": "木楼梯吱呀作响，Hyein翻到一本写满批注的诗集，念给你听其中一页。她念到一半停下，问你更喜欢哪种意象，认真得像在开读书会：“不许敷衍，说真想法。”",
+     "modes": {
+      "friendship": "她把诗集买下，扉页写你们的名字。",
+      "romance": "她合上诗集：“好诗想先读给你听。”"
+     },
+     "stage": null,
+     "text_chars": 74,
+     "total_chars": 107
+    },
+    {
+     "no": 34,
+     "title": "夜市灯串下",
+     "scene": "夜市灯串下·人群中",
+     "appearance": "Hyein双辫系紫色丝带，穿紫格短外套配白裙",
+     "declared_chars": 109,
+     "text": "糖葫芦的糖壳反着光，Hyein举着两串挤出人群，先把山楂大的给你。她边吃边点评摊位招牌字体，说哪家设计最用心：“好吃和好看，我都要管。”",
+     "modes": {
+      "friendship": "她把夜市战利品装进你的帆布袋。",
+      "romance": "人群再挤，她的目光总能先找到你。"
+     },
+     "stage": null,
+     "text_chars": 68,
+     "total_chars": 99
+    },
+    {
+     "no": 35,
+     "title": "舞蹈教室窗边",
+     "scene": "舞蹈教室窗边·夕阳下",
+     "appearance": "Hyein汗湿的长发扎起，穿紫色练功服外搭灰色开衫",
+     "declared_chars": 112,
+     "text": "夕阳把影子拉长，节拍器还在轻轻响。Hyein累得坐在地板上，却把水瓶先递给你，顺手纠正你刚才的站姿：“重心放低，气质立刻不一样。”",
+     "modes": {
+      "friendship": "她把拉伸动作画成小图贴你水杯上。",
+      "romance": "她瘫坐在地板上笑：“看见你，我就回血了。”"
+     },
+     "stage": null,
+     "text_chars": 65,
+     "total_chars": 102
+    },
+    {
+     "no": 36,
+     "title": "海岛民宿阳台",
+     "scene": "海岛民宿阳台·看日出",
+     "appearance": "Hyein长发披散别贝壳紫夹，穿淡紫吊带裙外搭白衬衫",
+     "declared_chars": 105,
+     "text": "海风掀动纱帘，早餐盘里有煎蛋和果汁。Hyein趴在栏杆上看渔船，把日出照片调了色才满意：“原图太灰，我这版才是清晨该有的紫。”",
+     "modes": {
+      "friendship": "她把调好的照片发你，备注独家版。",
+      "romance": "“明天的日出，还和我一起看吗？”"
+     },
+     "stage": null,
+     "text_chars": 63,
+     "total_chars": 95
+    },
+    {
+     "no": 37,
+     "title": "秋日银杏大道",
+     "scene": "秋日银杏大道·落叶满地",
+     "appearance": "Hyein长卷发戴紫色贝雷帽，穿深紫风衣配格纹围巾",
+     "declared_chars": 113,
+     "text": "金黄叶片铺满长椅，Hyein捡起一片完整的银杏叶，夹进你的笔记本。她说金黄配紫色是秋天的高级撞色，还拿围巾比给你看：“穿搭课第二讲，记笔记。”",
+     "modes": {
+      "friendship": "她约你每年秋天都来捡一片叶子。",
+      "romance": "银杏叶落满肩，她陪你走完整条大道。"
+     },
+     "stage": null,
+     "text_chars": 71,
+     "total_chars": 103
+    },
+    {
+     "no": 38,
+     "title": "手工陶艺坊",
+     "scene": "手工陶艺坊·拉坯中",
+     "appearance": "Hyein头发盘起别紫色发簪，穿紫色围裙配棉麻长裙",
+     "declared_chars": 114,
+     "text": "转盘嗡嗡转动，陶泥沾满指缝。Hyein把歪掉的杯口扶正，又故意留一点弧度，说这叫手工感。她选了紫色釉料，还替你的杯子配了同色系：“一套的，摆在一起好看。”",
+     "modes": {
+      "friendship": "她在杯底刻了你们的缩写。",
+      "romance": "“杯子烧好那天，我们一起用。”"
+     },
+     "stage": null,
+     "text_chars": 77,
+     "total_chars": 104
+    },
+    {
+     "no": 39,
+     "title": "电台直播间",
+     "scene": "电台直播间·念来信",
+     "appearance": "Hyein长直发戴紫色耳机，穿丁香紫西装外套配白裙",
+     "declared_chars": 112,
+     "text": "红灯亮起，麦克风前堆着粉丝来信。Hyein念到你的留言时停顿一下，笑意藏不住，还即兴哼了两句你点的歌。她下播后追问：“我刚才的反应，够不够自然？”",
+     "modes": {
+      "friendship": "她把直播提词卡签名送给你。",
+      "romance": "“你的留言，我一眼就认出来了。”"
+     },
+     "stage": null,
+     "text_chars": 73,
+     "total_chars": 102
+    },
+    {
+     "no": 40,
+     "title": "冬日温泉小院",
+     "scene": "冬日温泉小院·热气漫竹篱",
+     "appearance": "Hyein长发盘成丸子别紫簪，穿紫色浴衣外搭厚披肩",
+     "declared_chars": 112,
+     "text": "热气漫过竹篱，Hyein坐在木桶边泡脚看星星，把剥好的橘子分你一半。她指着夜空讲星座，讲错了也不慌，笑着改口：“刚才那是考你的，你居然没发现。”",
+     "modes": {
+      "friendship": "她约你冬天结束前再来一次。",
+      "romance": "她仰头数星星，肩膀轻轻靠向你这边。"
+     },
+     "stage": null,
+     "text_chars": 72,
+     "total_chars": 102
+    }
+   ]
+  }
+ ]
+}

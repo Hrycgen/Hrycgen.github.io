@@ -1,0 +1,5208 @@
+{
+ "group": "BTS",
+ "female_group": false,
+ "dual_mode": false,
+ "source_file": "素材-BTS润色版.md",
+ "chapters": [
+  {
+   "index": 1,
+   "title": "共通线《紫色约定》",
+   "type": "common",
+   "member": null,
+   "retired": false,
+   "intro": "七个人，七种心动。你以工作人员身份走进他们的世界，从舞台侧幕到宿舍厨房，每一次相遇都让紫色的约定更清晰。共通线决定你最终走向谁的心。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇心动 · RM",
+     "scene": "清晨练习室 · 晨光",
+     "appearance": "金南俊，运动服微湿，额发贴在眉间；深蓝衬衫、银框眼镜",
+     "declared_chars": 103,
+     "text": "你把流程表落在镜子前，南俊练完一组动作才发现，蹲下来按页码排好，夹进一枚银杏叶书签。「植物不会催人开花，」他推了推眼镜，「你也不用赶在七点前把自己逼哭。先吃早餐，剩下的我们慢慢排。」晨光落在他湿透的袖口上。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 2,
+     "title": "初遇心动 · Jin",
+     "scene": "雨后街道 · 路灯水洼",
+     "appearance": "金硕珍，撑着透明伞，肩头沾了水珠；米白针织衫、围裙",
+     "declared_chars": 96,
+     "text": "硕珍把伞往你这边偏了大半，自己半边肩膀淋在雨里，还一本正经问：「知道雨伞为什么不爱上班吗？因为它一撑就想躺平。」你笑出声，他立刻得意起来，「笑了就好。走，我刚炖了海带汤，热的，先暖手再回家。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 3,
+     "title": "初遇心动 · SUGA",
+     "scene": "公司天台 · 晚风",
+     "appearance": "闵玧其，外套搭在肩上，侧脸被夕阳镀金；黑卫衣、耳机挂颈",
+     "declared_chars": 93,
+     "text": "玧其坐在栏杆边改demo，耳机只戴一边，听见你上楼也没抬头，只把另一只耳机递过来。「新写的，副歌还差一句。」旋律在晚风里散开，他敲了敲膝盖打拍子，「听完告诉我，哪里不对。说实话，别夸。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 4,
+     "title": "初遇心动 · j-hope",
+     "scene": "录音棚 · 暖黄灯",
+     "appearance": "郑号锡，戴着监听耳机，手指轻敲节拍；亮黄外套、棒球帽",
+     "declared_chars": 91,
+     "text": "号锡录完一段和声，摘下耳机就冲你比了个大拇指，笑声比音乐先到。「刚才那遍怎么样？我可是把快乐都唱进去了！」他把监听音量调小，凑近问你饿不饿，「等我补完最后一句，请你吃楼下那家年糕。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 5,
+     "title": "初遇心动 · Jimin",
+     "scene": "海边公路 · 咸风",
+     "appearance": "朴智旻，衬衫袖口卷起，笑得眼睛弯弯；浅粉衬衫、银耳钉",
+     "declared_chars": 94,
+     "text": "智旻沿着防波堤慢慢走，脚尖像踩在看不见的节拍上，忽然转了个圈，衬衫下摆被海风掀起。「现代舞就是这样，风推你，你就顺着它。」他伸手稳住你被吹乱的帽子，声音放得很轻，「别躲，跟着我走这段路。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 6,
+     "title": "初遇心动 · V",
+     "scene": "宿舍厨房 · 锅气",
+     "appearance": "金泰亨，系着围裙，鼻尖沾了一点面粉；棕色贝雷帽、复古大衣",
+     "declared_chars": 90,
+     "text": "泰亨对着锅里翻滚的汤发呆，忽然举起手机拍下蒸汽的形状。「你看，像不像一只小熊在跳舞？」他把第一勺汤吹凉递给你，爵士乐从音箱里慢慢淌出来，「尝尝。不好喝的话，就当它是一件抽象作品。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 7,
+     "title": "初遇心动 · Jung Kook",
+     "scene": "舞台侧幕 · 聚光灯",
+     "appearance": "田柾国，舞台装闪着细钻，耳返线垂在颈侧；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "柾国上台前还在原地小跳热身，纹身手臂随着动作起伏，看见你抱着水站在侧幕，直接伸手接过两箱。「这种重活喊我就行。」他拧开一瓶递回给你，眼睛亮得惊人，「等会儿看我跳完，别眨眼。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 8,
+     "title": "初遇心动 · RM",
+     "scene": "旧书店 · 午后光斑",
+     "appearance": "金南俊，捧着旧书，睫毛在光里轻轻颤；深蓝衬衫、银框眼镜",
+     "declared_chars": 90,
+     "text": "南俊从木架顶层抽下一本植物图鉴，翻到夹着干花的页面，低声念了两行诗又自己笑场。「抱歉，我一认真就容易讲课。」他把书转向你，指尖点着叶脉，「这片叶子像不像地图？我们都在找自己的路。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 9,
+     "title": "暧昧升温 · Jin",
+     "scene": "樱花小路 · 花瓣",
+     "appearance": "金硕珍，浅色风衣，伸手替你拂去花瓣；米白针织衫、围裙",
+     "declared_chars": 93,
+     "text": "花瓣落了你满头，硕珍一片片摘下来，嘴上还不闲着：「樱花为什么总往你头上落？因为你比较香——不对，是比较像蛋糕。」他说完自己先笑弯腰，又忽然认真，「下周我做草莓蛋糕，你来当第一个试吃员。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 10,
+     "title": "暧昧升温 · SUGA",
+     "scene": "深夜便利店 · 冷柜灯",
+     "appearance": "闵玧其，棒球帽压低，提着两杯热牛奶；黑卫衣、耳机挂颈",
+     "declared_chars": 96,
+     "text": "凌晨一点，玧其把热牛奶推到你面前，帽檐压得很低。「顺路。」他说。便利店离他工作室明明反方向。你拆开饭团，他默默把关东煮的萝卜夹给你，「吃完我送你。别拒绝，我已经出来了。」关东煮的热气糊了玻璃。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 11,
+     "title": "暧昧升温 · j-hope",
+     "scene": "摄影棚 · 柔光箱",
+     "appearance": "郑号锡，造型精致，目光直直望进镜头；亮黄外套、棒球帽",
+     "declared_chars": 88,
+     "text": "拍摄间隙号锡还在镜子前练手势舞，见你抱着服装清单发愁，立刻拉你站到柔光箱前。「来，肩膀放松，跟着我数拍子——一、二、三，笑！」快门响起，他凑过来看照片，「看吧，你比我还会摆。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 12,
+     "title": "暧昧升温 · Jimin",
+     "scene": "游乐园 · 摩天轮夜色",
+     "appearance": "朴智旻，抱着玩偶，笑得像个孩子；浅粉衬衫、银耳钉",
+     "declared_chars": 94,
+     "text": "摩天轮升到最高处，智旻抱着刚赢来的玩偶，忽然不说话了，只把玩偶的耳朵捏来捏去。「其实我有点怕高，」他小声承认，手指悄悄勾住你的袖口，「但和你一起，好像可以多坐一圈。」城里的灯在脚下连成河。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 13,
+     "title": "暧昧升温 · V",
+     "scene": "雪夜广场 · 圣诞树",
+     "appearance": "金泰亨，长大衣配围巾，呵气成白雾；棕色贝雷帽、复古大衣",
+     "declared_chars": 98,
+     "text": "泰亨在雪地里踩出一串脚印，又回头拍照，说要把今晚存进他的相册。「爵士乐配雪，刚刚好。」他摘下自己的围巾绕到你脖子上，贝雷帽上落满雪，「别还我，我想看你戴着它走完这条街。」圣诞树的灯在雪里一闪一闪。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 14,
+     "title": "暧昧升温 · Jung Kook",
+     "scene": "咖啡馆角落 · 爵士乐",
+     "appearance": "田柾国，毛衣袖口盖住手背，托腮看你；白T恤、纹身手臂",
+     "declared_chars": 95,
+     "text": "柾国把拿铁推过来，拉花是他刚跟店员学的，歪歪扭扭像只兔子。「第一次做，别嫌弃。」他托着腮直直看你，话说得干脆，「我最近总想找你。不是借口，就是想见。你呢？」爵士乐正放到副歌，他也没移开视线。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 15,
+     "title": "暧昧升温 · RM",
+     "scene": "山顶日出 · 云海",
+     "appearance": "金南俊，冲锋衣拉链拉到顶，眼里映着朝阳；深蓝衬衫、银框眼镜",
+     "declared_chars": 95,
+     "text": "爬到山顶时天刚亮，南俊把保温杯递给你，里面是他煮的红枣茶。「太阳每天都升起，可人不是每天都愿意早起看它。」他望着云海笑，「谢谢你陪我做这种傻事。下次换你选地方。」山风把他的冲锋衣吹得猎猎响。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 16,
+     "title": "暧昧升温 · Jin",
+     "scene": "排练后台 · 化妆镜灯",
+     "appearance": "金硕珍，卸了一半妆，疲惫里带着满足；米白针织衫、围裙",
+     "declared_chars": 88,
+     "text": "硕珍卸妆卸到一半，忽然对着镜子里的你讲冷笑话：「化妆镜为什么从不生气？因为它天天被人照，还得保持亮堂。」你没笑，他也不恼，递来一盒切好的水果，「吃点。笑点可以欠着，肚子不能。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 17,
+     "title": "告白恋爱 · SUGA",
+     "scene": "江边长椅 · 对岸霓虹",
+     "appearance": "闵玧其，把外套披在你肩上，自己只穿薄衫；黑卫衣、耳机挂颈",
+     "declared_chars": 97,
+     "text": "好感越过九十那晚，玧其在江边坐了很久，才把耳机摘下来。「我话不多，你知道。」他把外套披到你肩上，手指停了停，「但以后我的歌先给你听，我的假期先问你。这样行吗？」江水拍着岸，他等你点头才松了口气。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 18,
+     "title": "告白恋爱 · j-hope",
+     "scene": "音乐节草坪 · 晚霞",
+     "appearance": "郑号锡，T恤配墨镜，跟着音乐点头；亮黄外套、棒球帽",
+     "declared_chars": 90,
+     "text": "音乐节散场的人流里，号锡忽然停下脚步，把墨镜推到头顶，笑容收得干干净净。「我练过很多次开场白，全忘了。」他深吸一口气，「那就直说：做我女朋友吧，我想把每个舞台后的第一眼都留给你。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 19,
+     "title": "告白恋爱 · Jimin",
+     "scene": "家中客厅 · 老电影",
+     "appearance": "朴智旻，家居服松垮，抱着抱枕靠过来；浅粉衬衫、银耳钉",
+     "declared_chars": 96,
+     "text": "老电影放到男女主角跳舞那段，智旻抱着抱枕挪近了一点，又挪近一点。「他们跳得没你好，」他盯着屏幕，耳钉在台灯下闪了闪，「其实我想说的是……以后这种夜晚，能不能都算我一份？」投影的光在墙上轻轻晃。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 20,
+     "title": "告白恋爱 · V",
+     "scene": "婚礼花园 · 白玫瑰拱门",
+     "appearance": "金泰亨，黑色西装笔挺，胸花别得端正；棕色贝雷帽、复古大衣",
+     "declared_chars": 88,
+     "text": "替朋友拍婚礼花絮时，泰亨举着相机退到白玫瑰拱门下，镜头却一直对着你。「今天的新娘很美，」他放下相机，声音低下来，「但我满脑子想的是，站在拱门下的人要是你，我该说什么才不丢人。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 21,
+     "title": "告白恋爱 · Jung Kook",
+     "scene": "新家阳台 · 晚霞",
+     "appearance": "田柾国，挽起袖子浇花，戒指在光下闪；白T恤、纹身手臂",
+     "declared_chars": 102,
+     "text": "柾国新搬的阳台还堆着纸箱，他却先给你留了把藤椅，浇花的水壶也多买了一个。「以后你来，不用带东西。」他把钥匙放在你掌心，话直得不留弯，「门随时开。我的时间，也随时给你。」晚霞落在纸箱上，像给新家刷了层金边。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 22,
+     "title": "告白恋爱 · RM",
+     "scene": "婴儿房 · 小夜灯",
+     "appearance": "金南俊，轻手轻脚，声音放得极低；深蓝衬衫、银框眼镜",
+     "declared_chars": 91,
+     "text": "帮朋友照看宝宝那晚，南俊抱着奶瓶站在小夜灯下，紧张得像在拆炸弹。「生命这么小，却能把人变得很勇敢。」宝宝睡着后他轻声说，「我想和你一起，慢慢变成能守护什么的人。先从我们开始，好吗？」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 23,
+     "title": "告白恋爱 · Jin",
+     "scene": "家庭公园 · 风筝",
+     "appearance": "金硕珍，推着婴儿车，另一手牵着你；米白针织衫、围裙",
+     "declared_chars": 99,
+     "text": "替姐姐照看宝宝逛公园，硕珍一手推车一手牵你，还不忘讲笑话：「风筝为什么飞得高？因为它有人牵着，还敢做梦。」他忽然停下，笑意收了收，「我也想有人牵着。就是你，行不行？」宝宝在车里咿呀着，像在替他加油。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 24,
+     "title": "告白恋爱 · SUGA",
+     "scene": "多年后老街 · 旧招牌",
+     "appearance": "闵玧其，鬓角微霜，牵你的手依然很紧；黑卫衣、耳机挂颈",
+     "declared_chars": 86,
+     "text": "老街的唱片店还在，玧其站在橱窗前听完一整首老歌，才开口：「我想象过很多次老了的样子。」他牵起你的手，掌心有常年弹琴的茧，「鬓角白了也好，耳朵背了也好，旁边得是你。答应我。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 25,
+     "title": "热恋磨合 · j-hope",
+     "scene": "清晨练习室 · 晨光",
+     "appearance": "郑号锡，运动服微湿，额发贴在眉间；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "吵架后的第二天清晨，号锡照常出现在练习室，音响里放着你喜欢的歌，他跟着节奏一步步跳到你面前。「我昨天声音太大了，对不起。」他伸出手，笑得有点小心，「罚我教你跳这段，跳错一次请一顿饭。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 26,
+     "title": "热恋磨合 · Jimin",
+     "scene": "雨后街道 · 路灯水洼",
+     "appearance": "朴智旻，撑着透明伞，肩头沾了水珠；浅粉衬衫、银耳钉",
+     "declared_chars": 87,
+     "text": "雨停了智旻还举着伞，伞面全偏向你那边，他肩头湿了一片也不说。「你刚才在电话里哭了，我听出来了。」他把伞柄塞进你手里，自己钻到伞下贴近，「以后难受直接打给我，不许一个人淋雨。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 27,
+     "title": "热恋磨合 · V",
+     "scene": "公司天台 · 晚风",
+     "appearance": "金泰亨，外套搭在肩上，侧脸被夕阳镀金；棕色贝雷帽、复古大衣",
+     "declared_chars": 98,
+     "text": "因为行程取消约会，你们在天台冷战了十分钟。泰亨先开口，声音闷闷的：「我拍了一下午云，想发给你，又怕你还在生气。」他把相机递过来，照片最后一张是你的背影，「气消一点了吗？」晚风把他的外套吹得鼓起来。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 28,
+     "title": "热恋磨合 · Jung Kook",
+     "scene": "录音棚 · 暖黄灯",
+     "appearance": "田柾国，戴着监听耳机，手指轻敲节拍；白T恤、纹身手臂",
+     "declared_chars": 103,
+     "text": "巡演期间柾国每晚录完音都给你打视频，耳机还没摘，背景是空荡荡的录音棚。「今天唱高音破了，」他趴在桌上笑，又认真起来，「但一想到回去能见到你，我就又能唱了。等我，七天。」屏幕那头，他把手机架在谱架上舍不得挂。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 29,
+     "title": "热恋磨合 · RM",
+     "scene": "海边公路 · 咸风",
+     "appearance": "金南俊，衬衫袖口卷起，笑得眼睛弯弯；深蓝衬衫、银框眼镜",
+     "declared_chars": 86,
+     "text": "纪念日南俊租了辆自行车，载你在海边公路慢慢骑，车篮里是他挑的野花和一本诗集。「海不会因为浪大就离开岸，」他回头看你，袖口被风吹得鼓起，「我们吵架归吵架，不许说散。说好了。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 30,
+     "title": "热恋磨合 · Jin",
+     "scene": "宿舍厨房 · 锅气",
+     "appearance": "金硕珍，系着围裙，鼻尖沾了一点面粉；米白针织衫、围裙",
+     "declared_chars": 101,
+     "text": "异地那周硕珍每晚视频做饭，隔着屏幕教你揉面，面粉沾了满脸还讲冷笑话：「面团为什么听话？因为它被揉顺了。」笑完他把镜头转向多摆的那副碗筷，「你的位置一直留着，早点回来。」锅里的汤咕嘟着，隔着屏幕都冒热气。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 101,
+     "total_chars": 101
+    },
+    {
+     "no": 31,
+     "title": "热恋磨合 · SUGA",
+     "scene": "舞台侧幕 · 聚光灯",
+     "appearance": "闵玧其，舞台装闪着细钻，耳返线垂在颈侧；黑卫衣、耳机挂颈",
+     "declared_chars": 103,
+     "text": "演出前玧其在侧幕找到你，把一枚拨片塞进你手心，上面刻着你们纪念日的日期。「紧张的时候就握着它。」聚光灯亮起，他转身前低声补了一句，「台下那么多人，我只看你坐的那块。」耳返里倒数声响起，他最后捏了捏你的指尖。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 32,
+     "title": "热恋磨合 · j-hope",
+     "scene": "旧书店 · 午后光斑",
+     "appearance": "郑号锡，捧着旧书，睫毛在光里轻轻颤；亮黄外套、棒球帽",
+     "declared_chars": 100,
+     "text": "你感冒那周，号锡推掉聚会，抱着一摞旧漫画挤进书店角落陪你，保温杯里是他煮的姜茶。「舞蹈老师说休息也是训练，」他把毯子盖到你腿上，「今天你什么都不用做，我负责把你逗笑。」光斑落在书页上，时间慢得不像话。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 33,
+     "title": "求婚婚礼 · Jimin",
+     "scene": "樱花小路 · 花瓣",
+     "appearance": "朴智旻，浅色风衣，伸手替你拂去花瓣；浅粉衬衫、银耳钉",
+     "declared_chars": 100,
+     "text": "感情走到九十九，智旻在樱花小路停下，从口袋里摸出戒指盒，手抖得打不开。「我排练过单膝跪地，」他笑中带泪，干脆坐到长椅上与你平视，「可我更想这样看着你说：嫁给我，好吗？」花瓣落在戒指盒上，他也没顾上拂。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 34,
+     "title": "求婚婚礼 · V",
+     "scene": "深夜便利店 · 冷柜灯",
+     "appearance": "金泰亨，棒球帽压低，提着两杯热牛奶；棕色贝雷帽、复古大衣",
+     "declared_chars": 88,
+     "text": "婚礼散场后你们饿得溜进便利店，泰亨还穿着西装，蹲在冷柜前挑饭团。「这才是我们的婚宴第二场，」他把热牛奶贴到你手背上，爵士乐从店里音箱漏出来，「以后每个深夜，我都陪你吃这一顿。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 35,
+     "title": "求婚婚礼 · Jung Kook",
+     "scene": "摄影棚 · 柔光箱",
+     "appearance": "田柾国，造型精致，目光直直望进镜头；白T恤、纹身手臂",
+     "declared_chars": 86,
+     "text": "拍完最后一组照片，柾国忽然单膝跪下，摄影师全愣住了，只有他早有准备。「我什么都能学，唯独不想学着没有你。」他举起戒指，声音稳得不像话，「嫁给我。以后所有镜头，我都只看你。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 36,
+     "title": "求婚婚礼 · RM",
+     "scene": "游乐园 · 摩天轮夜色",
+     "appearance": "金南俊，抱着玩偶，笑得像个孩子；深蓝衬衫、银框眼镜",
+     "declared_chars": 100,
+     "text": "轿厢升到最高点，南俊把玩偶递给你，玩偶脖子上挂着戒指。「我写过很多歌词，」他扶了扶镜框，难得紧张，「但这一句不用押韵：我想和你过一辈子，柴米油盐都算数。你愿意吗？」彩灯在舱外闪烁，他屏着呼吸等你回答。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 37,
+     "title": "婚后怀孕 · Jin",
+     "scene": "雪夜广场 · 圣诞树",
+     "appearance": "金硕珍，长大衣配围巾，呵气成白雾；米白针织衫、围裙",
+     "declared_chars": 87,
+     "text": "验孕棒两条线那晚，硕珍站在雪地里愣了十秒，随即把你裹进大衣里，笑话都忘了讲。「我们要有宝宝了，」他声音发颤，又立刻盘算起来，「明天开始我做饭，菜单我列，你只负责点菜和睡觉。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 38,
+     "title": "婚后怀孕 · SUGA",
+     "scene": "咖啡馆角落 · 爵士乐",
+     "appearance": "闵玧其，毛衣袖口盖住手背，托腮看你；黑卫衣、耳机挂颈",
+     "declared_chars": 106,
+     "text": "你把检查单推过去，玧其盯着看了很久，久到拿铁拉花都散了。他伸手覆住你的手背，只说了一句：「辛苦你了。」当晚他工作室的沙发换成了孕妇枕，歌单里多了首没发表的摇篮曲。你笑他，他把咖啡推远了些：「这杯归我，你喝温水。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 39,
+     "title": "生子日常 · j-hope",
+     "scene": "山顶日出 · 云海",
+     "appearance": "郑号锡，冲锋衣拉链拉到顶，眼里映着朝阳；亮黄外套、棒球帽",
+     "declared_chars": 99,
+     "text": "孩子满月后第一次短途，号锡抱着宝宝站在观景台看日出，轻轻晃着哼他新编的儿歌。「你看，太阳出来了，」他低头逗孩子，又回头冲你笑，「我们一家三口，以后每个清晨都这么热闹。」宝宝在襁褓里打了个小小的哈欠。",
+     "modes": null,
+     "stage": {
+      "label": "生子家庭",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 40,
+     "title": "白头相守 · Jimin",
+     "scene": "排练后台 · 化妆镜灯",
+     "appearance": "朴智旻，卸了一半妆，疲惫里带着满足；浅粉衬衫、银耳钉",
+     "declared_chars": 86,
+     "text": "多年后陪孙辈来后台探班，智旻坐在化妆镜前，头发全白了，还习惯性替你拂去肩上的灰。「我跳不动现代舞了，」他握住你的手慢慢晃，像年轻时那支舞，「但陪你走路，我还能走很远很远。」",
+     "modes": null,
+     "stage": {
+      "label": "白头相守",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title": "RM（金南俊）个人线 · 沉稳队长",
+   "type": "personal",
+   "member": "RM",
+   "retired": false,
+   "intro": "性格：沉稳队长；爱好：读书与自然；说话方式：低声说哲理又突然笑场。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇心动",
+     "scene": "清晨练习室 · 晨光初亮",
+     "appearance": "金南俊，运动服微湿，额发贴在眉间",
+     "declared_chars": 92,
+     "text": "六点半，练习室只有音响的低鸣。南俊对着镜子改队形，见你抱着水进来，顺手把歌词本扣上：「来得正好，帮我看看这段走位，会不会挡住玧其哥。」你指出半步，他愣了愣，笑着在纸边写下你的名字缩写。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 2,
+     "title": "初遇心动",
+     "scene": "雨后街道 · 路灯倒影",
+     "appearance": "金南俊，撑着透明伞，肩头沾了水珠",
+     "declared_chars": 92,
+     "text": "雨刚停，他把伞偏向你，自己左肩洇湿一片。路过水洼，他先伸脚试了试深浅，才招手：「这边，石板不滑。」你笑他像带队过河，他推推眼镜：「队长职业病，数人头都数习惯了。」伞沿的水珠落在他袖口。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 3,
+     "title": "初遇心动",
+     "scene": "公司天台 · 晚风",
+     "appearance": "金南俊，外套搭在肩上，侧脸被夕阳镀金",
+     "declared_chars": 92,
+     "text": "天台风大，他把外套搭在肩上，靠着栏杆读一本诗集。你问看什么，他念了两行，又自己笑场：「太酸了，换你说说今天。」城市灯一盏盏亮起来，他听你讲完，才把书签夹好：「明天还来吗？我带另一本。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 4,
+     "title": "初遇心动",
+     "scene": "录音棚 · 暖黄灯",
+     "appearance": "金南俊，戴着监听耳机，手指轻敲节拍",
+     "declared_chars": 92,
+     "text": "隔音门一关，外面的吵闹全没了。他摘下一边耳机递给你：「这句副歌，我改了七版，你听听哪版不别扭。」你选了第三版，他立刻在歌词本上画圈，笔尖戳破了纸：「看，纸都同意你。」两个人都笑出了声。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 5,
+     "title": "初遇心动",
+     "scene": "海边公路 · 咸风",
+     "appearance": "金南俊，衬衫袖口卷起，笑得眼睛弯弯",
+     "declared_chars": 91,
+     "text": "海风把他的衬衫吹得鼓起来，他卷起袖口，沿着防波堤慢慢走，时不时蹲下看退潮留下的小螃蟹。「小时候我能在这儿待一下午。」他把一枚完整的贝壳放进你掌心，「给你，完整的不好找，我找了半天。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 6,
+     "title": "初遇心动",
+     "scene": "宿舍厨房 · 锅气升腾",
+     "appearance": "金南俊，系着围裙，鼻尖沾了一点面粉",
+     "declared_chars": 86,
+     "text": "厨房里他正跟一口锅较劲，围裙带子系成了死结。你帮他解开，他耳朵先红了：「我切菜还行，收尾总出事。」窗台小盆栽被他浇得透湿，他小声补一句：「它今天喝得比我多。」汤却意外地香。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 7,
+     "title": "初遇心动",
+     "scene": "舞台侧幕 · 聚光灯后",
+     "appearance": "金南俊，舞台装闪着细钻，耳返线垂在颈侧",
+     "declared_chars": 90,
+     "text": "上台前一分钟，他还在侧幕核对六个人的站位，嘴里念念有词。看见你，他把多余的耳返线绕好，低声说：「等会儿第二首，灯光会扫到你站的位置。」音乐起，他回头比了个放心的手势，迈步走进光里。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 8,
+     "title": "初遇心动",
+     "scene": "旧书店 · 午后光斑",
+     "appearance": "金南俊，捧着旧书，睫毛在光里轻轻颤",
+     "declared_chars": 92,
+     "text": "旧书店木架间全是纸香。他抽出一本美术画册，翻到一页停住：「这幅我看过真迹，站在前面，吵闹都退远了。」你凑近，他把书往你那边倾了倾，肩膀挨着肩膀，谁也没先挪开，直到店员来问要不要包起来。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 9,
+     "title": "暧昧升温",
+     "scene": "樱花小路 · 花瓣落肩",
+     "appearance": "金南俊，浅色风衣，伸手替你拂去花瓣",
+     "declared_chars": 86,
+     "text": "成员们在前面起哄，他没接话，只伸手拂掉你肩上的花瓣，动作慢得不像顺手。走出一段，他才开口：「他们刚才说的，我没否认，你听见了吗？」风又吹落一片，正落在他掌心，他握住，没扔。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 10,
+     "title": "暧昧升温",
+     "scene": "深夜便利店 · 冷柜白光",
+     "appearance": "金南俊，棒球帽压低，提着两杯热牛奶",
+     "declared_chars": 86,
+     "text": "凌晨一点，他压低帽檐，在冷柜前纠结了半天，最后拿了你上次说好喝的那款热牛奶。「别问我怎么记得。」他把吸管插好递过来，「歌词我都背得下，你的口味算什么。」说完自己先咳了一声。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 11,
+     "title": "暧昧升温",
+     "scene": "摄影棚 · 柔光箱亮起",
+     "appearance": "金南俊，造型精致，目光直直望进镜头",
+     "declared_chars": 94,
+     "text": "拍摄间隙，他借看样片的名义坐到你旁边，歌词本摊在膝上，边角写满小字。「这句是昨晚骑车时想到的。」他指给你看，又迅速合上，「还没改好，先欠你一首完整的。」快门声又响，他起身前回头看了你一眼。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 12,
+     "title": "暧昧升温",
+     "scene": "游乐园 · 摩天轮升起",
+     "appearance": "金南俊，抱着玩偶，笑得像个孩子",
+     "declared_chars": 85,
+     "text": "他抱着刚赢来的玩偶，耳朵比玩偶还红。摩天轮升到最高处，他忽然不看夜景了：「人站在高处，总想把真心话说小声点。」你问是什么，他把玩偶塞给你抱着：「先替我保管，答案在里面。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 13,
+     "title": "暧昧升温",
+     "scene": "雪夜广场 · 圣诞树暖光",
+     "appearance": "金南俊，长大衣配围巾，呵气成白雾",
+     "declared_chars": 85,
+     "text": "雪落在围巾上，他呵着白气，把手套摘下来递给你，自己把手揣进大衣口袋。「我手热，不信你摸。」话一出口他自己先愣住，赶紧改口，「我是说……口袋热。」圣诞树的灯映得他脸更红了。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 14,
+     "title": "暧昧升温",
+     "scene": "咖啡馆角落 · 爵士乐低回",
+     "appearance": "金南俊，毛衣袖口盖住手背，托腮看你",
+     "declared_chars": 89,
+     "text": "拿铁拉花还没散，他托着腮，听你讲完一整件小事，中间没插一句。「你知道吗，」他搅了搅咖啡，「我写歌时总想着一个听众，最近那个人有脸了。」爵士乐换了曲子，他没再往下说，只把糖推给你。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 15,
+     "title": "暧昧升温",
+     "scene": "山顶日出 · 云海翻涌",
+     "appearance": "金南俊，冲锋衣拉链拉到顶，眼里映着朝阳",
+     "declared_chars": 87,
+     "text": "天没亮就爬到山顶，他把保温杯拧开，先倒给你。第一缕光破开云海，他低声说：「自然从不催人，太阳该来就来。」你笑他又讲哲理，他也笑：「下一句本来更酸，被你笑没了，赔我一杯热的。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 16,
+     "title": "暧昧升温",
+     "scene": "排练后台 · 化妆镜灯亮",
+     "appearance": "金南俊，卸了一半妆，疲惫里带着满足",
+     "declared_chars": 85,
+     "text": "后台乱成一团，他卸了一半妆，还在帮弟弟们确认明天的行程表。你把热饮放下要走，他叫住你：「等我五分钟。」五分钟后他追出来，外套都穿反了：「送你到路口，队长也需要下班理由。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 17,
+     "title": "告白恋爱",
+     "scene": "江边长椅 · 对岸霓虹",
+     "appearance": "金南俊，把外套披在你肩上，自己只穿薄衫",
+     "declared_chars": 93,
+     "text": "江风凉，他把外套披到你肩上，自己只穿薄衫，坐下时离你一拳远，又慢慢挪近。「好感这东西我算不清，」他看着对岸的灯，「但九十也好，一百也好，我想跟你谈恋爱，你答应吗？」你点头，他长出一口气。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 18,
+     "title": "告白恋爱",
+     "scene": "音乐节草坪 · 晚霞",
+     "appearance": "金南俊，T恤配墨镜，跟着音乐点头",
+     "declared_chars": 86,
+     "text": "恋爱第一周，他在草坪上跟着音乐点头，墨镜推到头顶，非要教你认台上乐队的贝斯线。你听不懂，他也不恼，牵着你的手随节奏晃：「听不懂没关系，晃对了就行。」晚霞落在两人交握的手上。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 19,
+     "title": "告白恋爱",
+     "scene": "家中客厅 · 老电影",
+     "appearance": "金南俊，家居服松垮，抱着抱枕靠过来",
+     "declared_chars": 86,
+     "text": "老电影放了一半，他抱着抱枕靠过来，下巴搁在抱枕边上：「这段我看过，结局我不剧透。」你问他为什么总看旧片，他说：「新歌写多了，偶尔想听听别人把故事讲完。」说着把毯子分你一半。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 20,
+     "title": "告白恋爱",
+     "scene": "婚礼花园 · 白玫瑰拱门",
+     "appearance": "金南俊，黑色西装笔挺，胸花别得端正",
+     "declared_chars": 86,
+     "text": "朋友婚礼上，他西装笔挺，胸花别得端正，坐下却先检查你的椅子稳不稳。新人交换戒指时，他在桌下轻轻握住你的手，小声说：「别紧张，今天我们只是客人。」可他握着你的手，一直没松开。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 21,
+     "title": "告白恋爱",
+     "scene": "新家阳台 · 绿植爬栏",
+     "appearance": "金南俊，挽起袖子浇花，手上沾了土",
+     "declared_chars": 85,
+     "text": "帮朋友搬完家，他站在阳台给绿植浇水，挽起的袖子沾了土。「以后我们的阳台，要留一排给书，一排给植物。」你问他哪来的以后，他把水壶递给你，笑得坦然：「刚规划的，你批准一下。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 22,
+     "title": "告白恋爱",
+     "scene": "婴儿房 · 小夜灯暖黄",
+     "appearance": "金南俊，轻手轻脚，声音放得极低",
+     "declared_chars": 85,
+     "text": "探望刚生宝宝的朋友，他站在婴儿房门口不敢大声，抱孩子的姿势僵得像捧易碎品。孩子一哭，他立刻求救似的看你。回程路上他沉默半天，冒出一句：「刚才那一小团，重量比一首歌还重。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 23,
+     "title": "告白恋爱",
+     "scene": "家庭公园 · 风筝高飞",
+     "appearance": "金南俊，推着自行车，另一手牵着你",
+     "declared_chars": 90,
+     "text": "公园草坪上风筝飞得老高，他推着自行车陪你慢慢走，车把上挂着刚买的橘子。「骑行最适合想事情，」他说，「想通了就回家，想不通就多绕一圈。」你问今天想通什么，他牵紧你的手：「不用绕了。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 24,
+     "title": "告白恋爱",
+     "scene": "多年后老街 · 招牌依旧",
+     "appearance": "金南俊，牵你的手依然很紧，步子放得很慢",
+     "declared_chars": 86,
+     "text": "老街的招牌还在，他牵着你一家家认过去，停在旧书店门口：「就是这儿，你没挪开那次。」你笑他记仇，他摇头：「记性都用在歌词和你身上了。」店员探头招呼，他买下当年那本画册的再版。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 25,
+     "title": "热恋磨合",
+     "scene": "清晨练习室 · 镜面蒙雾",
+     "appearance": "金南俊，运动服微湿，额发贴在眉间",
+     "declared_chars": 85,
+     "text": "纪念日清晨，他把你带回练习室，镜子蒙着雾。他用袖口擦出一小块，写下日期，又擦掉重写：「字太丑，配不上。」最后只画了个小小的月亮，站在镜子前陪你把初遇那天的走位重走了一遍。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 26,
+     "title": "热恋磨合",
+     "scene": "雨后街道 · 水洼映灯",
+     "appearance": "金南俊，撑着透明伞，肩头沾了水珠",
+     "declared_chars": 89,
+     "text": "为行程吵完架，他撑着伞站在楼下，左肩又湿透了。「我数了，」他把伞递给你，「这周我陪你的时间，比陪练习室少。」你没接伞，他也不收回，只低声说：「先上楼，雨里道歉不算数，我慢慢说。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 27,
+     "title": "热恋磨合",
+     "scene": "公司天台 · 夜风",
+     "appearance": "金南俊，外套搭在肩上，侧脸被灯光照亮",
+     "declared_chars": 87,
+     "text": "巡演异地，他每晚在天台给你打视频，背景是陌生城市的灯。困得眼皮打架，他还把歌词本举到镜头前：「今天写到一句，念给你听就睡。」你催他挂断，他摇头：「听完你说晚安，我才算下班。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 28,
+     "title": "热恋磨合",
+     "scene": "录音棚 · 暖黄灯",
+     "appearance": "金南俊，戴着监听耳机，手指轻敲节拍",
+     "declared_chars": 86,
+     "text": "你感冒那周，他把录音棚的暖气开足，耳机只戴一边，时不时探头看你睡没睡。「这轨录完就陪你去拿药。」他敲着节拍，忽然停下，把自己的外套盖到你腿上，「歌可以重录，你不行，听话。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 29,
+     "title": "热恋磨合",
+     "scene": "海边公路 · 退潮时分",
+     "appearance": "金南俊，衬衫袖口卷起，笑得眼睛弯弯",
+     "declared_chars": 92,
+     "text": "难得的假期，他骑车带你沿海边公路慢慢晃，车筐里装着水和橘子。退潮的滩涂亮晶晶，他停下车，指着远处：「你看，海也需要休息。」你笑他三句不离哲理，他把头盔扣到你头上：「这句是提醒我自己。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 30,
+     "title": "热恋磨合",
+     "scene": "宿舍厨房 · 锅气升腾",
+     "appearance": "金南俊，系着围裙，鼻尖沾了一点面粉",
+     "declared_chars": 89,
+     "text": "他非要复刻你妈妈的汤，围裙带子又系成死结，面粉沾了鼻尖。尝了一口，他皱眉：「差点意思。」你说差的是耐心，他立刻把火调小，搬个凳子守在锅边：「那我守着，队长守夜有经验，你坐着等。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 31,
+     "title": "热恋磨合",
+     "scene": "舞台侧幕 · 幕布之后",
+     "appearance": "金南俊，舞台装闪着细钻，耳返线垂在颈侧",
+     "declared_chars": 87,
+     "text": "连演第三天，他在侧幕靠着墙闭目养神，听见你的脚步就睁眼。「弟弟们都上去了？」先问工作，再拉住你的手贴在额头上，「借我降降温。」台上音乐响起，他深吸一口气，站直了，快步走出去。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 32,
+     "title": "热恋磨合",
+     "scene": "旧书店 · 午后光斑",
+     "appearance": "金南俊，捧着旧书，睫毛在光里轻轻颤",
+     "declared_chars": 87,
+     "text": "美术馆闭馆日，他改带你钻旧书店，抽出一本绝版诗集，翻到夹着旧车票的那页。「上一个读者去过海边。」他把车票小心夹回去，「我们也留一张吧。」结账时，他把新车票塞进书里，写上日期。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 33,
+     "title": "求婚婚礼",
+     "scene": "樱花小路 · 花瓣如雪",
+     "appearance": "金南俊，浅色风衣，伸手替你拂去花瓣",
+     "declared_chars": 91,
+     "text": "还是那条樱花小路，他拂掉你肩上的花瓣，这次没有收回手。「感情到了九十九，我不想再等了。」他单膝跪下，戒指盒打开时手有点抖，「嫁给我，好吗？」花瓣落在盒子上，你点头，他笑得眼睛都弯了。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 34,
+     "title": "求婚婚礼",
+     "scene": "深夜便利店 · 冷柜白光",
+     "appearance": "金南俊，棒球帽压低，提着两杯热牛奶",
+     "declared_chars": 87,
+     "text": "求婚成功的深夜，两人饿得钻进便利店。他拿着两杯热牛奶，帽檐压得低低的，还在念叨婚礼名单：「先请家人，再请弟弟们，座位我来排。」你提醒他先吃饭，他把吸管插好：「遵命，未婚妻。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 35,
+     "title": "求婚婚礼",
+     "scene": "摄影棚 · 柔光箱亮起",
+     "appearance": "金南俊，造型精致，目光直直望进镜头",
+     "declared_chars": 85,
+     "text": "婚礼当天，摄影棚的柔光打下来，他站在你对面宣誓，稿子背得滚瓜烂熟，念到最后一句却停了。「剩下的，」他看着你说，「留到以后慢慢讲，讲一辈子。」快门声里，亲友的掌声响成一片。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 36,
+     "title": "求婚婚礼",
+     "scene": "游乐园 · 摩天轮升起",
+     "appearance": "金南俊，抱着玩偶，笑得像个孩子",
+     "declared_chars": 86,
+     "text": "婚后第一站去了游乐园，他抱着当年那个玩偶，戒指在灯下闪。摩天轮升到最高处，他把玩偶转过来，拉链里还藏着那张旧纸条：「答案在这儿，早就写好了。」纸条上只有一句：想和你走很久。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 37,
+     "title": "婚后怀孕",
+     "scene": "雪夜广场 · 圣诞树暖光",
+     "appearance": "金南俊，长大衣配围巾，呵气成白雾",
+     "declared_chars": 85,
+     "text": "雪夜广场上，你把验孕棒的照片递给他。他盯着看了十秒，围巾滑下来都没察觉，随即把你整个人裹进大衣里：「我们要有宝宝了。」呵出的白气里，他声音发抖，「回家，我走外侧，路滑。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 38,
+     "title": "婚后怀孕",
+     "scene": "咖啡馆角落 · 爵士乐低回",
+     "appearance": "金南俊，毛衣袖口盖住手背，托腮看你",
+     "declared_chars": 88,
+     "text": "产检后的午后，他把咖啡换成温水，自己的那杯也推远了。「陪你一起戒。」他托着腮，翻开歌词本新的一页，写下宝宝的预产期，又在旁边画了个小月亮，「以后睡前故事，我负责念，你负责挑。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 39,
+     "title": "生子日常",
+     "scene": "山顶日出 · 云海翻涌",
+     "appearance": "金南俊，冲锋衣拉链拉到顶，眼里映着朝阳",
+     "declared_chars": 85,
+     "text": "孩子满月后第一次看日出，他抱得稳稳的，冲锋衣拉链拉到顶，替小家伙挡风。第一缕光出来，孩子哼了一声，他低头笑：「听见没，自然在跟你打招呼。」你靠在他肩上，保温杯还冒着热气。",
+     "modes": null,
+     "stage": {
+      "label": "生子家庭",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 40,
+     "title": "白头相守",
+     "scene": "排练后台 · 化妆镜灯亮",
+     "appearance": "金南俊，鬓角微霜，牵你的手依然很紧",
+     "declared_chars": 92,
+     "text": "多年后回到排练后台，化妆镜的灯还是一圈亮着。他鬓角微霜，牵着你慢慢走，停在当年站过的位置：「弟弟们都当爸爸了，我这个队长，总算卸任。」你笑他，他把你的手握紧：「下辈子，还从这儿开始。」",
+     "modes": null,
+     "stage": {
+      "label": "白头相守",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title": "Jin（金硕珍）个人线 · 温柔大哥",
+   "type": "personal",
+   "member": "Jin",
+   "retired": false,
+   "intro": "性格：温柔大哥；爱好：做饭、冷笑话、钓鱼、游戏；说话方式：怕你无聊先自嘲逗你，照顾人时认真细致，标志动作是飞吻。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇心动",
+     "scene": "录音棚 · 暖黄灯下",
+     "appearance": "金硕珍，戴着监听耳机，手指轻敲节拍；米白针织衫、围裙",
+     "declared_chars": 96,
+     "text": "监听耳机里，他刚录完一遍高音，摘下一边递给你：「听听，飘没飘？」你说稳，他立刻挺腰自夸帅气，又怕你觉得无聊，赶紧讲了个冷笑话。没人笑，他自己先笑出声，把温水推到你手边：「先喝，别光顾着夸我。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 2,
+     "title": "初遇心动",
+     "scene": "海边公路 · 咸风扑面",
+     "appearance": "金硕珍，衬衫袖口卷起，笑得眼睛弯弯；米白针织衫、围裙",
+     "declared_chars": 92,
+     "text": "咸风吹得衬衫鼓起，他指着远处礁石说那是钓鱼的好位置，鱼没钓到过几次，耐心倒是练满了。你笑他，他捂着胸口装受伤，转头买了烤鱿鱼分你一半，还把大块的让给你：「吃饱了，才有力气听我讲笑话。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 3,
+     "title": "初遇心动",
+     "scene": "宿舍厨房 · 炖汤沸腾",
+     "appearance": "金硕珍，系着围裙，鼻尖沾了一点面粉；米白针织衫、围裙",
+     "declared_chars": 89,
+     "text": "锅里炖着泡菜汤，他系着围裙切葱，鼻尖沾了面粉还一本正经教你握刀。你伸手替他擦，他僵住半秒，立刻自嘲：「大哥的心脏可经不起这样。」汤沸起来，他先盛一小碗吹凉，递到你唇边让你尝咸淡。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 4,
+     "title": "初遇心动",
+     "scene": "舞台侧幕 · 上台前",
+     "appearance": "金硕珍，舞台装闪着细钻，耳返线垂在颈侧；米白针织衫、围裙",
+     "declared_chars": 90,
+     "text": "幕布后欢呼震得地板发颤，他上台前对着镜头送了个飞吻，转身看见你，耳朵先红了，耳返线垂在颈侧。「刚才那个不算，」他压低声音，又认真比了个小小的爱心，「这个才是给你的，收好，别弄丢。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 5,
+     "title": "初遇心动",
+     "scene": "旧书店 · 午后光斑",
+     "appearance": "金硕珍，捧着旧书，睫毛在光里轻轻颤；米白针织衫、围裙",
+     "declared_chars": 86,
+     "text": "他从高架上抽下食谱，翻到折角那页给你看批注，字迹挤得像蚂蚁。你打趣他，他推了推不存在的眼镜：「做饭的人，读书也得有烟火气。」临走他把书塞进你包里，约好下次照着菜谱做给你吃。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 6,
+     "title": "初遇心动",
+     "scene": "樱花小路 · 花瓣纷飞",
+     "appearance": "金硕珍，浅色风衣，伸手替你拂去花瓣；米白针织衫、围裙",
+     "declared_chars": 88,
+     "text": "花瓣落在他肩头，他伸手替你拂去，自己头顶却顶了一片。你指给他看，他仰头吹不掉，干脆摆起造型：「樱花限定版硕珍，拍照收费。」快门响完，他又悄悄把那片花瓣取下来，夹进你随身的书里。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 7,
+     "title": "初遇心动",
+     "scene": "深夜便利店 · 关东煮前",
+     "appearance": "金硕珍，棒球帽压低，提着两杯热牛奶；米白针织衫、围裙",
+     "declared_chars": 86,
+     "text": "棒球帽压得低，他提着两杯热牛奶蹲在关东煮前，纠结萝卜还是鱼饼，最后全买了。结账时他小声讲了个冷笑话，店员没笑，他回头看你，眼巴巴的：「你笑一下，我这大哥才有面子，拜托了。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 8,
+     "title": "初遇心动",
+     "scene": "摄影棚 · 快门声中",
+     "appearance": "金硕珍，造型精致，目光直直望进镜头；米白针织衫、围裙",
+     "declared_chars": 87,
+     "text": "快门连响，他对镜头飞吻、眨眼，熟练得像呼吸。休息时却躲到你旁边揉脸：「刚才帅吗？说实话，夸张一点也行。」你夸完，他把刚拍的拍立得签上名，郑重塞给你，说这是独家收藏，不许外传。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 9,
+     "title": "暧昧升温",
+     "scene": "游乐园 · 摩天轮夜色",
+     "appearance": "金硕珍，抱着玩偶，笑得像个孩子；米白针织衫、围裙",
+     "declared_chars": 91,
+     "text": "摩天轮升到半空，他抱着赢来的玩偶挡在两人中间，嘴上说怕你冷。彩灯映着侧脸，他忽然问：「我要是天天约你出来，会不会太吵？」你摇头，他把玩偶推给你，笑得眼睛弯弯：「那它作证，不许反悔。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 10,
+     "title": "暧昧升温",
+     "scene": "雪夜广场 · 圣诞树下",
+     "appearance": "金硕珍，长大衣配围巾，呵气成白雾；米白针织衫、围裙",
+     "declared_chars": 85,
+     "text": "雪落在围巾上，他把耳机分你一只，歌还没播，先讲了个冬天的冷笑话，冷得你直搓手。他笑着把你的手塞进他大衣口袋，呵气成白雾：「笑话负责降温，我负责升温，分工明确，概不退换。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 11,
+     "title": "暧昧升温",
+     "scene": "咖啡馆角落 · 深夜",
+     "appearance": "金硕珍，毛衣袖口盖住手背，托腮看你；米白针织衫、围裙",
+     "declared_chars": 86,
+     "text": "加班结束推门，他竟坐在咖啡馆角落，面前两杯热饮，一杯已经凉了。他说是顺路，手机游戏都打完三局了。你坐下，他把没动的那杯推来：「别熬了，大哥陪你把这杯喝完，就送你回家睡觉。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 12,
+     "title": "暧昧升温",
+     "scene": "山顶日出 · 云海之上",
+     "appearance": "金硕珍，冲锋衣拉链拉到顶，眼里映着朝阳；米白针织衫、围裙",
+     "declared_chars": 89,
+     "text": "朋友起哄问你们算什么，他没躲，只替你拉好冲锋衣拉链。朝阳跳出云海，他望着光说：「刚才没回答，是怕抢了日出的风头。」下山路上石阶湿滑，他的手一直护在你身后，半步不离，还提醒你看路。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 13,
+     "title": "暧昧升温",
+     "scene": "排练后台 · 卸妆时",
+     "appearance": "金硕珍，卸了一半妆，疲惫里带着满足；米白针织衫、围裙",
+     "declared_chars": 86,
+     "text": "卸了一半妆，他靠在化妆镜前打哈欠，看见你立刻坐直，硬撑着讲笑话逗你。你递上热毛巾，他接过捂住脸，声音闷闷的：「大哥在弟弟们面前撑场面，在你面前，能不能歇一会儿，就五分钟？」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 14,
+     "title": "暧昧升温",
+     "scene": "江边长椅 · 夜风里",
+     "appearance": "金硕珍，把外套披在你肩上，自己只穿薄衫；米白针织衫、围裙",
+     "declared_chars": 87,
+     "text": "他把外套披在你肩上，自己只穿薄衫，嘴硬说不冷，转头打了个喷嚏。你笑出声，他自嘲地摊手：「帅气不过三秒。」江风吹过，他还是把长椅靠风那侧让给了你，自己坐在外边挡风，冻得直搓手。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 15,
+     "title": "暧昧升温",
+     "scene": "音乐节草坪 · 晚霞中",
+     "appearance": "金硕珍，T恤配墨镜，跟着音乐点头；米白针织衫、围裙",
+     "declared_chars": 87,
+     "text": "晚霞里他跟着节奏点头，墨镜滑到鼻尖也不扶，拉你去买炒年糕。排队时他小声哼歌，怕你无聊又编了段即兴冷笑话。人群涌来，他伸臂替你隔开，低声叮嘱：「跟紧我，丢了可没人赔，听见没？」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 16,
+     "title": "暧昧升温",
+     "scene": "家中客厅 · 老电影夜",
+     "appearance": "金硕珍，家居服松垮，抱着抱枕靠过来；米白针织衫、围裙",
+     "declared_chars": 88,
+     "text": "老电影放到一半，朋友在群里起哄，他抱着抱枕没否认，只回了个飞吻表情。你问他什么意思，他耳朵发红，起身去厨房热牛奶，背影有点慌：「先喝，喝完我再老实交代，一句不藏，全交代清楚。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 17,
+     "title": "告白恋爱",
+     "scene": "婚礼花园 · 白玫瑰拱门下",
+     "appearance": "金硕珍，黑色西装笔挺，胸花别得端正；米白针织衫、围裙",
+     "declared_chars": 95,
+     "text": "白玫瑰拱门下，他穿黑西装站得笔直，胸花别得端正，手却一直搓裤缝。「我喜欢你，」他说完先自嘲地笑了一声，又认真看着你，「不是舞台上那种，是想每天给你做饭、陪你说话那种。」你点头，他长出一口气。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 18,
+     "title": "告白恋爱",
+     "scene": "新家阳台 · 晚霞渐沉",
+     "appearance": "金硕珍，挽起袖子浇花，戒指在光下闪；米白针织衫、围裙",
+     "declared_chars": 85,
+     "text": "晚霞沉下去，他浇完绿植，戒指在指间闪了一下，是你送的普通银戒。他牵起你的手，十指扣紧：「好感都九十了，从今天起正式恋爱。你的饭我包，冷笑话限量供应。」你笑他，他也跟着笑。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 19,
+     "title": "告白恋爱",
+     "scene": "婴儿房 · 小夜灯下",
+     "appearance": "金硕珍，轻手轻脚，声音放得极低；米白针织衫、围裙",
+     "declared_chars": 88,
+     "text": "帮朋友布置婴儿房，小夜灯暖黄，他轻手轻脚组装摇篮，说明书看了三遍。装好后他晃了晃，得意道：「大哥带弟弟们练出来的手艺。」转头又小声问你：「以后我们的家，也留一间这样的，好吗？」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 20,
+     "title": "告白恋爱",
+     "scene": "家庭公园 · 草坪午后",
+     "appearance": "金硕珍，推着婴儿车，另一手牵着你；米白针织衫、围裙",
+     "declared_chars": 85,
+     "text": "他替邻居推着婴儿车，另一手牵你，草坪上风筝高飞。朋友打趣他像奶爸，他立刻挺胸：「提前实习，业务熟练。」孩子哭起来，他哼着歌哄好，回头冲你眨眼：「怎么样，靠谱吧？加分吗？」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 21,
+     "title": "告白恋爱",
+     "scene": "多年后老街 · 怀旧拍摄",
+     "appearance": "金硕珍，鬓角微霜，牵你的手依然很紧；米白针织衫、围裙",
+     "declared_chars": 87,
+     "text": "拍怀旧短片，他鬓角染了霜白，牵你走过熟悉的招牌，入戏地叹气：「老伴儿，今晚吃啥？」你笑他，他立刻出戏，认真补一句：「等真老了，我还这样牵你，菜单也归我定，不许抢，听大哥的。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 22,
+     "title": "告白恋爱",
+     "scene": "清晨练习室 · 晨光里",
+     "appearance": "金硕珍，运动服微湿，额发贴在眉间；米白针织衫、围裙",
+     "declared_chars": 89,
+     "text": "晨光落在落地镜上，他练完舞额发微湿，见你送早餐，立刻关掉音乐。咬一口饭团，他含糊地说：「恋爱第一课，不能让你饿着等我。」说完把另一半掰开，大的那块递给你，自己吃小的，还一脸满足。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 23,
+     "title": "告白恋爱",
+     "scene": "雨后街道 · 路灯倒影",
+     "appearance": "金硕珍，撑着透明伞，肩头沾了水珠；米白针织衫、围裙",
+     "declared_chars": 88,
+     "text": "雨停后水洼映着路灯，他撑伞偏向你那边，自己肩头湿了一片。你提醒他，他低头看一眼，自嘲道：「这是大哥的勋章。」走到便利店门口，他买了热豆浆，先捂热你的手，再让你小口喝，怕烫着你。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 24,
+     "title": "告白恋爱",
+     "scene": "公司天台 · 晚风中",
+     "appearance": "金硕珍，外套搭在肩上，侧脸被夕阳镀金；米白针织衫、围裙",
+     "declared_chars": 88,
+     "text": "晚风吹过栏杆，他当着同事面介绍：「我女朋友。」说完还送你一个飞吻，同事起哄，他把你护到身侧，笑得理直气壮：「看吧，我巴不得全世界都知道，省得有人惦记你。说完他自己先笑弯了腰。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 25,
+     "title": "热恋磨合",
+     "scene": "录音棚 · 争执之后",
+     "appearance": "金硕珍，戴着监听耳机，手指轻敲节拍；米白针织衫、围裙",
+     "declared_chars": 87,
+     "text": "行程排满，你们在录音棚拌了嘴，他摘下耳机沉默半晌，先去倒了杯温水放在你面前。「是我陪你太少，」他低头认错，「今晚不打游戏了，回家给你炖汤，有什么话慢慢说，我听你讲完再开口。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 26,
+     "title": "热恋磨合",
+     "scene": "海边公路 · 巡演间隙",
+     "appearance": "金硕珍，衬衫袖口卷起，笑得眼睛弯弯；米白针织衫、围裙",
+     "declared_chars": 86,
+     "text": "巡演间隙他站在海边公路边视频，咸风吹乱头发，眼睛困得眯起还硬聊钓鱼计划。你催他睡，他摇头：「再讲五分钟，你今天吃了什么我还没听完。」海浪声里，他悄悄打了个哈欠，还强撑着笑。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 27,
+     "title": "热恋磨合",
+     "scene": "宿舍厨房 · 熬粥时",
+     "appearance": "金硕珍，系着围裙，鼻尖沾了一点面粉；米白针织衫、围裙",
+     "declared_chars": 91,
+     "text": "你发烧躺着，他推掉聚会守在厨房熬粥，尝一口皱眉，倒掉重做第二锅。端来时他吹了又吹：「大哥的粥，喝完病就好一半，另一半靠我讲笑话。」你喝完，他才松了口气，替你掖好被角，又摸了摸你额头。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 28,
+     "title": "热恋磨合",
+     "scene": "舞台侧幕 · 纪念日",
+     "appearance": "金硕珍，舞台装闪着细钻，耳返线垂在颈侧；米白针织衫、围裙",
+     "declared_chars": 89,
+     "text": "纪念日他带你回到侧幕，幕布后人声鼎沸，他从口袋掏出亲手编的手绳，编得有点歪。「别嫌弃，」他替你系上，「在游戏里打装备都没这么紧张。」聚光灯亮起，他低头吻了吻你的手背，像完成仪式。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 29,
+     "title": "热恋磨合",
+     "scene": "旧书店 · 午后角落",
+     "appearance": "金硕珍，捧着旧书，睫毛在光里轻轻颤；米白针织衫、围裙",
+     "declared_chars": 88,
+     "text": "为他总爽约，你在旧书店红了眼，他捧着食谱不知所措，先把你拉到角落坐下。「我错了，」他翻开折角那页，「这周末哪儿也不去，照这个给你做一桌，手机关机，谁找都不理，天王老子也不行。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 30,
+     "title": "热恋磨合",
+     "scene": "樱花小路 · 视频那头",
+     "appearance": "金硕珍，浅色风衣，伸手替你拂去花瓣；米白针织衫、围裙",
+     "declared_chars": 87,
+     "text": "视频那头樱花落在他肩上，他举着手机转圈给你看花，又怕你无聊，讲起新学的冷笑话。笑完他安静下来，声音放轻：「花再好看，也没你坐在对面吃饭好看。等我回去，给你做饭，菜单你来定。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 31,
+     "title": "热恋磨合",
+     "scene": "深夜便利店 · 深夜采购",
+     "appearance": "金硕珍，棒球帽压低，提着两杯热牛奶；米白针织衫、围裙",
+     "declared_chars": 88,
+     "text": "半夜你咳个不停，他戴着棒球帽跑去便利店，提回热牛奶、润喉糖和一堆你爱吃的。关东煮热气里他还打电话问你：「萝卜要不要？」回家后他守在床边，困得直点头，也不肯回房睡，说守着才安心。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 32,
+     "title": "热恋磨合",
+     "scene": "摄影棚 · 纪念照",
+     "appearance": "金硕珍，造型精致，目光直直望进镜头；米白针织衫、围裙",
+     "declared_chars": 90,
+     "text": "摄影棚柔光亮起，他拉你拍纪念照，对镜头飞吻完，又认真整理你的头发。快门响前他小声说：「以后每年都拍一张，老了翻出来，看我帅了一辈子。」照片里他笑得眼睛弯弯，靠你很近，手搭在你肩上。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 33,
+     "title": "求婚婚礼",
+     "scene": "游乐园 · 摩天轮顶端",
+     "appearance": "金硕珍，抱着玩偶，笑得像个孩子；米白针织衫、围裙",
+     "declared_chars": 91,
+     "text": "摩天轮升到最高点，彩灯在脚下闪，他抱着的玩偶里藏着戒指盒。单膝跪下时他声音发抖：「感情到九十九了，我不想再等。嫁给我，我给你做一辈子饭。」你含泪点头，他起身抱紧你，戒指盒还攥在手里。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 34,
+     "title": "求婚婚礼",
+     "scene": "雪夜广场 · 婚礼夜",
+     "appearance": "金硕珍，长大衣配围巾，呵气成白雾；米白针织衫、围裙",
+     "declared_chars": 90,
+     "text": "婚礼在雪夜广场举行，圣诞树亮着暖光，他握着你的手宣誓，念到一半哽咽，先自嘲：「大哥今天不讲笑话了。」雪花沾上围巾，他抬手替你拂去，又把你的手捂进掌心，认真说完余生都陪你笑、陪你老。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 35,
+     "title": "求婚婚礼",
+     "scene": "咖啡馆角落 · 交换戒指",
+     "appearance": "金硕珍，毛衣袖口盖住手背，托腮看你；米白针织衫、围裙",
+     "declared_chars": 92,
+     "text": "补办的小仪式在咖啡馆角落，爵士乐低回，他替你戴戒指时手抖，戴了两次才对准。「套牢了，」他低声笑自己没出息，又把手伸给你，「我的也交给你，这辈子跑不掉了。说完他举起手，对着灯看了又看。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 36,
+     "title": "求婚婚礼",
+     "scene": "山顶日出 · 婚后清晨",
+     "appearance": "金硕珍，冲锋衣拉链拉到顶，眼里映着朝阳；米白针织衫、围裙",
+     "declared_chars": 86,
+     "text": "婚后第一天清晨，你们爬上山顶看日出，云海翻涌，冲锋衣拉链拉到顶。他把你圈进怀里，聊起以后钓鱼、做饭和孩子：「家不是房子，是你在哪儿，我就把厨房搬到哪儿，锅碗瓢盆一件不少。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 37,
+     "title": "婚后怀孕",
+     "scene": "排练后台 · 化妆镜前",
+     "appearance": "金硕珍，卸了一半妆，疲惫里带着满足；米白针织衫、围裙",
+     "declared_chars": 89,
+     "text": "验孕棒出现两条线，你在排练后台把结果递给他，他卸了一半妆，愣了十秒，化妆镜灯泡映着他发红的眼。「我们要有宝宝了？」他抱住你，又赶紧松开怕勒着，改成小心翼翼扶你坐下，还倒了杯温水。",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 38,
+     "title": "婚后怀孕",
+     "scene": "江边长椅 · 深夜小店",
+     "appearance": "金硕珍，把外套披在你肩上，自己只穿薄衫；米白针织衫、围裙",
+     "declared_chars": 89,
+     "text": "孕期半夜你想吃酸的，他披上外套跑下楼，江边长椅旁的小店还亮着灯。提着酸梅和热汤回来，他额头带汗还笑：「只要你和宝宝好，跑多远都行。」你靠着他，慢慢把热汤喝完，他在旁边替你剥酸梅。",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 39,
+     "title": "生子日常",
+     "scene": "音乐节草坪 · 晚霞时分",
+     "appearance": "金硕珍，T恤配墨镜，跟着音乐点头；米白针织衫、围裙",
+     "declared_chars": 92,
+     "text": "孩子大一点，你们带他到音乐节草坪边听歌，晚霞烧红半边天。他抱孩子的姿势越来越熟练，跟着节奏轻轻晃，还不忘冲你飞吻：「看，爸爸的舞台，妈妈的专座，谁也抢不走。」孩子咯咯笑，他笑得更得意。",
+     "modes": null,
+     "stage": {
+      "label": "生子家庭",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 40,
+     "title": "白头相守",
+     "scene": "家中客厅 · 白头夜话",
+     "appearance": "金硕珍，家居服松垮，抱着抱枕靠过来；米白针织衫、围裙",
+     "declared_chars": 87,
+     "text": "多年后客厅里老电影又放起，他头发白了，家居服松垮，仍牵着你的手。厨房飘来汤香，他起身前讲了个讲了半辈子的冷笑话，你照样笑。他得意道：「下辈子，还给你做饭，听见没？不许拒绝。」",
+     "modes": null,
+     "stage": {
+      "label": "白头相守",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title": "SUGA（闵玧其）个人线 · 冷淡制作人",
+   "type": "personal",
+   "member": "SUGA",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇心动",
+     "scene": "舞台侧幕 · 候场",
+     "appearance": "闵玧其，舞台装闪着细钻，耳返线垂在颈侧；黑卫衣、耳机挂颈",
+     "declared_chars": 108,
+     "text": "候场区挤满工作人员，你抱着耳返盒被音响震得皱眉。闵玧其从幕布阴影里伸手，把你拽到柱子后，耳返线还垂在颈边：「站这儿，耳朵还要不要了？」语气不耐，手却替你扶稳盒子。台上灯亮，他转身前丢下一句：「结束后别走，刚才谢你。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 108,
+     "total_chars": 108
+    },
+    {
+     "no": 2,
+     "title": "初遇心动",
+     "scene": "旧书店 · 午后",
+     "appearance": "闵玧其，捧着旧书，睫毛在光里轻轻颤；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "旧书店最里排，你踮脚够一本钢琴谱，另一只手先抽了出来。闵玧其翻两页，眉头皱起：「编曲太满，浪费。」嘴上嫌弃，却把谱子塞回你怀里，又从自己那摞抽出批注版：「看这个。别弄丢，我会来讨。」说完抱书去结账，耳机线晃了一路。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 3,
+     "title": "初遇心动",
+     "scene": "樱花小路 · 落花",
+     "appearance": "闵玧其，浅色风衣，伸手替你拂去花瓣；黑卫衣、耳机挂颈",
+     "declared_chars": 98,
+     "text": "樱花落在你发顶，闵玧其伸手拂掉，动作快得像怕被看见。他拎着两杯冰美式，硬把少冰那杯递来：「买一送一，别多想。」你笑问他怎么知道你不吃苦，他扭头看花，半天憋出一句：「上次你剩了半杯，我记性好而已。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 4,
+     "title": "初遇心动",
+     "scene": "深夜便利店 · 凌晨",
+     "appearance": "闵玧其，棒球帽压低，提着两杯热牛奶；黑卫衣、耳机挂颈",
+     "declared_chars": 100,
+     "text": "凌晨一点的便利店只剩冷柜嗡鸣。闵玧其帽檐压低，拎着两杯热牛奶站在关东煮前，像只没睡醒的猫。你问他冰美式呢，他撇嘴：「胃抗议了。」说着把一杯推给你，嘴硬道顺手多拿的，却陪你坐在窗边喝完，才起身回作曲室。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 100,
+     "total_chars": 100
+    },
+    {
+     "no": 5,
+     "title": "初遇心动",
+     "scene": "摄影棚 · 拍摄间隙",
+     "appearance": "闵玧其，造型精致，目光直直望进镜头；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "摄影棚柔光刺眼，闵玧其拍完一组就躲到角落的钢琴边，指尖漫不经心敲出一段旋律。你抱着水靠近，他没抬头：「刚才那张别选，表情太假。」你说粉丝就爱这张，他轻哼一声，却把琴凳往外挪了挪，给你留出位置：「坐，听完这段再走。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 6,
+     "title": "初遇心动",
+     "scene": "游乐园 · 夜里",
+     "appearance": "闵玧其，抱着玩偶，笑得像个孩子；黑卫衣、耳机挂颈",
+     "declared_chars": 106,
+     "text": "游乐园彩灯晃眼，闵玧其抱着刚赢的玩偶，一脸生无可恋。投篮机前他连进十球，摊主都愣了，他却只淡淡道：「手感而已。」玩偶塞进你怀里，他别开脸：「太占地方，你拿着。」摩天轮升起时，他靠着舱壁打哈欠，膝盖却一直贴着你的。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 7,
+     "title": "初遇心动",
+     "scene": "雪夜广场 · 圣诞前",
+     "appearance": "闵玧其，长大衣配围巾，呵气成白雾；黑卫衣、耳机挂颈",
+     "declared_chars": 109,
+     "text": "雪落在他的围巾上，闵玧其缩着脖子站在圣诞树下，活像怕冷的猫。你笑他，他从口袋掏出两个暖宝宝，拍一个在你掌心：「笑之前先捂手，冻僵了别找我。」广场钟声响起，他望着灯串，忽然低声说：「明年这时候，也来吧。我提前空出档期。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 109,
+     "total_chars": 109
+    },
+    {
+     "no": 8,
+     "title": "初遇心动",
+     "scene": "咖啡馆角落 · 角落",
+     "appearance": "闵玧其，毛衣袖口盖住手背，托腮看你；黑卫衣、耳机挂颈",
+     "declared_chars": 109,
+     "text": "咖啡馆角落，闵玧其毛衣袖口盖住手背，托腮盯着歌词本，冰美式只剩半杯冰。你凑过去看他划掉的一行，他下意识合本子，又慢慢推回来：「这句不顺，你读读。」你念完，他眼睛一亮，刷刷改了三个字，嘴上却说：「还行，比我那版强一点。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 109,
+     "total_chars": 109
+    },
+    {
+     "no": 9,
+     "title": "暧昧升温",
+     "scene": "山顶日出 · 清晨",
+     "appearance": "闵玧其，冲锋衣拉链拉到顶，眼里映着朝阳；黑卫衣、耳机挂颈",
+     "declared_chars": 105,
+     "text": "天没亮你就把闵玧其从作曲室拽上山，他一路眯着眼，像被吵醒的猫。云海翻开第一道光时，他忽然摘下一只耳机塞给你：「新写的，钢琴版，还没给任何人听。」旋律漫过山风，你听见副歌里藏着你的名字，他盯着远处，耳根慢慢红了。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 10,
+     "title": "暧昧升温",
+     "scene": "排练后台 · 深夜",
+     "appearance": "闵玧其，卸了一半妆，疲惫里带着满足；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "排练结束已是深夜，后台只剩化妆镜一圈灯。闵玧其卸了一半妆，蜷在沙发上睡着，怀里还抱着你的外套。你轻手轻脚抽走，他立刻睁眼，声音哑哑的：「忙完了？」他坐起来揉脸，嘴上说只是眯一会儿，桌上却摆着给你留的热牛奶，还温着。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 11,
+     "title": "暧昧升温",
+     "scene": "江边长椅 · 晚风",
+     "appearance": "闵玧其，把外套披在你肩上，自己只穿薄衫；黑卫衣、耳机挂颈",
+     "declared_chars": 102,
+     "text": "江风把你的头发吹乱，闵玧其脱下外套披到你肩上，自己只穿薄衫，冻得直缩脖子。你要还他，他按住衣角：「穿着，我脂肪比你厚。」沉默半晌，他望着对岸霓虹，忽然说：「他们起哄的时候，我没否认，你应该懂我的意思吧。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 12,
+     "title": "暧昧升温",
+     "scene": "音乐节草坪 · 黄昏",
+     "appearance": "闵玧其，T恤配墨镜，跟着音乐点头；黑卫衣、耳机挂颈",
+     "declared_chars": 105,
+     "text": "音乐节草坪人挤人，闵玧其戴着墨镜跟着节拍点头，嘴里却在挑台上混音的毛病：「低频糊了，可惜这首歌。」人群一涌，他顺手扣住你的手腕，力道不松不紧。散场后他也没放开，只淡淡解释：「人多，怕你丢了。……到了车边再说。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 13,
+     "title": "暧昧升温",
+     "scene": "家中客厅 · 电影夜",
+     "appearance": "闵玧其，家居服松垮，抱着抱枕靠过来；黑卫衣、耳机挂颈",
+     "declared_chars": 103,
+     "text": "老电影放到一半，闵玧其抱着抱枕靠过来，眼皮越来越沉，最后整颗头歪在你肩上，呼吸均匀得像猫打盹。你一动不敢动，他却在片尾曲里迷迷糊糊嘟囔：「别关，再陪我坐会儿。」醒来后他死不承认睡着，只把爆米花全推给你赔罪。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 14,
+     "title": "暧昧升温",
+     "scene": "婚礼花园 · 宾客席",
+     "appearance": "闵玧其，黑色西装笔挺，胸花别得端正；黑卫衣、耳机挂颈",
+     "declared_chars": 109,
+     "text": "朋友婚礼上，闵玧其穿着黑西装躲在花园角落，胸花别得端正，人却只想逃离敬酒。你端着果汁去救他，他接过一饮而尽：「谢了，欠你一次。」司仪请他即兴弹一曲，他坐上钢琴，弹的却是你手机铃声那段旋律，目光越过宾客，稳稳落在你身上。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 109,
+     "total_chars": 109
+    },
+    {
+     "no": 15,
+     "title": "暧昧升温",
+     "scene": "新家阳台 · 黄昏",
+     "appearance": "闵玧其，挽起袖子浇花，戒指在光下闪；黑卫衣、耳机挂颈",
+     "declared_chars": 104,
+     "text": "帮朋友温居那天，闵玧其挽起袖子在阳台浇花，手指上的银戒沾了水光。他望着晚霞，难得话多：「以后我的作曲室要朝南，钢琴靠窗，沙发够两个人躺。」你问另一个人是谁，他低头给绿植松土，半天才说：「你要是愿意，就是你。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 16,
+     "title": "暧昧升温",
+     "scene": "婴儿房 · 探望",
+     "appearance": "闵玧其，轻手轻脚，声音放得极低；黑卫衣、耳机挂颈",
+     "declared_chars": 104,
+     "text": "朋友家婴儿房里，小夜灯暖黄，闵玧其抱着宝宝僵得像块木头，连呼吸都放轻了。宝宝一哼唧，他立刻低声哼起没发表的旋律，拍背的节奏稳得像打节拍。孩子睡熟后他长舒一口气，望向你，声音极低：「原来哄人睡觉，比写歌还难。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 17,
+     "title": "告白恋爱",
+     "scene": "家庭公园 · 周末",
+     "appearance": "闵玧其，推着婴儿车，另一手牵着你；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "周末公园里，闵玧其替朋友推着婴儿车，另一只手却一直空着，像在等什么。风筝线缠上树枝，你踮脚去解，他从身后扶住你的腰，低声道：「别晃。」落地后他没松手，十指慢慢扣紧：「好感都九十了，还让我等？从今天起，做我女朋友。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 18,
+     "title": "告白恋爱",
+     "scene": "多年后老街 · 傍晚",
+     "appearance": "闵玧其，鬓角微霜，牵你的手依然很紧；黑卫衣、耳机挂颈",
+     "declared_chars": 105,
+     "text": "告白后第一次约会，他带你回少年时常混的老街，路过露天球场就走不动道。闵玧其脱下外套投了三个三分，球网唰唰响，他喘着气回头：「以前就想，带喜欢的人来这儿看看。」街边小店老板认出他，多送了一串鱼饼，他全夹进你碗里。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 19,
+     "title": "告白恋爱",
+     "scene": "清晨练习室 · 晨光",
+     "appearance": "闵玧其，运动服微湿，额发贴在眉间；黑卫衣、耳机挂颈",
+     "declared_chars": 105,
+     "text": "清晨练习室里，闵玧其刚打完球回来，运动服微湿，额发贴在眉间。成员们起哄问你是谁，他把冰美式塞进你手里，语气平平：「我女朋友，以后见她跟见我一样。」说完自己先别开脸，耳根通红，还不忘补一句：「别逗她，她脸皮薄。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 20,
+     "title": "告白恋爱",
+     "scene": "雨后街道 · 雨停",
+     "appearance": "闵玧其，撑着透明伞，肩头沾了水珠；黑卫衣、耳机挂颈",
+     "declared_chars": 106,
+     "text": "雨刚停，闵玧其撑着透明伞走在外侧，自己半边肩膀全湿了。你把伞往他那边推，他又推回来：「我淋习惯了，你别感冒。」水洼映着路灯，他忽然停下，从口袋摸出湿了一角的歌词纸：「昨晚写的，副歌是你。回去弹给你听，只弹给你。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 21,
+     "title": "告白恋爱",
+     "scene": "公司天台 · 夕阳",
+     "appearance": "闵玧其，外套搭在肩上，侧脸被夕阳镀金；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "公司天台夕阳正好，闵玧其外套搭在肩上，眯着眼靠栏杆晒太阳，像只充电的猫。你把冰美式贴到他脸颊，他吓得一抖，却顺手握住你的手腕不放：「偷袭制作人，胆子不小。」晚风吹过，他把你拉到身边，低声说新专辑的隐藏曲，写的是你。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 22,
+     "title": "告白恋爱",
+     "scene": "录音棚 · 深夜",
+     "appearance": "闵玧其，戴着监听耳机，手指轻敲节拍；黑卫衣、耳机挂颈",
+     "declared_chars": 108,
+     "text": "录音棚里暖黄灯亮着，闵玧其戴着监听耳机，手指轻敲节拍，严格得像换了个人。副歌缺一句和声，他忽然摘下耳机看你：「你来唱，就一句。」你紧张到跑调，他却没喊停，录完回放三遍，嘴角压不住：「留着。以后这首歌，有你的声音了。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 108,
+     "total_chars": 108
+    },
+    {
+     "no": 23,
+     "title": "告白恋爱",
+     "scene": "海边公路 · 兜风",
+     "appearance": "闵玧其，衬衫袖口卷起，笑得眼睛弯弯；黑卫衣、耳机挂颈",
+     "declared_chars": 102,
+     "text": "海边公路风大，闵玧其卷起衬衫袖口，单手扶方向盘，另一只手被你牵着也不抽走。车载音响放着他少年时爱的歌，他跟着哼，笑得眼睛弯起来。红灯时他侧头看你：「以后巡演结束，就这样开车兜风，不用说话也行，你在就行。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 24,
+     "title": "告白恋爱",
+     "scene": "宿舍厨房 · 晚餐",
+     "appearance": "闵玧其，系着围裙，鼻尖沾了一点面粉；黑卫衣、耳机挂颈",
+     "declared_chars": 109,
+     "text": "宿舍厨房里，闵玧其系着围裙炖排骨，鼻尖沾了一点面粉，自己毫无察觉。你伸手替他擦，他僵住半秒，锅铲都忘了翻。回过神他清清嗓子：「尝尝咸淡，制作人出品，概不退货。」你说好吃，他立刻盛了满满一碗，嘴上却道：「也就一般水平。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 109,
+     "total_chars": 109
+    },
+    {
+     "no": 25,
+     "title": "热恋磨合",
+     "scene": "舞台侧幕 · 巡演夜",
+     "appearance": "闵玧其，舞台装闪着细钻，耳返线垂在颈侧；黑卫衣、耳机挂颈",
+     "declared_chars": 106,
+     "text": "巡演夜的视频接通时，闵玧其刚下舞台，耳返线还垂在颈边，妆被汗晕开一角。他靠着侧幕的箱子喘气，第一句却是：「吃晚饭没？」你讲起日常琐事，他眯着眼听，像猫听雨声。工作人员催他卸妆，他摆摆手：「再五分钟，她还没说完。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 26,
+     "title": "热恋磨合",
+     "scene": "旧书店 · 午后",
+     "appearance": "闵玧其，捧着旧书，睫毛在光里轻轻颤；黑卫衣、耳机挂颈",
+     "declared_chars": 102,
+     "text": "旧书店里，闵玧其正翻一本绝版乐谱，你的电话打来，声音哑得不像话。他合上书就往外走，乐谱都忘了买。半小时后他拎着粥和药出现在你家门口，额发被汗打湿，嘴上埋怨：「病了不早说。」手却先探你的额头，眉头皱得死紧。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 27,
+     "title": "热恋磨合",
+     "scene": "樱花小路 · 纪念日",
+     "appearance": "闵玧其，浅色风衣，伸手替你拂去花瓣；黑卫衣、耳机挂颈",
+     "declared_chars": 103,
+     "text": "纪念日那天，他带你回到樱花小路，花瓣落了满肩。闵玧其从口袋摸出一枚U盘，塞进你掌心时手指有点抖：「这一年写的歌，小样都在里面，没发表的也算。」你问为什么，他望着花雨，声音低下去：「因为每首的灵感，都是你。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 28,
+     "title": "热恋磨合",
+     "scene": "深夜便利店 · 凌晨",
+     "appearance": "闵玧其，棒球帽压低，提着两杯热牛奶；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "冷战第三天，你们在凌晨的便利店撞个正着。闵玧其拎着热牛奶站在冷柜前，沉默得像块冰。你转身要走，他一把拉住你的袖口，半天憋出一句：「是我忙到忘了回消息，对不起。」他把牛奶塞给你，声音发涩：「别不理我，我受不了这个。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 29,
+     "title": "热恋磨合",
+     "scene": "摄影棚 · 拍摄日",
+     "appearance": "闵玧其，造型精致，目光直直望进镜头；黑卫衣、耳机挂颈",
+     "declared_chars": 106,
+     "text": "摄影棚拍摄间隙，你盯着监视器里他和搭档的合影，酸得没说话。闵玧其走过来，顺着你的目光看了一眼，忽然笑了：「吃醋了？」他把冰美式递给你，压低声音：「镜头前是工作，镜头外，我只看你。」说完还故意把椅子拖到你身边坐下。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 30,
+     "title": "热恋磨合",
+     "scene": "游乐园 · 夜场",
+     "appearance": "闵玧其，抱着玩偶，笑得像个孩子；黑卫衣、耳机挂颈",
+     "declared_chars": 102,
+     "text": "游乐园夜场人声鼎沸，闵玧其捂着耳朵跟在你身后，满脸写着想回家。你指着过山车，他脸色一变，却还是排进了队伍。下来时他腿都软了，抱着玩偶靠在你肩上喘气：「这辈子陪你坐这一次，够意思了吧。」手却一直没松开你的。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 31,
+     "title": "热恋磨合",
+     "scene": "雪夜广场 · 圣诞夜",
+     "appearance": "闵玧其，长大衣配围巾，呵气成白雾；黑卫衣、耳机挂颈",
+     "declared_chars": 106,
+     "text": "又是一年雪夜广场，闵玧其围着你织的围巾，针脚歪歪扭扭，他却戴得理直气壮。圣诞树灯亮起，他从大衣口袋摸出两张机票：「巡演结束，陪我去看海，就我们俩。」雪落在他睫毛上，他眨眨眼，难得直白：「这一年，谢谢你没放弃我。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 32,
+     "title": "热恋磨合",
+     "scene": "咖啡馆角落 · 午后",
+     "appearance": "闵玧其，毛衣袖口盖住手背，托腮看你；黑卫衣、耳机挂颈",
+     "declared_chars": 104,
+     "text": "咖啡馆角落，你把他的冰美式推远，板着脸谈健康：「再熬夜写歌，我就把作曲室门锁了。」闵玧其托腮听完，居然点头：「行，十二点前回家，咖啡一天一杯。」他伸出小指勾住你的，猫似的眯起眼：「你监督，我执行。说到做到。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 33,
+     "title": "求婚婚礼",
+     "scene": "山顶日出 · 清晨",
+     "appearance": "闵玧其，冲锋衣拉链拉到顶，眼里映着朝阳；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "山顶日出时，闵玧其忽然单膝跪下，冲锋衣口袋里摸出的戒指在晨光里发亮。他准备了一肚子话，开口只剩一句：「感情到九十九了，我不想再等。嫁给我。」手机里放着他为你写的钢琴曲，你含泪点头，他起身抱住你，手抖得像第一次上台。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 34,
+     "title": "求婚婚礼",
+     "scene": "排练后台 · 婚礼当天",
+     "appearance": "闵玧其，卸了一半妆，疲惫里带着满足；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "婚礼当天，后台化妆镜一圈灯亮着，闵玧其对着镜子小声练宣誓词，卸妆棉还攥在手里。你推门偷看，他吓得把词卡藏到身后，耳根通红：「新娘不许提前见新郎，规矩懂不懂？」嘴上赶人，手却替你理好头纱，声音软下来：「今天真好看。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 35,
+     "title": "求婚婚礼",
+     "scene": "江边长椅 · 婚后夜",
+     "appearance": "闵玧其，把外套披在你肩上，自己只穿薄衫；黑卫衣、耳机挂颈",
+     "declared_chars": 107,
+     "text": "婚后第一夜，你们逃开宴席，坐在江边长椅上看霓虹。闵玧其把外套披到你肩上，自己冻得缩脖子，还嘴硬说不冷。你靠上他的肩，他望着江水，难得规划起来：「作曲室留一间儿童房，钢琴以后教孩子弹。」说完自己先笑了，像只餍足的猫。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 36,
+     "title": "求婚婚礼",
+     "scene": "音乐节草坪 · 黄昏",
+     "appearance": "闵玧其，T恤配墨镜，跟着音乐点头；黑卫衣、耳机挂颈",
+     "declared_chars": 102,
+     "text": "音乐节黄昏，闵玧其摘下墨镜走上台，坐在钢琴前弹起求婚那首曲子。大屏幕切到草坪上的你，他对着话筒只说了一句：「这首歌的主人，今天也在。」全场起哄，他低头笑，无名指的戒指在琴键上闪光，旋律里全是藏不住的得意。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 37,
+     "title": "婚后怀孕",
+     "scene": "家中客厅 · 深夜",
+     "appearance": "闵玧其，家居服松垮，抱着抱枕靠过来；黑卫衣、耳机挂颈",
+     "declared_chars": 105,
+     "text": "孕期半夜，你忽然想吃酸梅，闵玧其二话不说从沙发上爬起来，家居服都没换就往外冲。投影幕布还放着老电影，他拎着满满一袋回来，额头带汗，挨个摆到你面前：「酸的都在这儿，慢慢挑。」你靠在他怀里吃，他的手一直护在你腰侧。",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 38,
+     "title": "婚后怀孕",
+     "scene": "婚礼花园 · 午后",
+     "appearance": "闵玧其，黑色西装笔挺，胸花别得端正；黑卫衣、耳机挂颈",
+     "declared_chars": 104,
+     "text": "朋友婚礼的花园里，白玫瑰拱门下阳光正好，你孕肚已微微隆起。闵玧其穿着黑西装寸步不离，替你挡开敬酒的人，果汁都换成温水。有人笑他紧张，他也不恼，手掌轻轻覆上你的肚子：「里面这个，比我的新专辑还重要，当然紧张。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 39,
+     "title": "生子日常",
+     "scene": "新家阳台 · 黄昏",
+     "appearance": "闵玧其，挽起袖子浇花，戒指在光下闪；黑卫衣、耳机挂颈",
+     "declared_chars": 104,
+     "text": "孩子出生后，新家阳台成了父子俩的领地。闵玧其挽起袖子浇花，宝宝在婴儿车里咿呀，他立刻放下水壶，哼起哄睡的旋律，节奏稳得像节拍器。你靠在门边看，他回头，声音放得极轻：「别出声，快睡着了。今晚我陪夜，你去补觉。」",
+     "modes": null,
+     "stage": {
+      "label": "生子家庭",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 40,
+     "title": "白头相守",
+     "scene": "婴儿房 · 深夜",
+     "appearance": "闵玧其，轻手轻脚，声音放得极低；黑卫衣、耳机挂颈",
+     "declared_chars": 99,
+     "text": "多年后，婴儿房里睡着的是孙辈，小夜灯依旧暖黄。闵玧其轻手轻脚替孩子掖好被角，头发已白，动作还是当年的小心。回房路上他牵住你的手，慢慢走，忽然笑道：「这辈子歌写了不少，最得意的作品，是跟你过的日子。」",
+     "modes": null,
+     "stage": {
+      "label": "白头相守",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title": "j-hope（郑号锡）个人线 · 阳光舞者",
+   "type": "personal",
+   "member": "j-hope",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇心动",
+     "scene": "深夜便利店 · 深夜",
+     "appearance": "郑号锡，棒球帽压低，提着两杯热牛奶；亮黄外套、棒球帽",
+     "declared_chars": 102,
+     "text": "凌晨一点，你在便利店对着关东煮发呆，身后先传来郑号锡标志性的笑声。他压低棒球帽，把两杯热牛奶按大小排齐，推给你一杯：「练舞练到现在，补点能量吧。你的脸色，比冷柜灯还白。」你接过时，他又细心替你撕开吸管纸。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 2,
+     "title": "初遇心动",
+     "scene": "摄影棚 · 拍摄间隙",
+     "appearance": "郑号锡，造型精致，目光直直望进镜头；亮黄外套、棒球帽",
+     "declared_chars": 94,
+     "text": "摄影棚里他刚拍完一组时尚大片，亮黄外套的拉链都对得整整齐齐。你递水时手抖，他立刻扶住瓶身，笑着凑近看预览图：「这张角度好，留着。倒是你，站了三小时，鞋带都松了还没发现？」说完蹲下替你系紧。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 3,
+     "title": "初遇心动",
+     "scene": "游乐园 · 夜里",
+     "appearance": "郑号锡，抱着玩偶，笑得像个孩子；亮黄外套、棒球帽",
+     "declared_chars": 94,
+     "text": "摩天轮升到最高处，郑号锡抱着刚赢来的玩偶，笑得比彩灯还亮。他把玩偶的耳朵摆正，塞进你怀里：「它归你了，名字你取。以后我忙巡演，就让它替我陪你排队买冰淇淋。」舱门打开时，他先伸手护住你的头。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 4,
+     "title": "初遇心动",
+     "scene": "雪夜广场 · 雪夜",
+     "appearance": "郑号锡，长大衣配围巾，呵气成白雾；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "雪落在他的长大衣和围巾上，他却先检查你的手套戴没戴好。圣诞树下，他呵着白气笑：「冷就把手放我口袋，我口袋里有暖宝宝，还有刚买的栗子。」你伸手进去，果然摸到温热的纸袋，他得意地扬起眉毛。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 5,
+     "title": "初遇心动",
+     "scene": "咖啡馆角落 · 午后",
+     "appearance": "郑号锡，毛衣袖口盖住手背，托腮看你；亮黄外套、棒球帽",
+     "declared_chars": 91,
+     "text": "咖啡馆角落，他托腮看你改行程表，毛衣袖口盖住手背。见你把他的休息日又划掉，他敲敲桌面：「舞蹈队长申请休假半天，理由是陪某人喝完这杯拿铁。」拉花还没散，他已经把你的杯子转到顺手的方向。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 6,
+     "title": "初遇心动",
+     "scene": "山顶日出 · 清晨",
+     "appearance": "郑号锡，冲锋衣拉链拉到顶，眼里映着朝阳；亮黄外套、棒球帽",
+     "declared_chars": 90,
+     "text": "爬到山顶时天刚亮，他冲锋衣拉链拉到顶，气喘吁吁还不忘数人头、查水壶。第一缕光落下来，他张开双臂大笑：「我是你的希望，今天也把好运分你一半！」你拍下他逆光的背影，他回头喊你一起入镜。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 7,
+     "title": "初遇心动",
+     "scene": "排练后台 · 演出后",
+     "appearance": "郑号锡，卸了一半妆，疲惫里带着满足；亮黄外套、棒球帽",
+     "declared_chars": 89,
+     "text": "排练后台一排服装架，他卸了一半妆，仍逐件检查队友的演出服扣子。你递上毛巾，他接过却先擦你额角的汗：「你跑前跑后，比我跳完整场还累。」化妆镜的灯泡映着他疲惫的笑，他把椅子让给了你。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 8,
+     "title": "初遇心动",
+     "scene": "江边长椅 · 晚风里",
+     "appearance": "郑号锡，把外套披在你肩上，自己只穿薄衫；亮黄外套、棒球帽",
+     "declared_chars": 89,
+     "text": "江边长椅上晚风发凉，他把亮黄外套披到你肩上，自己只穿薄衫，还装作不冷地抖腿打拍子。你要还给他，他按住衣角：「穿着吧，你感冒了，谁陪我看江景？」对岸霓虹碎在水里，他悄悄坐近了一点。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 9,
+     "title": "暧昧升温",
+     "scene": "音乐节草坪 · 黄昏",
+     "appearance": "郑号锡，T恤配墨镜，跟着音乐点头；亮黄外套、棒球帽",
+     "declared_chars": 87,
+     "text": "音乐节草坪上人群跟着节奏摇摆，他戴着墨镜点头，忽然把一只耳机塞给你，跟着副歌跳起即兴舞步。晚霞烧红半边天，他拉你转了个圈，笑声盖过音响：「这段我编的，只跳给你看，记住了吗？」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 10,
+     "title": "暧昧升温",
+     "scene": "家中客厅 · 夜里",
+     "appearance": "郑号锡，家居服松垮，抱着抱枕靠过来；亮黄外套、棒球帽",
+     "declared_chars": 96,
+     "text": "家中客厅放着老电影，他抱着抱枕靠过来，家居服松松垮垮，却把茶几上的零食按口味排成一排。电影放到告白戏，他忽然小声说：「换成我，肯定排练一百遍，还要先检查戒指盒有没有摆正。」你笑他，他耳根发红。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 11,
+     "title": "暧昧升温",
+     "scene": "婚礼花园 · 午后",
+     "appearance": "郑号锡，黑色西装笔挺，胸花别得端正；亮黄外套、棒球帽",
+     "declared_chars": 91,
+     "text": "朋友的婚礼花园里，他一身黑西装，胸花别得端正，还帮新郎检查了三遍领结。白玫瑰拱门下，他站在你身旁低声问：「你喜欢这种花吗？记下来，以后用得上。」你装作没听懂，他却认真记进手机备忘录。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 12,
+     "title": "暧昧升温",
+     "scene": "新家阳台 · 黄昏",
+     "appearance": "郑号锡，挽起袖子浇花，戒指在光下闪；亮黄外套、棒球帽",
+     "declared_chars": 93,
+     "text": "新家阳台帮朋友搬家，他挽起袖子浇花，戒指道具在光下闪——那是下午拍摄没摘的。他把绿植按高矮排齐，又量了量栏杆间距：「以后我们的阳台，要留一块地方给你晒太阳。」说完自己先笑，笑里全是认真。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 13,
+     "title": "暧昧升温",
+     "scene": "婴儿房 · 午后",
+     "appearance": "郑号锡，轻手轻脚，声音放得极低；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "帮姐姐布置婴儿房，他轻手轻脚，连说话都压低八度。小夜灯下他把小衣服叠成豆腐块，按颜色排好，忽然感叹：「小孩子的东西真多，以后我肯定是个整理狂爸爸。」你逗他想太远，他却把摇篮检查了两遍。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 14,
+     "title": "暧昧升温",
+     "scene": "家庭公园 · 周末午后",
+     "appearance": "郑号锡，推着婴儿车，另一手牵着你；亮黄外套、棒球帽",
+     "declared_chars": 90,
+     "text": "家庭公园里他推着姐姐家的婴儿车，另一手还不忘牵你避开水洼。风筝飞得老高，他仰头大笑，又低头确认遮阳棚角度：「太阳晒到宝宝了，换这边。」路人夸他细心，他回头冲你眨眼，像在提前交答卷。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 15,
+     "title": "暧昧升温",
+     "scene": "多年后老街 · 傍晚",
+     "appearance": "郑号锡，鬓角微霜，牵你的手依然很紧；亮黄外套、棒球帽",
+     "declared_chars": 91,
+     "text": "多年后老街的招牌还在，他牵着你慢慢走，鬓边沾了不知哪蹭的白灰，你笑他像提前老了。他不恼，反而握紧你的手：「真老了也这样牵，你走慢点，我就陪你走慢点。」路灯亮起，他替你把围巾重新系好。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 16,
+     "title": "暧昧升温",
+     "scene": "清晨练习室 · 清晨",
+     "appearance": "郑号锡，运动服微湿，额发贴在眉间；亮黄外套、棒球帽",
+     "declared_chars": 96,
+     "text": "清晨练习室，落地镜映着晨光，他运动服微湿，额发贴在眉间，正带队抠最后一个八拍。见你站在门口，他立刻喊休息，跑来把你的包按位置放好：「舞蹈队长的规矩，先热身，再心动。」他笑，你的心跳却不听规矩。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 17,
+     "title": "告白恋爱",
+     "scene": "雨后街道 · 雨后",
+     "appearance": "郑号锡，撑着透明伞，肩头沾了水珠；亮黄外套、棒球帽",
+     "declared_chars": 91,
+     "text": "雨后街道水洼映着路灯，他撑着透明伞，肩头沾了水珠，伞面大半偏向你。好感越过九十的这一刻，他收起笑声，认真看着你：「我喜欢你，想正式牵你的手，不只是过马路的时候。」你点头，他笑出声来。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 18,
+     "title": "告白恋爱",
+     "scene": "公司天台 · 黄昏",
+     "appearance": "郑号锡，外套搭在肩上，侧脸被夕阳镀金；亮黄外套、棒球帽",
+     "declared_chars": 90,
+     "text": "公司天台晚风吹过栏杆，他外套搭在肩上，侧脸被夕阳镀金。告白后的第一天，他把你们的合照设成壁纸，又逐个检查你手机里的紧急联系人：「以后晚归先打给我，我是你的希望，也是你的专车司机。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 19,
+     "title": "告白恋爱",
+     "scene": "录音棚 · 录音间隙",
+     "appearance": "郑号锡，戴着监听耳机，手指轻敲节拍；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "录音棚里他戴着监听耳机，手指轻敲节拍，录完自己的部分还留下来陪你加班。隔音墙包着暖黄灯，他把耳机分你一半，哼起新写的旋律：「这首歌的灵感是你，副歌那句希望，是写给你的。」你靠上他的肩。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 20,
+     "title": "告白恋爱",
+     "scene": "海边公路 · 午后",
+     "appearance": "郑号锡，衬衫袖口卷起，笑得眼睛弯弯；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "海边公路咸风吹得衣角猎猎作响，他卷起衬衫袖口，沿着沙滩倒退着走，眼睛弯弯地看你。浪花追上来，他一把拉你跳开，笑声洒了一路：「跟我在一起，每天都要像跳舞一样开心，我负责编排，你负责笑。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 21,
+     "title": "告白恋爱",
+     "scene": "宿舍厨房 · 傍晚",
+     "appearance": "郑号锡，系着围裙，鼻尖沾了一点面粉；亮黄外套、棒球帽",
+     "declared_chars": 91,
+     "text": "宿舍厨房锅里咕嘟冒泡，他系着围裙，鼻尖沾了面粉，还把调料瓶按高矮排队。你尝了一口他煮的汤，他紧张地盯着你的表情：「怎么样？舞蹈队长跨界当厨师，及格吗？」你竖起拇指，他高兴得转了个圈。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 22,
+     "title": "告白恋爱",
+     "scene": "舞台侧幕 · 演出前",
+     "appearance": "郑号锡，舞台装闪着细钻，耳返线垂在颈侧；亮黄外套、棒球帽",
+     "declared_chars": 94,
+     "text": "舞台侧幕人声鼎沸，他舞台装闪着细钻，耳返线垂在颈侧，上台前逐个检查队友的鞋带和耳返。轮到你时，他握了握你的手，低声说：「在台下看着我，我的每一个动作，都有你陪我练的影子。」聚光灯切开黑暗。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 23,
+     "title": "告白恋爱",
+     "scene": "旧书店 · 午后",
+     "appearance": "郑号锡，捧着旧书，睫毛在光里轻轻颤；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "旧书店木架间飘着纸香，他捧着一本舞蹈图册，睫毛在光里轻颤，忽然抽出一本时尚杂志递给你：「这套配色适合你，下次约会穿给我看。」午后光斑落在书页上，他把你散落的书签夹回原处，细心得不像话。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 24,
+     "title": "告白恋爱",
+     "scene": "樱花小路 · 春日午后",
+     "appearance": "郑号锡，浅色风衣，伸手替你拂去花瓣；亮黄外套、棒球帽",
+     "declared_chars": 90,
+     "text": "樱花小路花瓣落在肩头，他伸手替你拂去，却留下一片别在你发间，浅色风衣被风吹起。他退后两步打量，满意地点头：「时尚总监认证，今天的你满分。」你追着要摘，他笑着跑开，又回头牵住你的手。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 25,
+     "title": "热恋磨合",
+     "scene": "深夜便利店 · 深夜",
+     "appearance": "郑号锡，棒球帽压低，提着两杯热牛奶；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "深夜便利店里你们为巡演行程吵了一架，他把热牛奶排了又排，半天才开口：「我不是不想陪你，是怕跳不好，对不起观众，也对不起你。」冷柜灯雪白，他把关东煮推到你面前：「先吃，吃完我改行程表。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 26,
+     "title": "热恋磨合",
+     "scene": "摄影棚 · 拍摄间隙",
+     "appearance": "郑号锡，造型精致，目光直直望进镜头；亮黄外套、棒球帽",
+     "declared_chars": 93,
+     "text": "摄影棚拍摄间隙，他造型精致，却蹲在地上帮你整理散落的道具箱，按标签一一归位。快门声里他抬头笑：「你生病还来盯场，我只能把你的活干完，你才肯休息。」他把外套垫在你椅背上，催你闭眼睡一会儿。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 27,
+     "title": "热恋磨合",
+     "scene": "游乐园 · 夜里",
+     "appearance": "郑号锡，抱着玩偶，笑得像个孩子；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "游乐园里异地巡演的视频接通，他抱着玩偶站在摩天轮下，彩灯在他身后闪烁。「想你了，」他对着镜头笑，笑声有点哑，「等我回来，陪你把每个项目都坐一遍，队长说话算话。」你隔着屏幕摸了摸他的脸。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 28,
+     "title": "热恋磨合",
+     "scene": "雪夜广场 · 雪夜",
+     "appearance": "郑号锡，长大衣配围巾，呵气成白雾；亮黄外套、棒球帽",
+     "declared_chars": 91,
+     "text": "雪夜广场你发着低烧，他推掉聚会赶来，长大衣上落满雪，怀里抱着药和粥。圣诞树下他把围巾一圈圈绕好，检查你额头的温度：「你快点好，我什么都答应你，包括陪你堆那个丑雪人。」你靠在他怀里笑。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 29,
+     "title": "热恋磨合",
+     "scene": "咖啡馆角落 · 午后",
+     "appearance": "郑号锡，毛衣袖口盖住手背，托腮看你；亮黄外套、棒球帽",
+     "declared_chars": 92,
+     "text": "咖啡馆角落纪念日，他托腮看你，毛衣袖口盖住手背，桌上摆着他亲手拼的相册，照片按日期排得整整齐齐。爵士乐低回，他翻到初遇那页：「谢谢你陪我从心动走到现在，以后每一页，我都想和你一起排。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 30,
+     "title": "热恋磨合",
+     "scene": "山顶日出 · 清晨",
+     "appearance": "郑号锡，冲锋衣拉链拉到顶，眼里映着朝阳；亮黄外套、棒球帽",
+     "declared_chars": 93,
+     "text": "山顶日出云海翻涌，他拉链拉到顶，眼里映着朝阳，忽然从背包里掏出两双同款登山鞋的鞋带，编成手链系在你腕上：「爬山要一步一步，日子也是。累了就说，我背你一段，跳舞的人腿有劲。」你笑着靠向他。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 31,
+     "title": "热恋磨合",
+     "scene": "排练后台 · 演出后",
+     "appearance": "郑号锡，卸了一半妆，疲惫里带着满足；亮黄外套、棒球帽",
+     "declared_chars": 94,
+     "text": "排练后台他卸了一半妆，疲惫里带着满足，还在逐件核对演出服清单。你把他的名字从加班表上划掉，他愣住，随即笑出声：「被女朋友强制休息，舞蹈队长服从命令。」他枕着你的肩，在化妆镜的灯光里睡着了。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 32,
+     "title": "热恋磨合",
+     "scene": "江边长椅 · 夜里",
+     "appearance": "郑号锡，把外套披在你肩上，自己只穿薄衫；亮黄外套、棒球帽",
+     "declared_chars": 91,
+     "text": "江边长椅夜里安静，他把外套披在你肩上，自己只穿薄衫，数着对岸的霓虹灯，一盏一盏。忽然他说：「感情到九十九了，我不想只当你的希望，我想当你的家人。」江水拍岸，他握住你的手，掌心全是汗。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 33,
+     "title": "求婚婚礼",
+     "scene": "音乐节草坪 · 黄昏",
+     "appearance": "郑号锡，T恤配墨镜，跟着音乐点头；亮黄外套、棒球帽",
+     "declared_chars": 97,
+     "text": "音乐节草坪晚霞烧红半边天，他摘下墨镜，在人群的节奏里单膝跪下，戒指盒摆得端端正正，显然排练过无数遍。「嫁给我吧，我会把每一天都编成我们喜欢的样子。」你含泪点头，他起身抱你转了三圈，笑声冲上云霄。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 34,
+     "title": "求婚婚礼",
+     "scene": "家中客厅 · 夜里",
+     "appearance": "郑号锡，家居服松垮，抱着抱枕靠过来；亮黄外套、棒球帽",
+     "declared_chars": 98,
+     "text": "家中客厅婚后第一夜，沙发柔软，老电影放着，他抱着抱枕靠过来，把结婚证复印件、证件照按类别收进文件夹，贴上标签。你笑他新婚夜还整理，他亲了亲你的额头：「家要整整齐齐，你要舒舒服服，这就是我的规矩。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    },
+    {
+     "no": 35,
+     "title": "求婚婚礼",
+     "scene": "婚礼花园 · 婚礼日",
+     "appearance": "郑号锡，黑色西装笔挺，胸花别得端正；亮黄外套、棒球帽",
+     "declared_chars": 96,
+     "text": "婚礼花园白玫瑰拱门下，他黑西装笔挺，胸花别得端正，宣誓前还低头检查你的裙摆有没有拖地。阳光透过纱幔，他握紧你的手：「从今天起，我的舞台分你一半，我的人生全归你。」亲友掌声如潮，他笑得眼睛发亮。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 36,
+     "title": "求婚婚礼",
+     "scene": "新家阳台 · 黄昏",
+     "appearance": "郑号锡，挽起袖子浇花，戒指在光下闪；亮黄外套、棒球帽",
+     "declared_chars": 96,
+     "text": "新家阳台绿植爬满栏杆，他挽起袖子浇花，婚戒在晚霞里闪。他把阳台分成你的读书角和他的拉伸区，中间留出两人份的椅子：「以后吵架也坐这里吵，吵完一起看晚霞，不许分房。」你把水壶递给他，他接得稳稳的。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 37,
+     "title": "婚后怀孕",
+     "scene": "婴儿房 · 夜里",
+     "appearance": "郑号锡，轻手轻脚，声音放得极低；亮黄外套、棒球帽",
+     "declared_chars": 93,
+     "text": "婴儿房小夜灯暖黄，他轻手轻脚组装摇篮，说明书看了三遍，螺丝按大小排成一排。你摸着肚子看他忙，他抬头笑，声音放得极低：「宝宝还没出生，爸爸先把房间整理好，这是我们家的传统。」摇篮轻轻晃动。",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 38,
+     "title": "婚后怀孕",
+     "scene": "家庭公园 · 周末午后",
+     "appearance": "郑号锡，推着婴儿车，另一手牵着你；亮黄外套、棒球帽",
+     "declared_chars": 94,
+     "text": "家庭公园草坪上风筝高飞，他推着空婴儿车练习转弯，另一手牵着你，步子放得极慢。孩子们的笑声清脆，他检查遮阳棚和刹车，一本正经：「提前演练，到时候不能手忙脚乱。」你笑他，他却把你的手握得更紧。",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 39,
+     "title": "生子日常",
+     "scene": "多年后老街 · 多年后",
+     "appearance": "郑号锡，鬓角微霜，牵你的手依然很紧；亮黄外套、棒球帽",
+     "declared_chars": 96,
+     "text": "多年后老街，孩子骑着小车在前面跑，他鬓角微霜，牵你的手依然很紧，另一只手提着按清单买齐的菜。熟悉的招牌还在，他冲孩子喊：「慢点，爸爸的舞蹈课还没教你呢！」笑声追着晚风，你看着父子俩，心里踏实。",
+     "modes": null,
+     "stage": {
+      "label": "生子家庭",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 40,
+     "title": "白头相守",
+     "scene": "清晨练习室 · 清晨",
+     "appearance": "郑号锡，运动服微湿，额发贴在眉间；亮黄外套、棒球帽",
+     "declared_chars": 98,
+     "text": "清晨练习室落地镜映着晨光，头发白了的他运动服微湿，额发贴在眉间，慢慢带你做拉伸，动作一丝不苟。地板还带着昨夜的温度，他扶着你的腰笑：「跳了一辈子舞，最后这支慢舞，只和你跳。」镜子里，你们靠在一起。",
+     "modes": null,
+     "stage": {
+      "label": "白头相守",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 98,
+     "total_chars": 98
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "title": "Jimin（朴智旻）个人线 · 细腻舞者",
+   "type": "personal",
+   "member": "Jimin",
+   "retired": false,
+   "intro": "性格：细腻舞者；爱好：现代舞与甜点；说话方式：温柔撒娇，眼神最会说话，对自己要求高。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇心动",
+     "scene": "雪夜广场 · 初雪夜",
+     "appearance": "朴智旻，长大衣配围巾，呵气成白雾",
+     "declared_chars": 96,
+     "text": "广场地面结了薄冰，你刚迈步就打滑，朴智旻一把托住你的手肘，另一只手还护着热可可没洒。他低头看你的鞋，眉头皱起来：「这种鞋底最会骗人，慢慢走，扶着我。」雪落在他围巾上，他却先替你拂掉肩头那一片。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 2,
+     "title": "初遇心动",
+     "scene": "咖啡馆角落 · 午后",
+     "appearance": "朴智旻，毛衣袖口盖住手背，托腮看你",
+     "declared_chars": 95,
+     "text": "他把草莓蛋糕推过来，奶油尖被他小心转到朝你的方向：「上次你盯着橱窗看了三次，我猜你喜欢这个。」你惊讶他记得，他托着腮笑，袖口盖住半只手：「我看人很仔细的，尤其是……算了，先吃，凉了不好吃。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 3,
+     "title": "初遇心动",
+     "scene": "山顶日出 · 清晨",
+     "appearance": "朴智旻，冲锋衣拉链拉到顶，眼里映着朝阳",
+     "declared_chars": 93,
+     "text": "爬到山顶时你喘得说不出话，他却像刚热完身，递水时还不忘把瓶盖拧松。太阳升起来，他眯着眼看云海，忽然小声说：「跳现代舞时我总想抓住这种光，今天……好像抓住了。」说完他自己先不好意思地笑了。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 4,
+     "title": "初遇心动",
+     "scene": "排练后台 · 演出后",
+     "appearance": "朴智旻，卸了一半妆，疲惫里带着满足",
+     "declared_chars": 89,
+     "text": "后台镜子前，他卸妆卸到一半就停下，对着镜子比划刚才转身的角度，嘴里念叨「这里慢了半拍」。你递湿巾，他才回神，眼睛弯起来：「被你看见我较真了。等我改完这一遍，请你吃布丁，好不好？」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 5,
+     "title": "初遇心动",
+     "scene": "江边长椅 · 夜晚",
+     "appearance": "朴智旻，把外套披在你肩上，自己只穿薄衫",
+     "declared_chars": 89,
+     "text": "江风把你的头发吹乱，他把外套披到你肩上，自己只剩薄衫，还嘴硬说不冷。你发现他手指冰凉，他立刻把手缩回去，撒娇似的嘟囔：「那你分我一点暖和嘛。」说着却把热饮先塞进你掌心，催你快喝。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 6,
+     "title": "初遇心动",
+     "scene": "音乐节草坪 · 黄昏",
+     "appearance": "朴智旻，T恤配墨镜，跟着音乐点头",
+     "declared_chars": 86,
+     "text": "音乐节人挤人，他始终站在你侧后方半步，别人撞过来先碰到他的肩。副歌响起，他跟着节拍轻轻晃，墨镜滑到鼻尖也不管，只问你：「这首的律动好听吗？我编舞时想借一下，你帮我记着点。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 7,
+     "title": "初遇心动",
+     "scene": "家中客厅 · 雨天",
+     "appearance": "朴智旻，家居服松垮，抱着抱枕靠过来",
+     "declared_chars": 94,
+     "text": "朋友聚会散了，雨还没停，他抱着抱枕坐在沙发另一头，脚尖无意识地打着拍子。老电影放到舞蹈片段，他忽然坐直，眼睛发亮地给你讲重心怎么转移，讲完又软下来：「我是不是话太多了？你困了就靠一会儿。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 8,
+     "title": "初遇心动",
+     "scene": "婚礼花园 · 午后",
+     "appearance": "朴智旻，黑色西装笔挺，胸花别得端正",
+     "declared_chars": 93,
+     "text": "来参加朋友婚礼，他西装笔挺，胸花却歪了一点，你伸手替他扶正，他站得笔直不敢动，耳朵慢慢红了。仪式上新人跳第一支舞，他小声点评步伐，又补一句：「以后我的婚礼，第一支舞一定要跳得比这还好。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 9,
+     "title": "暧昧升温",
+     "scene": "新家阳台 · 黄昏",
+     "appearance": "朴智旻，挽起袖子浇花，戒指在光下闪",
+     "declared_chars": 88,
+     "text": "你搬新家，他来帮忙，浇花浇得比你还认真，每盆都转个方向找光。银戒指在夕阳里一闪，他把多肉摆到你窗边最顺手的位置：「这盆最好养，你忙起来忘了，它也不怪你。忘了就叫我，我来救它。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 10,
+     "title": "暧昧升温",
+     "scene": "婴儿房 · 夜晚",
+     "appearance": "朴智旻，轻手轻脚，声音放得极低",
+     "declared_chars": 91,
+     "text": "朋友的宝宝睡着了，他踮着脚退出婴儿房，连关门都用两只手托着门锁。走廊里他才敢出声，压着嗓子笑：「小家伙抓我手指不放，力气好大。」他看着自己的手，又偷偷瞄你：「以后……没什么，走吧。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 11,
+     "title": "暧昧升温",
+     "scene": "家庭公园 · 周末",
+     "appearance": "朴智旻，推着婴儿车，另一手牵着你",
+     "declared_chars": 91,
+     "text": "帮朋友带娃逛公园，他推婴儿车推得稳稳的，过减速带还提前放慢。草坪上风筝线缠住你的手腕，他单手解开，顺势就没松手，装作若无其事地往前走。你看他，他眨眨眼：「路不平，我牵着比较安全嘛。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 12,
+     "title": "暧昧升温",
+     "scene": "多年后老街 · 傍晚",
+     "appearance": "朴智旻，鬓角微霜，牵你的手依然很紧",
+     "declared_chars": 90,
+     "text": "老街的甜品店还在，他熟门熟路点了两份年糕冰，记得你不要红豆。夕阳把他的鬓角染得发白，你笑他提前老了，他立刻凑近，委屈巴巴：「那你更要牵紧我，老人家走丢了怎么办？」手却先把你握牢了。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 13,
+     "title": "暧昧升温",
+     "scene": "清晨练习室 · 六点",
+     "appearance": "朴智旻，运动服微湿，额发贴在眉间",
+     "declared_chars": 94,
+     "text": "你六点路过练习室，灯已经亮了，他一个人对着镜子重复同一个落地动作，数到第十七遍才停。看见你，他喘着气笑，额发贴在眉间：「昨晚没跳准，睡不着。你来得正好，帮我看最后一遍，准了就请你吃早餐。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 14,
+     "title": "暧昧升温",
+     "scene": "雨后街道 · 夜晚",
+     "appearance": "朴智旻，撑着透明伞，肩头沾了水珠",
+     "declared_chars": 90,
+     "text": "雨停了，他还撑着伞，伞面大半偏在你这边，自己肩头湿了一片。你把伞推回去，他又推回来，两个人就这么推让了一路。路过水洼，他先跨过去回身伸手：「跳过来，我接着你，鞋湿了会难受一整天。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 15,
+     "title": "暧昧升温",
+     "scene": "公司天台 · 黄昏",
+     "appearance": "朴智旻，外套搭在肩上，侧脸被夕阳镀金",
+     "declared_chars": 90,
+     "text": "天台风大，他把外套搭在肩上，练了一下午的舞，坐下时腿还在轻轻抖。你问他累不累，他摇头，又老实承认：「累。可是刚才那段终于顺了。」他把头靠向你这边一点点：「借我靠五分钟，就五分钟。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 16,
+     "title": "暧昧升温",
+     "scene": "录音棚 · 深夜",
+     "appearance": "朴智旻，戴着监听耳机，手指轻敲节拍",
+     "declared_chars": 91,
+     "text": "录音棚里他戴着监听耳机，手指在膝盖上敲节拍，一句和声录了九遍。第十遍过关，他摘下耳机先看你，眼睛亮晶晶的：「听出来了吗？最后那个转音，我是想着你唱的。」说完他自己先捂住脸，笑出声来。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 17,
+     "title": "告白恋爱",
+     "scene": "海边公路 · 晴天",
+     "appearance": "朴智旻，衬衫袖口卷起，笑得眼睛弯弯",
+     "declared_chars": 90,
+     "text": "海边公路骑行，他骑得很慢，时不时回头确认你跟上没有，袖口卷到手肘。休息时他买了两支冰淇淋，把化得慢的那支给你，自己那支滴到手上也不在意，只认真问：「下个周末，你还愿意陪我出来吗？」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 18,
+     "title": "告白恋爱",
+     "scene": "宿舍厨房 · 傍晚",
+     "appearance": "朴智旻，系着围裙，鼻尖沾了一点面粉",
+     "declared_chars": 88,
+     "text": "他在厨房试做草莓大福，鼻尖沾了面粉还不知道，捏坏了三个，第四个才圆。他把最圆的那个捧到你面前，像交作业一样紧张：「我练了一下午，你尝尝。不好吃的话……我明天再练，不许安慰我。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 19,
+     "title": "告白恋爱",
+     "scene": "舞台侧幕 · 演出前",
+     "appearance": "朴智旻，舞台装闪着细钻，耳返线垂在颈侧",
+     "declared_chars": 94,
+     "text": "上台前三分钟，他在侧幕拉住你的手，耳返线垂在颈侧，掌心全是汗。「我排练了很久这句话，」他深吸一口气，眼睛一眨不眨，「我喜欢你。不是舞台上的那种喜欢，是想每天都见到你的那种。你……愿意吗？」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 20,
+     "title": "告白恋爱",
+     "scene": "旧书店 · 午后",
+     "appearance": "朴智旻，捧着旧书，睫毛在光里轻轻颤",
+     "declared_chars": 99,
+     "text": "好感走到九十那天，你们在旧书店躲雨，他捧着一本舞蹈图册，却半天没翻页。光斑落在他睫毛上，他忽然合上书，十指扣住你的手：「从今天起正式算，好不好？你的开心难过，都让我陪着。」你点头，他笑得肩膀都在抖。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 99,
+     "total_chars": 99
+    },
+    {
+     "no": 21,
+     "title": "告白恋爱",
+     "scene": "樱花小路 · 春日",
+     "appearance": "朴智旻，浅色风衣，伸手替你拂去花瓣",
+     "declared_chars": 93,
+     "text": "恋爱后第一次约会，他在樱花小路走得格外慢，花瓣落在你发间，他伸手拂掉，手指停留得比平时久。路边卖糖葫芦，他挑了最大的一串递给你，自己咬小串的，还理直气壮：「大的给你，我看着你吃就甜了。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 22,
+     "title": "告白恋爱",
+     "scene": "深夜便利店 · 凌晨",
+     "appearance": "朴智旻，棒球帽压低，提着两杯热牛奶",
+     "declared_chars": 91,
+     "text": "凌晨排练结束，他压低棒球帽溜进便利店，提着两杯热牛奶和你爱吃的布丁。店员多看他两眼，他就把你往身后藏，出了门才得意地晃晃袋子：「女朋友的夜宵，我亲自买的。快趁热喝，凉了我要心疼的。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 23,
+     "title": "告白恋爱",
+     "scene": "摄影棚 · 拍摄日",
+     "appearance": "朴智旻，造型精致，目光直直望进镜头",
+     "declared_chars": 89,
+     "text": "摄影棚里他对着镜头摆现代舞的延伸动作，摄影师喊停，他却自己要求重来：「刚才指尖没到位。」休息时他跑到你身边，把水递给你，小声撒娇：「刚才帅不帅？说帅，我就把最后一张拍得更好看。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 24,
+     "title": "告白恋爱",
+     "scene": "游乐园 · 夜晚",
+     "appearance": "朴智旻，抱着玩偶，笑得像个孩子",
+     "declared_chars": 95,
+     "text": "摩天轮升到最高处，他抱着刚赢来的玩偶，忽然安静下来，看着满城彩灯说：「以前我总怕自己不够好，练舞练到半夜。现在好像……有你在，我敢慢慢来了。」他把玩偶塞进你怀里：「这个给你，我有你就够了。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 25,
+     "title": "热恋磨合",
+     "scene": "雪夜广场 · 冬夜",
+     "appearance": "朴智旻，长大衣配围巾，呵气成白雾",
+     "declared_chars": 89,
+     "text": "你感冒发烧，他推掉聚会，半夜跑来送药和粥，围巾上全是雪。粥熬得太稠，他尝一口皱眉，转身要重做，你拉住他说就这样。他坐在床边盯着你吃完，才软声说：「快点好起来，我还欠你一支舞呢。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 26,
+     "title": "热恋磨合",
+     "scene": "咖啡馆角落 · 纪念日",
+     "appearance": "朴智旻，毛衣袖口盖住手背，托腮看你",
+     "declared_chars": 89,
+     "text": "纪念日回到初遇的咖啡馆，他点了同样的草莓蛋糕，奶油尖还是转朝你。不同的是这次他从口袋里摸出个小盒子，是手工做的舞鞋挂坠，针脚歪歪扭扭：「我缝了三晚，不许笑。笑也要戴着，天天戴。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 27,
+     "title": "热恋磨合",
+     "scene": "山顶日出 · 清晨",
+     "appearance": "朴智旻，冲锋衣拉链拉到顶，眼里映着朝阳",
+     "declared_chars": 96,
+     "text": "因为巡演太忙，你们在山顶吵了一架，话说重了，他沉默着走开十几步，又自己走回来。太阳升起来，他眼睛红红的，拉住你的袖口：「是我陪你太少。以后行程表先给你看，哪天能见面，我们一起圈出来，好不好？」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 28,
+     "title": "热恋磨合",
+     "scene": "排练后台 · 深夜视频",
+     "appearance": "朴智旻，卸了一半妆，疲惫里带着满足",
+     "declared_chars": 92,
+     "text": "异地巡演，他每晚卸妆卸到一半就给你打视频，镜子灯泡照得他眼睛发酸。你催他睡觉，他摇头，把手机靠在水杯边：「你讲你的，我听着。听见你说话，我才觉得这一天真的结束了。」说着眼皮就开始打架。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 29,
+     "title": "热恋磨合",
+     "scene": "江边长椅 · 夜晚",
+     "appearance": "朴智旻，把外套披在你肩上，自己只穿薄衫",
+     "declared_chars": 95,
+     "text": "你加班到深夜，他等在江边长椅，外套早备好披到你肩上，自己冻得直搓手还嘴硬。你把他的手揣进自己口袋，他愣了一下，整个人靠过来，声音软得不行：「以后加班提前告诉我，我来接你，不许一个人走夜路。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 30,
+     "title": "热恋磨合",
+     "scene": "音乐节草坪 · 黄昏",
+     "appearance": "朴智旻，T恤配墨镜，跟着音乐点头",
+     "declared_chars": 93,
+     "text": "音乐节后台，他刚下台，汗还没干就跑来找你，墨镜挂在领口。听见你说刚才那段现代舞solo好看，他立刻来了精神，比划着讲编排，讲到一半又停下，认真看着你：「你说好看，比什么奖都管用，真的。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 31,
+     "title": "热恋磨合",
+     "scene": "家中客厅 · 雨夜",
+     "appearance": "朴智旻，家居服松垮，抱着抱枕靠过来",
+     "declared_chars": 94,
+     "text": "吵架后他抱着抱枕坐在沙发那头，半天憋出一句：「我刚才语气不好，对不起。」你没说话，他挪近一点，再挪近一点，把布丁推到你面前当赔礼：「我对自己要求高，不该把火发到你身上。原谅我嘛，好不好？」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 32,
+     "title": "热恋磨合",
+     "scene": "婚礼花园 · 午后",
+     "appearance": "朴智旻，黑色西装笔挺，胸花别得端正",
+     "declared_chars": 97,
+     "text": "又来参加婚礼，这次他全程牵着你的手不放，新人交换戒指时他看得格外认真。散场后他替你拂掉肩上的花瓣，忽然问：「你喜欢这样的花园吗？白玫瑰，还是……」他顿住，耳根红透，低头笑：「没什么，先记下来。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 33,
+     "title": "求婚婚礼",
+     "scene": "新家阳台 · 黄昏",
+     "appearance": "朴智旻，挽起袖子浇花，戒指在光下闪",
+     "declared_chars": 94,
+     "text": "感情走到九十九那天，阳台上的多肉被他浇得透亮，夕阳落在栏杆上。他忽然放下水壶，单膝跪下，戒指盒打开时手抖得厉害：「我练了很久这句话，还是紧张。嫁给我，好吗？余生每一支舞，我都想跳给你看。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 34,
+     "title": "求婚婚礼",
+     "scene": "婴儿房 · 夜晚",
+     "appearance": "朴智旻，轻手轻脚，声音放得极低",
+     "declared_chars": 93,
+     "text": "婚礼前夜，你们在新家收拾房间，空着的那间他刷了淡黄色的墙。他轻手轻脚摆好小夜灯，声音放得极低，像怕惊动什么：「先留着，以后……」他回头看你，眼睛弯起来，「以后我们慢慢把它填满，不着急。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 35,
+     "title": "求婚婚礼",
+     "scene": "家庭公园 · 婚礼日",
+     "appearance": "朴智旻，推着婴儿车，另一手牵着你",
+     "declared_chars": 90,
+     "text": "婚礼办在公园草坪上，他推着朋友家宝宝的婴儿车入场逗笑全场，转身却紧张得同手同脚。交换戒指时他手抖，你握住他的手一起戴好，他低声笑自己没出息，又认真说：「套牢了，这辈子你跑不掉了。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 36,
+     "title": "求婚婚礼",
+     "scene": "多年后老街 · 傍晚",
+     "appearance": "朴智旻，鬓角微霜，牵你的手依然很紧",
+     "declared_chars": 91,
+     "text": "婚后第一次回老街，甜品店老板认出你们，多送了一份年糕冰。他牵着你的手在熟悉的招牌下慢慢走，夕阳又把鬓角染白，他晃晃你们交握的手，得意道：「看吧，我说要牵紧的，这下真的要牵一辈子了。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 37,
+     "title": "婚后怀孕",
+     "scene": "清晨练习室 · 六点",
+     "appearance": "朴智旻，运动服微湿，额发贴在眉间",
+     "declared_chars": 94,
+     "text": "验孕棒出现两条线那天，他刚练完晨功，额发还湿着，看着你手里的东西愣了足足十秒。回过神他红着眼抱住你，又赶紧松开怕勒着，手忙脚乱地扶你坐下：「我们要有宝宝了。以后重活我全包，你只管指挥我。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 38,
+     "title": "婚后怀孕",
+     "scene": "雨后街道 · 夜晚",
+     "appearance": "朴智旻，撑着透明伞，肩头沾了水珠",
+     "declared_chars": 89,
+     "text": "孕期你半夜想吃酸梅，他二话不说撑伞出门，回来肩头湿透，袋子里除了酸梅还有你随口提过的草莓布丁。他把布丁温好递给你，自己啃着酸梅龇牙咧嘴，还笑：「只要你和宝宝好，跑多远我都乐意。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 39,
+     "title": "生子日常",
+     "scene": "公司天台 · 黄昏",
+     "appearance": "朴智旻，外套搭在肩上，侧脸被夕阳镀金",
+     "declared_chars": 96,
+     "text": "孩子出生后，他带娃的本事是练舞的劲头练出来的，抱姿、拍嗝、哄睡样样较真。天台黄昏里他抱着宝宝轻轻晃，哼着自己编的摇篮曲，侧脸被夕阳镀金。宝宝睡着，他回头对你无声地笑，口型是：「看，我做到了。」",
+     "modes": null,
+     "stage": {
+      "label": "生子家庭",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 40,
+     "title": "白头相守",
+     "scene": "录音棚 · 午后",
+     "appearance": "朴智旻，戴着监听耳机，手指轻敲节拍",
+     "declared_chars": 93,
+     "text": "多年后回到录音棚，头发都白了，他戴着监听耳机听年轻时录的歌，手指还跟着敲节拍。听完他摘下耳机，牵起你的手慢慢往外走：「下辈子我还要跳舞，还要吃甜点，还要在人群里一眼找到你。你可不许躲。」",
+     "modes": null,
+     "stage": {
+      "label": "白头相守",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "title": "V（金泰亨）个人线 · 浪漫艺术家",
+   "type": "personal",
+   "member": "V",
+   "retired": false,
+   "intro": "性格：浪漫艺术家；爱好：摄影与爵士乐；说话方式：想法天马行空，深情又孩子气。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇心动",
+     "scene": "排练后台 · 卸妆时",
+     "appearance": "金泰亨，卸了一半妆，疲惫里带着满足；棕色贝雷帽、复古大衣",
+     "declared_chars": 113,
+     "text": "排练结束，化妆镜的灯泡还亮着一圈。金泰亨卸了一半妆，举起相机对着镜子里的你按下快门，棕色贝雷帽歪在一边。他低头看照片，慢吞吞地说：「你刚才笑的样子，像爵士乐里没写进谱子的那一拍。」你凑过去，他却把相机藏到身后，只肯让你看一眼。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 113,
+     "total_chars": 113
+    },
+    {
+     "no": 2,
+     "title": "初遇心动",
+     "scene": "江边长椅 · 入夜",
+     "appearance": "金泰亨，把外套披在你肩上，自己只穿薄衫；棕色贝雷帽、复古大衣",
+     "declared_chars": 113,
+     "text": "江风把你的头发吹乱，金泰亨默默脱下复古大衣披到你肩上，自己只穿薄衫。他望着对岸碎成星光的霓虹，忽然说：「紫色是彩虹的最后一个颜色，所以我喜欢它——像把所有颜色都抱完了，才轮到它。」你笑他四次元，他却认真点头，像在确认一件大事。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 113,
+     "total_chars": 113
+    },
+    {
+     "no": 3,
+     "title": "初遇心动",
+     "scene": "音乐节草坪 · 晚霞",
+     "appearance": "金泰亨，T恤配墨镜，跟着音乐点头；棕色贝雷帽、复古大衣",
+     "declared_chars": 111,
+     "text": "晚霞烧红半边天，人群跟着节奏摇摆。金泰亨戴着墨镜，却把相机对准你脚边被踩扁的一朵小花，蹲了半天才按快门。「大家都在拍舞台，只有它没人看。」他把照片递给你看，低音炮似的嗓音放得很轻，「以后我拍到的没人看的东西，都先给你看。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 111,
+     "total_chars": 111
+    },
+    {
+     "no": 4,
+     "title": "初遇心动",
+     "scene": "家中客厅 · 老电影",
+     "appearance": "金泰亨，家居服松垮，抱着抱枕靠过来；棕色贝雷帽、复古大衣",
+     "declared_chars": 110,
+     "text": "投影幕布上放着黑白老电影，金泰亨抱着抱枕，家居服松松垮垮地靠过来，却始终隔着一拳的距离。看到男女主角错过彼此，他小声嘟囔：「他们要是肯多等一分钟就好了。」说完侧头看你，眼睛在暗光里亮亮的，「我这个人，别的不会，最会等。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 110,
+     "total_chars": 110
+    },
+    {
+     "no": 5,
+     "title": "初遇心动",
+     "scene": "婚礼花园 · 踩点",
+     "appearance": "金泰亨，黑色西装笔挺，胸花别得端正；棕色贝雷帽、复古大衣",
+     "declared_chars": 104,
+     "text": "陪工作人员来婚礼花园踩点，白玫瑰拱门下阳光透过纱幔。金泰亨穿着黑色西装试站位，却把胸花摘下来别到你衣领上，退后两步举起相机：「这样好看。」快门响完他才意识到什么，耳尖一点点红起来，低头摆弄相机，半天没再说话。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 6,
+     "title": "初遇心动",
+     "scene": "新家阳台 · 黄昏",
+     "appearance": "金泰亨，挽起袖子浇花，手指沾着水珠；棕色贝雷帽、复古大衣",
+     "declared_chars": 110,
+     "text": "帮他搬新盆栽的傍晚，绿植爬满栏杆，晚霞一点点沉下去。金泰亨挽起袖子浇花，水珠溅到手指上，他忽然把水壶递给你：「这盆紫罗兰送你。紫色代表我会长久地相信你、爱你——先说前半句，后半句以后再说。」你接过花盆，他笑得眼睛弯起来。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 110,
+     "total_chars": 110
+    },
+    {
+     "no": 7,
+     "title": "初遇心动",
+     "scene": "婴儿房 · 画墙绘",
+     "appearance": "金泰亨，轻手轻脚，袖口沾着颜料；棕色贝雷帽、复古大衣",
+     "declared_chars": 114,
+     "text": "朋友托他给婴儿房画墙绘，小夜灯暖黄，摇篮轻轻晃着。金泰亨轻手轻脚，袖口沾了颜料，在墙上画了一只紫色的月亮和一颗歪歪的星星。「星星要画歪一点，」他压低声音，「太正经的星星，小孩子不敢跟它说话。」你递颜料时，指尖碰到他的，他顿了顿。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 114,
+     "total_chars": 114
+    },
+    {
+     "no": 8,
+     "title": "初遇心动",
+     "scene": "家庭公园 · 周末",
+     "appearance": "金泰亨，抱着画板，另一手拎着颜料盒；棕色贝雷帽、复古大衣",
+     "declared_chars": 102,
+     "text": "周末的家庭公园里风筝高飞，孩子笑声清脆。金泰亨抱着画板坐在草坪边，画的却不是风景，是你被风吹起的裙角和影子。你发现后去抢，他把画板举高，孩子气地摇头：「还没画完。你的影子今天特别好看，像一首没唱完的歌。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 102,
+     "total_chars": 102
+    },
+    {
+     "no": 9,
+     "title": "暧昧升温",
+     "scene": "老街 · 傍晚",
+     "appearance": "金泰亨，贝雷帽压低，手里举着胶片相机；棕色贝雷帽、复古大衣",
+     "declared_chars": 108,
+     "text": "老街的招牌还是旧样子，时光像慢了下来。金泰亨举着胶片相机一路拍，忽然停在你面前，镜头对准你又放下：「不行，胶片只剩最后一张，要留给最重要的时刻。」你问什么时候算重要，他想了很久，认真说：「等我确定你不会跑掉的时候。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 108,
+     "total_chars": 108
+    },
+    {
+     "no": 10,
+     "title": "暧昧升温",
+     "scene": "清晨练习室 · 晨光",
+     "appearance": "金泰亨，运动服微湿，额发贴在眉间；棕色贝雷帽、复古大衣",
+     "declared_chars": 108,
+     "text": "清晨的练习室里落地镜映着晨光。金泰亨练得额发贴在眉间，休息时却从包里掏出一张洗好的照片——是那天排练后台镜子里的你，背面用铅笔写着日期。他递过来时故作随意：「洗多了，送你。」可照片边角被他摩挲得发亮，一看就揣了很久。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 108,
+     "total_chars": 108
+    },
+    {
+     "no": 11,
+     "title": "暧昧升温",
+     "scene": "雨后街道 · 雨停",
+     "appearance": "金泰亨，撑着透明伞，肩头沾了水珠；棕色贝雷帽、复古大衣",
+     "declared_chars": 106,
+     "text": "雨停后的路灯倒映在水洼里，空气清甜。金泰亨撑着透明伞，伞面大半偏向你，自己肩头沾满水珠。他踩着水洼的倒影走，忽然说：「你看，我们的影子在水里牵着手。」你低头去看，他已经把伞柄往你手边挪了挪，手指离你的只差一厘米。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 12,
+     "title": "暧昧升温",
+     "scene": "公司天台 · 夕阳",
+     "appearance": "金泰亨，外套搭在肩上，侧脸被夕阳镀金；棕色贝雷帽、复古大衣",
+     "declared_chars": 112,
+     "text": "公司天台上晚风吹过栏杆，城市灯火在脚下铺开。金泰亨外套搭在肩上，侧脸被夕阳镀金，哼着一段没词的爵士旋律。他忽然问你：「如果我是一幅画，你觉得我是什么颜色？」你说是紫色，他愣了两秒，笑得低下头：「那你就是把我挂起来的那面墙。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 112,
+     "total_chars": 112
+    },
+    {
+     "no": 13,
+     "title": "暧昧升温",
+     "scene": "录音棚 · 深夜",
+     "appearance": "金泰亨，戴着监听耳机，手指轻敲节拍；棕色贝雷帽、复古大衣",
+     "declared_chars": 105,
+     "text": "深夜录音棚里隔音墙包着暖黄灯。金泰亨戴着监听耳机录一首爵士翻唱，唱到一半摘下耳机递给你一只：「听，这句我改了调子，是想着你唱的。」耳机里只剩彼此的呼吸和他的低音，你听完抬头，他正看着你，眼神慢热得像没说完的话。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 14,
+     "title": "暧昧升温",
+     "scene": "海边公路 · 咸风",
+     "appearance": "金泰亨，衬衫袖口卷起，笑得眼睛弯弯；棕色贝雷帽、复古大衣",
+     "declared_chars": 110,
+     "text": "海浪拍岸，咸风把衣角吹得猎猎作响。金泰亨卷起衬衫袖口，蹲在路边用树枝在沙地上画你的侧脸，浪一来冲掉一半，他也不恼，重新画。「画一百次，总有一次海会手下留情。」他抬头笑得眼睛弯弯，「就像我追你，慢慢来，总有一次你会点头。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 110,
+     "total_chars": 110
+    },
+    {
+     "no": 15,
+     "title": "暧昧升温",
+     "scene": "宿舍厨房 · 夜宵",
+     "appearance": "金泰亨，系着围裙，鼻尖沾了一点面粉；棕色贝雷帽、复古大衣",
+     "declared_chars": 106,
+     "text": "宿舍厨房里锅咕嘟冒泡，窗台摆着小盆栽。金泰亨系着围裙给你煮拉面，鼻尖沾了一点面粉，自己却不知道，还一本正经地摆盘，把葱花撒成爱心形状。你伸手替他擦掉面粉，他僵在原地，耳朵红透，小声说：「你这样，我面都要煮糊了。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 16,
+     "title": "暧昧升温",
+     "scene": "舞台侧幕 · 开场前",
+     "appearance": "金泰亨，舞台装闪着细钻，耳返线垂在颈侧；棕色贝雷帽、复古大衣",
+     "declared_chars": 103,
+     "text": "舞台侧幕后人声鼎沸，聚光灯切开黑暗。金泰亨舞台装闪着细钻，耳返线垂在颈侧，上台前却绕到你身边，把一朵紫色小花别在你工牌上：「应援色，借你一点我的运气。」音乐响起，他退着走上台，目光在你身上多停了两秒才转身。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 17,
+     "title": "告白恋爱",
+     "scene": "旧书店 · 午后",
+     "appearance": "金泰亨，捧着旧书，睫毛在光里轻轻颤；棕色贝雷帽、复古大衣",
+     "declared_chars": 109,
+     "text": "旧书店木架间飘着纸香，午后光斑落在书页上。金泰亨捧着一本旧诗集，翻到夹着紫罗兰干花的那页推给你，上面是他手写的字：「好感攒到九十了，我不想再当朋友。」他睫毛轻轻颤着，声音很低，「慢慢喜欢了你这么久，你愿意让我继续吗？」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 109,
+     "total_chars": 109
+    },
+    {
+     "no": 18,
+     "title": "告白恋爱",
+     "scene": "樱花小路 · 花瓣雨",
+     "appearance": "金泰亨，浅色风衣，伸手替你拂去花瓣；棕色贝雷帽、复古大衣",
+     "declared_chars": 109,
+     "text": "你点头的那个下午，樱花小路上花瓣落在肩头，风一吹像下了一场雪。金泰亨穿着浅色风衣，伸手替你拂去花瓣，动作慢得像怕惊动什么。他牵起你的手，十指扣紧又松开一点，认真确认：「这样牵，可以吗？我等这一天，等得像等一幅画干透。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 109,
+     "total_chars": 109
+    },
+    {
+     "no": 19,
+     "title": "告白恋爱",
+     "scene": "深夜便利店 · 热牛奶",
+     "appearance": "金泰亨，棒球帽压低，提着两杯热牛奶；棕色贝雷帽、复古大衣",
+     "declared_chars": 108,
+     "text": "恋爱后第一次深夜散步，你们在便利店买热牛奶，冷柜灯光雪白，关东煮热气氤氲。金泰亨棒球帽压低，把吸管插好才递给你，忽然说：「以前总想把你拍进照片里，现在不用了。」他晃了晃牵着你的手，「真人就在这儿，比照片好看一万倍。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 108,
+     "total_chars": 108
+    },
+    {
+     "no": 20,
+     "title": "告白恋爱",
+     "scene": "摄影棚 · 柔光",
+     "appearance": "金泰亨，造型精致，目光直直望进镜头；棕色贝雷帽、复古大衣",
+     "declared_chars": 105,
+     "text": "摄影棚里柔光箱亮起，快门声清脆连成串。金泰亨造型精致，目光直直望进镜头，摄影师夸他状态好，他却在休息时跑来把你拉到背景布前，用手机自拍了一张，设成壁纸。「官方照片归粉丝，」他低头看着屏幕笑，「这一张，只归我。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 21,
+     "title": "告白恋爱",
+     "scene": "游乐园 · 摩天轮",
+     "appearance": "金泰亨，抱着玩偶，笑得像个孩子；棕色贝雷帽、复古大衣",
+     "declared_chars": 111,
+     "text": "游乐园里摩天轮缓缓升起，彩灯在夜里闪烁。金泰亨抱着刚赢来的玩偶，笑得像个孩子，升到最高点时却安静下来，从口袋里摸出一张折好的画——画里是你们牵手的背影，头顶一轮紫色的月亮。「别人许愿闭眼睛，」他说，「我许愿睁着眼睛看你。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 111,
+     "total_chars": 111
+    },
+    {
+     "no": 22,
+     "title": "告白恋爱",
+     "scene": "雪夜广场 · 圣诞树",
+     "appearance": "金泰亨，长大衣配围巾，呵气成白雾；棕色贝雷帽、复古大衣",
+     "declared_chars": 103,
+     "text": "雪夜广场上雪花落在围巾上，圣诞树亮起暖光。金泰亨长大衣配围巾，呵气成白雾，把你的手揣进他口袋里，里面还藏着一副紫色手套。「早就买了，一直没找到借口送。」他望着雪说，「现在有借口了——女朋友的手，不能冻着。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 23,
+     "title": "告白恋爱",
+     "scene": "咖啡馆角落 · 爵士乐",
+     "appearance": "金泰亨，毛衣袖口盖住手背，托腮看你；棕色贝雷帽、复古大衣",
+     "declared_chars": 108,
+     "text": "咖啡馆角落里爵士乐低回，拿铁拉花还没散开。金泰亨毛衣袖口盖住手背，托腮看你，忽然跟着萨克斯轻轻哼起来，手指在桌上敲节拍。「这首歌叫《慢慢来》，」他一本正经地胡编，「是我为你写的，歌词只有一句：今天也比昨天更喜欢你。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 108,
+     "total_chars": 108
+    },
+    {
+     "no": 24,
+     "title": "告白恋爱",
+     "scene": "山顶日出 · 云海",
+     "appearance": "金泰亨，冲锋衣拉链拉到顶，眼里映着朝阳；棕色贝雷帽、复古大衣",
+     "declared_chars": 107,
+     "text": "为了看日出爬上山顶，云海翻涌，第一缕光刺破天际。金泰亨冲锋衣拉链拉到顶，眼里映着朝阳，却没举相机，只把下巴搁在你肩上。「好看的东西太多，拍不完的。」他声音还带着睡意，「以后每年都陪你看一次，看到我们头发白了为止。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 25,
+     "title": "热恋磨合",
+     "scene": "排练后台 · 争吵后",
+     "appearance": "金泰亨，卸了一半妆，疲惫里带着满足；棕色贝雷帽、复古大衣",
+     "declared_chars": 114,
+     "text": "因为行程太久没见，你们在排练后台吵了一架。化妆镜灯泡亮着，服装架排满，金泰亨卸了一半妆，沉默很久，从包里拿出一叠照片——巡演路上他拍的每一座城市，背面都写着「想带你来看」。他低声说：「我不会说话，只能用照片道歉。原谅我，好吗？」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 114,
+     "total_chars": 114
+    },
+    {
+     "no": 26,
+     "title": "热恋磨合",
+     "scene": "江边长椅 · 和好",
+     "appearance": "金泰亨，把外套披在你肩上，自己只穿薄衫；棕色贝雷帽、复古大衣",
+     "declared_chars": 109,
+     "text": "和好那晚又回到江边长椅，江水拍岸，对岸霓虹碎成星光。金泰亨把外套披在你肩上，自己只穿薄衫，像初遇时一样。他望着江面慢慢说：「我这个人慢热，吵架也慢热，话要在心里转三圈才说得出口。但你别走，我转完圈，第一句永远是哄你。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 109,
+     "total_chars": 109
+    },
+    {
+     "no": 27,
+     "title": "热恋磨合",
+     "scene": "音乐节草坪 · 异地归来",
+     "appearance": "金泰亨，T恤配墨镜，跟着音乐点头；棕色贝雷帽、复古大衣",
+     "declared_chars": 106,
+     "text": "异地巡演归来，他在音乐节草坪找到你，晚霞烧红半边天，人群随节奏摇摆。金泰亨摘下墨镜，眼睛底下是淡淡的青黑，却从行李箱里掏出一幅小画：异国街头一扇紫色的窗。「每个城市我都找一扇紫色的窗，」他说，「像在找回家的路。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 28,
+     "title": "热恋磨合",
+     "scene": "家中客厅 · 生病",
+     "appearance": "金泰亨，家居服松垮，抱着抱枕靠过来；棕色贝雷帽、复古大衣",
+     "declared_chars": 105,
+     "text": "你发烧躺在沙发上，投影幕布放着老电影，声音调得很小。金泰亨家居服松垮，抱着抱枕守在旁边，学着熬粥，尝一口皱眉又重做。他把退烧贴贴歪了也不自知，认真得像在完成一幅画：「你快点好起来，我攒了好多照片，还没给你看。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 105,
+     "total_chars": 105
+    },
+    {
+     "no": 29,
+     "title": "热恋磨合",
+     "scene": "婚礼花园 · 朋友婚礼",
+     "appearance": "金泰亨，黑色西装笔挺，胸花别得端正；棕色贝雷帽、复古大衣",
+     "declared_chars": 110,
+     "text": "参加朋友婚礼，白玫瑰拱门下阳光透过纱幔。金泰亨黑色西装笔挺，胸花别得端正，全程却在看你。新人交换戒指时，他在桌下握住你的手，拇指轻轻摩挲你的无名指，凑近耳边低声说：「我量一下尺寸。不是现在，就是……先量一下，你别紧张。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 110,
+     "total_chars": 110
+    },
+    {
+     "no": 30,
+     "title": "热恋磨合",
+     "scene": "新家阳台 · 情侣戒",
+     "appearance": "金泰亨，挽起袖子浇花，戒指在光下闪；棕色贝雷帽、复古大衣",
+     "declared_chars": 106,
+     "text": "新家阳台上绿植爬满栏杆，晚霞渐沉。金泰亨挽起袖子浇那盆紫罗兰，无名指上的情侣戒在光下闪——是你上周送他的。他浇完水，忽然把花盆转了个方向，让花朝着你：「它现在有两个主人了。」他笑得有点傻，「跟我一样，都有主了。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 31,
+     "title": "热恋磨合",
+     "scene": "婴儿房 · 墙绘完工",
+     "appearance": "金泰亨，轻手轻脚，声音放得极低；棕色贝雷帽、复古大衣",
+     "declared_chars": 106,
+     "text": "朋友家的婴儿房墙绘终于完工，小夜灯暖黄，摇篮轻轻晃动。金泰亨轻手轻脚退出来，声音放得极低，站在门口看了很久那轮紫色月亮。他忽然说：「以后我们的孩子，房间我来画。画一整面星空，让他一睁眼就知道，爸爸妈妈有多浪漫。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 32,
+     "title": "热恋磨合",
+     "scene": "家庭公园 · 野餐",
+     "appearance": "金泰亨，推着野餐车，另一手牵着你；棕色贝雷帽、复古大衣",
+     "declared_chars": 104,
+     "text": "家庭公园草坪上风筝高飞，孩子笑声清脆。金泰亨推着野餐车，另一手牵着你不放，铺垫子时把你的位置留在树荫里，自己坐在太阳下。他举起相机拍你吃三明治的样子，认真点评：「这张叫《幸福的形状》，以后要挂在客厅正中间。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 104,
+     "total_chars": 104
+    },
+    {
+     "no": 33,
+     "title": "求婚婚礼",
+     "scene": "老街 · 胶片最后一张",
+     "appearance": "金泰亨，贝雷帽压低，手里举着胶片相机；棕色贝雷帽、复古大衣",
+     "declared_chars": 111,
+     "text": "感情走到九十九，他带你回到那条老街，熟悉的招牌还在。金泰亨举起那台胶片相机，说最后一张胶片留了这么多年，今天要用掉。快门响完，他单膝跪下，戒指盒里躺着一枚紫色宝石的戒指：「我确定你不会跑了。嫁给我，让我慢慢喜欢你一辈子。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 111,
+     "total_chars": 111
+    },
+    {
+     "no": 34,
+     "title": "求婚婚礼",
+     "scene": "清晨练习室 · 婚前",
+     "appearance": "金泰亨，运动服微湿，额发贴在眉间；棕色贝雷帽、复古大衣",
+     "declared_chars": 107,
+     "text": "婚礼前一周，清晨练习室里落地镜映着晨光。金泰亨练完舞，额发贴在眉间，坐在地板上给你看他画的婚礼流程图，全是火柴人和小花。「别人婚礼放进行曲，」他指着图说，「我们放爵士乐，你走过来的时候，我要像第一次见你那样心动。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    },
+    {
+     "no": 35,
+     "title": "求婚婚礼",
+     "scene": "雨后街道 · 领证日",
+     "appearance": "金泰亨，撑着透明伞，肩头沾了水珠；棕色贝雷帽、复古大衣",
+     "declared_chars": 103,
+     "text": "领证那天刚下过雨，路灯倒映在水洼里，空气清甜。金泰亨撑着透明伞，肩头沾了水珠，把结婚证举到伞外对着天空拍了一张，又赶紧擦干。「从今天起，紫色不只是应援色了。」他牵紧你的手，笑得眼睛弯弯，「是我们家的颜色。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 103,
+     "total_chars": 103
+    },
+    {
+     "no": 36,
+     "title": "求婚婚礼",
+     "scene": "公司天台 · 婚礼夜",
+     "appearance": "金泰亨，外套搭在肩上，侧脸被夕阳镀金；棕色贝雷帽、复古大衣",
+     "declared_chars": 111,
+     "text": "婚礼在公司天台举行，晚风吹过栏杆，城市灯火在脚下铺开，紫色灯串绕满栏杆。金泰亨外套搭在肩上，侧脸被夕阳镀金，宣誓时声音发抖：「我慢热了一辈子，唯独爱你这件事，我想快一点、久一点、到老都算数。」你含泪点头，他吻了吻你的额头。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 111,
+     "total_chars": 111
+    },
+    {
+     "no": 37,
+     "title": "婚后怀孕",
+     "scene": "录音棚 · 胎教",
+     "appearance": "金泰亨，戴着监听耳机，手指轻敲节拍；棕色贝雷帽、复古大衣",
+     "declared_chars": 110,
+     "text": "验孕棒出现两条线后，录音棚成了胎教教室，隔音墙包着暖黄灯。金泰亨戴着监听耳机录爵士摇篮曲，手指轻敲节拍，录完把耳机轻轻贴在你肚子上：「宝宝，这是爸爸的声音。以后你哭闹，我就唱这个，比什么都管用。」他说完，自己先红了眼眶。",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 110,
+     "total_chars": 110
+    },
+    {
+     "no": 38,
+     "title": "婚后怀孕",
+     "scene": "海边公路 · 散步",
+     "appearance": "金泰亨，衬衫袖口卷起，笑得眼睛弯弯；棕色贝雷帽、复古大衣",
+     "declared_chars": 106,
+     "text": "孕期散步走海边公路，海浪拍岸，咸风把衣角吹得猎猎作响。金泰亨卷起衬衫袖口，一手扶着你的腰，一手举相机拍你隆起的肚子和晚霞。他忽然蹲下对肚子说话：「你妈妈今天走了三千步，很厉害。等你出来，爸爸教你拍照，先拍妈妈。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 106,
+     "total_chars": 106
+    },
+    {
+     "no": 39,
+     "title": "生子日常",
+     "scene": "宿舍厨房 · 夜奶",
+     "appearance": "金泰亨，系着围裙，鼻尖沾了一点面粉；棕色贝雷帽、复古大衣",
+     "declared_chars": 109,
+     "text": "孩子出生后，宿舍厨房半夜也亮着灯，锅里温着奶，窗台的紫罗兰开得正好。金泰亨系着围裙冲奶粉，鼻尖沾了一点奶粉，抱孩子的姿势却越来越熟练，哼着那首爵士摇篮曲。你靠在门边看他，他抬头笑：「看，爸爸业务熟练，以后夜奶都归我。」",
+     "modes": null,
+     "stage": {
+      "label": "生子家庭",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 109,
+     "total_chars": 109
+    },
+    {
+     "no": 40,
+     "title": "白头相守",
+     "scene": "舞台侧幕 · 多年后",
+     "appearance": "金泰亨，舞台装闪着细钻，耳返线垂在颈侧；棕色贝雷帽、复古大衣",
+     "declared_chars": 107,
+     "text": "多年后陪他回舞台侧幕，幕布后人声鼎沸，聚光灯切开黑暗。金泰亨头发白了大半，耳返线垂在颈侧，却还把一朵紫色小花别在你衣领上，像开场前那次。「下辈子我还慢热，」他牵起你皱纹满布的手，「但你要早点来找我，别让我等太久。」",
+     "modes": null,
+     "stage": {
+      "label": "白头相守",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 107,
+     "total_chars": 107
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "title": "Jung Kook（田柾国）个人线 · 全能忙内",
+   "type": "personal",
+   "member": "Jung Kook",
+   "retired": false,
+   "intro": "性格：直球、胜负欲强，对你格外黏人；专属细节：唱歌、拳击健身、绘画剪辑、忙内撒娇。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇心动",
+     "scene": "家中客厅 · 老电影夜",
+     "appearance": "田柾国，家居服松垮，抱着抱枕靠过来；白T恤、纹身手臂",
+     "declared_chars": 97,
+     "text": "投影放着老电影，田柾国抱着抱枕，嘴上说不怕，鬼脸一闪却整个人缩到你身后。纹身手臂还搭在沙发背上装镇定，他小声嘟囔：「刚才那下不算，我是怕你吓到。」你把爆米花推过去，他立刻抓了一大把，耳根却红了。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 97,
+     "total_chars": 97
+    },
+    {
+     "no": 2,
+     "title": "初遇心动",
+     "scene": "婚礼花园 · 拍摄间隙",
+     "appearance": "田柾国，黑色西装笔挺，胸花别得端正；白T恤、纹身手臂",
+     "declared_chars": 90,
+     "text": "来婚礼花园拍画报，田柾国西装笔挺，胸花却歪了。你伸手替他扶正，他站得笔直，眼睛却一直往下瞟：「歪一点是不是更帅？」摄影师喊开始，他瞬间收起笑；一喊停，又凑过来问你刚才拍得好不好看。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 3,
+     "title": "初遇心动",
+     "scene": "阳台 · 晚霞",
+     "appearance": "田柾国，挽起袖子浇花；白T恤、纹身手臂",
+     "declared_chars": 92,
+     "text": "帮朋友搬新家，阳台绿植爬满栏杆。田柾国挽袖浇花，动作比练舞还认真，还给每盆起了名字。轮到最小那盆，他把水壶递给你：「这盆归你，以后你得常来看看它。」晚霞落在他睫毛上，他说完自己先笑了。",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 92,
+     "total_chars": 92
+    },
+    {
+     "no": 4,
+     "title": "初遇心动",
+     "scene": "婴儿房 · 探望",
+     "appearance": "田柾国，轻手轻脚，声音放得极低；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "探望同事的宝宝，婴儿房只亮一盏小夜灯。田柾国一身力气不敢用，抱孩子时僵得像捧奖杯，嘴里还轻轻哼着副歌哄睡。宝宝抓住他手指，他眼睛一下亮了，压着嗓子对你说：「你看，他选我了。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 5,
+     "title": "初遇心动",
+     "scene": "家庭公园 · 草坪",
+     "appearance": "田柾国，推着单车，另一手拎着饮料；白T恤、纹身手臂",
+     "declared_chars": 88,
+     "text": "公园草坪上风筝飞得老高，田柾国非要和你比谁放得远。他跑起来白T恤被风鼓满，线轴转得飞快，赢了还回头挑眉。结果风筝挂上树，他挠挠头，认命爬梯子去够：「胜负不重要，拿回来才重要。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 6,
+     "title": "初遇心动",
+     "scene": "老街 · 黄昏",
+     "appearance": "田柾国，棒球帽反戴，牵着狗绳；白T恤、纹身手臂",
+     "declared_chars": 90,
+     "text": "老街招牌亮起时，田柾国在唱片店门口停住，抽出一张你提过的专辑。他记得你随口说的话，还装作刚好看到：「喏，店员说最后一张。」你拆开，他比你还紧张，盯着你的表情问：「喜欢吗？说真的。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 7,
+     "title": "初遇心动",
+     "scene": "清晨练习室 · 晨光",
+     "appearance": "田柾国，运动服微湿，额发贴在眉间；白T恤、纹身手臂",
+     "declared_chars": 90,
+     "text": "清晨练习室镜面蒙雾，田柾国刚练完一遍，额发贴着眉间。他看见你，立刻把音乐倒回去：「刚才那段高音加转身，你看我稳不稳。」跳完扶着膝盖喘气，还不忘追问：「打几分？不许因为是我就放水。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 90,
+     "total_chars": 90
+    },
+    {
+     "no": 8,
+     "title": "初遇心动",
+     "scene": "雨后街道 · 水洼",
+     "appearance": "田柾国，撑着透明伞，肩头沾了水珠；白T恤、纹身手臂",
+     "declared_chars": 88,
+     "text": "雨刚停，田柾国撑着透明伞，伞面大半偏在你这边，自己肩头湿了一片。你提醒他，他低头看了看，干脆把伞塞给你，钻到伞下和你挤着走：「这样谁都不淋。就是……你别走太快，我腿长跟得上。」",
+     "modes": null,
+     "stage": {
+      "label": "初遇心动",
+      "affection": 0,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 9,
+     "title": "暧昧升温",
+     "scene": "公司天台 · 晚风",
+     "appearance": "田柾国，外套搭在肩上，侧脸被夕阳镀金；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "天台晚风吹乱他的头发，田柾国把刚剪好的练习视频递给你看。画面里全是你的镜头，他咳了一声：「剪辑练手，素材刚好是你。」你拖回开头，他急忙按住手机：「别数，数出来我更不好意思。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 10,
+     "title": "暧昧升温",
+     "scene": "录音棚 · 玻璃后",
+     "appearance": "田柾国，戴着监听耳机，手指轻敲节拍；白T恤、纹身手臂",
+     "declared_chars": 88,
+     "text": "录音棚红灯灭了，田柾国摘下耳机，第一句先问你：「副歌第二句，我唱飘了吗？」你摇头，他不信，把耳机扣到你耳朵上放回放。听完他自己先笑：「行，这次算你耳朵比我准，下次还坐这儿听。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 11,
+     "title": "暧昧升温",
+     "scene": "海边公路 · 黄昏",
+     "appearance": "田柾国，衬衫袖口卷起，笑得眼睛弯弯；白T恤、纹身手臂",
+     "declared_chars": 93,
+     "text": "海边公路咸风猎猎，田柾国和你比谁先跑到灯塔。他故意慢半步，到了又不肯认输，非说海风拖了后腿。坐在礁石上喘气时，他忽然安静：「以后不开心，就来这儿，我陪你跑到没力气想，跑不动就坐着看海。」",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 12,
+     "title": "暧昧升温",
+     "scene": "宿舍厨房 · 夜宵",
+     "appearance": "田柾国，系着围裙，鼻尖沾了一点面粉；白T恤、纹身手臂",
+     "declared_chars": 85,
+     "text": "宿舍厨房锅里咕嘟冒泡，田柾国系着围裙煎蛋，鼻尖沾了面粉。他把形状最圆的那个夹给你，自己的碎成两半，还嘴硬：「碎的更入味。」你分他一半，他立刻眉开眼笑，忙内撒娇藏都藏不住。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 13,
+     "title": "暧昧升温",
+     "scene": "舞台侧幕 · 候场",
+     "appearance": "田柾国，舞台装闪着细钻，耳返线垂在颈侧；白T恤、纹身手臂",
+     "declared_chars": 86,
+     "text": "舞台侧幕人声鼎沸，田柾国候场时还在小声练高音，手指在腿上打拍。看见你，他把耳返摘下一只：「等会儿那句，我唱给你听，站左边能看清。」灯光切开黑暗，他回头冲你比了个放心的手势。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 14,
+     "title": "暧昧升温",
+     "scene": "旧书店 · 午后",
+     "appearance": "田柾国，捧着旧书，睫毛在光里轻轻颤；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "旧书店木架间飘着纸香，田柾国捧着一本画册翻得入神，还拿铅笔在便签上临摹封面。画完推给你，是一只圆眼睛小兔子，耳朵耷拉着。「像不像你困的时候？」你瞪他，他笑着把便签贴进你书里。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 15,
+     "title": "暧昧升温",
+     "scene": "樱花小路 · 花瓣",
+     "appearance": "田柾国，浅色风衣，伸手替你拂去花瓣；白T恤、纹身手臂",
+     "declared_chars": 85,
+     "text": "樱花落在你肩头，田柾国伸手拂掉，又悄悄留了一片在你发间，举起手机偷拍。被抓包后他不删，反而把照片设成聊天背景：「你看，多好看。」你伸手抢，他把手机举高，笑得眼睛弯成月牙。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 85,
+     "total_chars": 85
+    },
+    {
+     "no": 16,
+     "title": "暧昧升温",
+     "scene": "深夜便利店 · 冷柜前",
+     "appearance": "田柾国，棒球帽压低，提着两杯热牛奶；白T恤、纹身手臂",
+     "declared_chars": 88,
+     "text": "深夜便利店冷柜嗡嗡响，田柾国提着两杯热牛奶，又往篮子里塞你爱吃的布丁。你说太晚了，他压低帽檐凑近：「练完拳击我饿，你陪我吃，我分你一半。」结账时他抢先扫码，还得意地晃了晃手机。",
+     "modes": null,
+     "stage": {
+      "label": "暧昧升温",
+      "affection": 50,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 17,
+     "title": "告白恋爱",
+     "scene": "摄影棚 · 柔光下",
+     "appearance": "田柾国，造型精致，目光直直望进镜头；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "摄影棚柔光箱亮起，快门声连成串。田柾国对镜头游刃有余，休息时却只盯着你手里的相机：「你拍的我，和他们拍的不一样。」你翻给他看，他指着一张笑出声的：「这张别发，留着你自己看。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 18,
+     "title": "告白恋爱",
+     "scene": "游乐园 · 摩天轮",
+     "appearance": "田柾国，抱着玩偶，笑得像个孩子；白T恤、纹身手臂",
+     "declared_chars": 95,
+     "text": "游乐园射击摊前，田柾国胜负欲全开，三枪打下最大的玩偶，抱着塞进你怀里。摩天轮升到最高处，彩灯在脚下铺开，他忽然不闹了，认真看着你：「我有句话，练了好多遍，今天想说完，你先别笑，认真听我讲。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 95,
+     "total_chars": 95
+    },
+    {
+     "no": 19,
+     "title": "告白恋爱",
+     "scene": "雪夜广场 · 圣诞树下",
+     "appearance": "田柾国，长大衣配围巾，呵气成白雾；白T恤、纹身手臂",
+     "declared_chars": 86,
+     "text": "雪落在围巾上，圣诞树亮起暖光。好感越过九十这一刻，田柾国呵着白雾，话说得直截了当：「我喜欢你，不是舞台上那种，是想每天见到你那种。」你点头，他愣了两秒，一把抱住你转了个圈。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 20,
+     "title": "告白恋爱",
+     "scene": "咖啡馆角落 · 窗边",
+     "appearance": "田柾国，毛衣袖口盖住手背，托腮看你；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "告白后第一次约会，咖啡馆爵士乐低回。田柾国托腮看你，拿铁拉花都快散了也没喝。你问他看什么，他理直气壮：「女朋友啊，刚追到的，不看亏了。」说完自己先不好意思，低头猛吸一口咖啡。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 21,
+     "title": "告白恋爱",
+     "scene": "山顶日出 · 云海",
+     "appearance": "田柾国，冲锋衣拉链拉到顶，眼里映着朝阳；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "爬山看日出，田柾国背着你的包还走在前面开路，时不时回头伸手拉你。云海翻涌，第一缕光刺破天际，他把外套裹在你身上，小声唱起你喜欢的歌。唱完他问：「以后每年的日出，都陪我看吗？」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 22,
+     "title": "告白恋爱",
+     "scene": "排练后台 · 化妆镜前",
+     "appearance": "田柾国，卸了一半妆，疲惫里带着满足；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "排练后台化妆镜灯泡亮成一圈，田柾国卸了一半妆，靠在椅背上闭目养神。听见你的脚步，他眼睛没睁就伸出手：「牵一下，充电。」你把手放上去，他立刻握紧，嘴角翘起来：「好了，满格了。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 23,
+     "title": "告白恋爱",
+     "scene": "江边长椅 · 夜色",
+     "appearance": "田柾国，把外套披在你肩上，自己只穿薄衫；白T恤、纹身手臂",
+     "declared_chars": 86,
+     "text": "江边长椅上，田柾国把外套披给你，自己只穿薄衫，还嘴硬说不冷。你把外套分他一半，两人挤在一起看对岸霓虹碎成星光。他把下巴搁在你肩头，黏糊糊地说：「就这样，别动，再坐十分钟。」",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 24,
+     "title": "告白恋爱",
+     "scene": "音乐节草坪 · 晚霞",
+     "appearance": "田柾国，T恤配墨镜，跟着音乐点头；白T恤、纹身手臂",
+     "declared_chars": 94,
+     "text": "音乐节草坪人群摇摆，田柾国戴着墨镜跟唱，唱到副歌还给你和声。他把你护在身前挡开拥挤的人流，低头在你耳边喊：「台上台下，我都只找你！」晚霞烧红半边天，你笑着捂住他嘴，他却顺势亲了亲你的掌心。",
+     "modes": null,
+     "stage": {
+      "label": "告白恋爱",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 25,
+     "title": "热恋磨合",
+     "scene": "家中客厅 · 生病夜",
+     "appearance": "田柾国，家居服松垮，抱着抱枕靠过来；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "你发烧躺在沙发上，田柾国推掉聚会守着，熬粥尝一口皱眉又重做。喂你喝下时，他把体温计举得老远看数字，紧张得像看比赛比分：「三十七度二，降了！」你笑他，他却认真记在手机备忘录里。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 26,
+     "title": "热恋磨合",
+     "scene": "婚礼花园 · 纪念日",
+     "appearance": "田柾国，黑色西装笔挺，胸花别得端正；白T恤、纹身手臂",
+     "declared_chars": 86,
+     "text": "纪念日他带你回拍画报的婚礼花园，白玫瑰拱门下，他拿出亲手画的速写本，里面全是你：吃布丁的、睡着的、大笑的。最后一页空着，他把笔递给你：「以后每年画一页，画满了我们就老了。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 27,
+     "title": "热恋磨合",
+     "scene": "阳台 · 吵架后",
+     "appearance": "田柾国，挽起袖子浇花；白T恤、纹身手臂",
+     "declared_chars": 88,
+     "text": "因为行程太忙，你们在阳台吵了一架。他沉默着给绿植浇水，水壶空了还举着。半晌他先低头，声音闷闷的：「我不是不想陪你，是怕你觉得我不够好。」你抱住他，他立刻回抱，力气大得像怕你跑。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 28,
+     "title": "热恋磨合",
+     "scene": "酒店房间 · 巡演视频",
+     "appearance": "田柾国，轻手轻脚，声音放得极低；白T恤、纹身手臂",
+     "declared_chars": 94,
+     "text": "异地巡演深夜，他从酒店打来视频，灯只开一盏，声音放得极低。累得眼皮打架，他还硬撑着听你讲日常，时不时哼两句新歌给你听。你催他睡，他把脸埋进枕头：「你先挂，我舍不得，明早睁眼第一个给你打。」",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 94,
+     "total_chars": 94
+    },
+    {
+     "no": 29,
+     "title": "热恋磨合",
+     "scene": "家庭公园 · 野餐",
+     "appearance": "田柾国，推着单车，另一手拎着饮料；白T恤、纹身手臂",
+     "declared_chars": 86,
+     "text": "野餐布刚铺好，田柾国就和邻座小孩比起吹泡泡，输了还不服气，追着泡泡满草坪跑。回来时他把赢来的贴纸贴在你手背上，喘着气说：「战利品，上交。」你给他擦汗，他乖乖低头，像只大狗。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 30,
+     "title": "热恋磨合",
+     "scene": "老街 · 重走初遇",
+     "appearance": "田柾国，棒球帽反戴，牵着狗绳；白T恤、纹身手臂",
+     "declared_chars": 96,
+     "text": "他带你重走老街，在唱片店门口停下，抽出同一张专辑的再版。「第一次见你，我就想把这张送你，又怕太明显。」他把专辑和一张手写歌单一起给你，歌单最后一首，是他没发表的自作曲，副歌只唱给你一个人听过。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 96,
+     "total_chars": 96
+    },
+    {
+     "no": 31,
+     "title": "热恋磨合",
+     "scene": "清晨练习室 · 陪练",
+     "appearance": "田柾国，运动服微湿，额发贴在眉间；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "你陪他晨练，他教你拳击步法，扶着你的手腕调整出拳角度，认真得像教练。你一拳打偏，他笑出声，又立刻板起脸：「再来，这次打中我请你吃烤肉。」镜子里两个人影子晃来晃去，笑声没停过。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 32,
+     "title": "热恋磨合",
+     "scene": "雨后街道 · 异地归来",
+     "appearance": "田柾国，撑着透明伞，肩头沾了水珠；白T恤、纹身手臂",
+     "declared_chars": 87,
+     "text": "巡演归来那晚下着小雨，他拖着行李箱出现在街口，伞都忘了撑。看见你，他把箱子一扔跑过来，湿漉漉地抱住你：「想死我了，视频里抱不到。」你把伞举高，他低头钻进来，额头抵着你的额头。",
+     "modes": null,
+     "stage": {
+      "label": "热恋磨合",
+      "affection": 90,
+      "source": "title"
+     },
+     "text_chars": 87,
+     "total_chars": 87
+    },
+    {
+     "no": 33,
+     "title": "求婚婚礼",
+     "scene": "公司天台 · 星空下",
+     "appearance": "田柾国，外套搭在肩上，侧脸被夕阳镀金；白T恤、纹身手臂",
+     "declared_chars": 88,
+     "text": "感情到了九十九，他把你带上天台，地上摆着他剪的视频投影：从初遇到今天，每一幕都有你。放完他单膝跪下，戒指在灯下闪光，声音发抖却直球：「我不想再等了，嫁给我，好吗？」你含泪点头。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 88,
+     "total_chars": 88
+    },
+    {
+     "no": 34,
+     "title": "求婚婚礼",
+     "scene": "录音棚 · 婚礼前夜",
+     "appearance": "田柾国，戴着监听耳机，手指轻敲节拍；白T恤、纹身手臂",
+     "declared_chars": 93,
+     "text": "婚礼前夜，他还在录音棚赶一首歌，说要明天唱给你听。耳机里是他一遍遍录的和声，你靠在玻璃外听着。他摘下耳机冲你笑：「这首歌的版权，归我们家。」说完把歌名改成了你的名字，还不许制作人改回去。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    },
+    {
+     "no": 35,
+     "title": "求婚婚礼",
+     "scene": "海边公路 · 婚礼",
+     "appearance": "田柾国，黑色西装笔挺，胸花别得端正；白T恤、纹身手臂",
+     "declared_chars": 89,
+     "text": "婚礼选在海边，浪声做背景，亲友掌声如潮。交换戒指时他手抖得厉害，低声笑自己：「上台都不抖。」你握住他的手帮他戴好，他立刻十指扣紧，宣誓说得又快又坚定：「余生每一场，都和你一起。」",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 36,
+     "title": "求婚婚礼",
+     "scene": "宿舍厨房 · 婚后第一夜",
+     "appearance": "田柾国，系着围裙，鼻尖沾了一点面粉；白T恤、纹身手臂",
+     "declared_chars": 86,
+     "text": "婚后第一夜没去酒店，你们挤在厨房煮拉面。他系着围裙，鼻尖沾面粉，把煎得最圆的蛋夹给你，像很多年前那样。你笑着说没变，他摇头：「变了，以前是追你，现在是养你。」锅里咕嘟冒泡。",
+     "modes": null,
+     "stage": {
+      "label": "求婚婚礼",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 37,
+     "title": "婚后怀孕",
+     "scene": "舞台侧幕 · 候场",
+     "appearance": "田柾国，舞台装闪着细钻，耳返线垂在颈侧；白T恤、纹身手臂",
+     "declared_chars": 91,
+     "text": "验孕棒两条线那天，他刚下舞台，妆还没卸。你把结果递过去，他愣了十秒，耳返线垂在颈侧都忘了摘，随即红着眼抱住你，力气却放得极轻：「我们要有宝宝了……我先把重活全包了，你只管好好休息。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 91,
+     "total_chars": 91
+    },
+    {
+     "no": 38,
+     "title": "婚后怀孕",
+     "scene": "旧书店 · 午后",
+     "appearance": "田柾国，捧着旧书，睫毛在光里轻轻颤；白T恤、纹身手臂",
+     "declared_chars": 89,
+     "text": "孕期你半夜想吃酸的，他二话不说起身去买，回来额头带汗。白天他陪你逛旧书店，捧着育儿书看得比歌词还认真，还在便签上画宝宝的小像，贴满冰箱：「先练练，以后画全家福，一年一张不许缺。」",
+     "modes": null,
+     "stage": {
+      "label": "婚后怀孕",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 89,
+     "total_chars": 89
+    },
+    {
+     "no": 39,
+     "title": "生子日常",
+     "scene": "樱花小路 · 推车散步",
+     "appearance": "田柾国，浅色风衣，伸手替你拂去花瓣；白T恤、纹身手臂",
+     "declared_chars": 86,
+     "text": "孩子出生后，樱花小路成了你们的散步路线。他推着婴儿车，另一只手牵你，哄睡时哼着那首以你命名的歌。花瓣落在宝宝毯子上，他轻轻拂掉，又替你拂掉肩头的：「两个宝贝，都得照顾好。」",
+     "modes": null,
+     "stage": {
+      "label": "生子家庭",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 86,
+     "total_chars": 86
+    },
+    {
+     "no": 40,
+     "title": "白头相守",
+     "scene": "深夜便利店 · 热牛奶",
+     "appearance": "田柾国，棒球帽压低，提着两杯热牛奶；白T恤、纹身手臂",
+     "declared_chars": 93,
+     "text": "多年后头发白了，他还提着两杯热牛奶从便利店出来，帽檐压得低低的。孩子们都成家了，他把牛奶塞进你手里，牵你慢慢往家走：「下辈子我还唱歌，还健身，还在人群里一眼找到你，这次换我先牵你的手。」",
+     "modes": null,
+     "stage": {
+      "label": "白头相守",
+      "affection": 99,
+      "source": "title"
+     },
+     "text_chars": 93,
+     "total_chars": 93
+    }
+   ]
+  }
+ ]
+}

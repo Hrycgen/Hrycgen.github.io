@@ -1,0 +1,3058 @@
+{
+ "group": "aespa",
+ "female_group": true,
+ "dual_mode": true,
+ "source_file": "素材-aespa润色版.md",
+ "chapters": [
+  {
+   "index": 1,
+   "title": "第1章 共通线《KWANGYA的相遇》",
+   "type": "common",
+   "member": null,
+   "retired": false,
+   "intro": "同人虚构。",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇 · 练习室镜前",
+     "scene": "练习室镜前",
+     "appearance": "四人（本幕焦点KARINA），宽松卫衣、马尾、额角薄汗",
+     "declared_chars": 107,
+     "text": "GISELLE靠音箱打拍子，WINTER系鞋带，NINGNING举手机对镜比耶。KARINA按停音乐，用袖口擦开镜面雾气，点了点你的脚尖：「转十五度，别跟镜子较劲，听鼓点落脚。」你重跳一遍，她只点头：「这次对了。」",
+     "modes": {
+      "friendship": "练完四人瘫在地板上分水，KARINA把你的名字也写进练习表最后一行。",
+      "romance": "散场时KARINA走在你外侧，替你挡住走廊的穿堂风，步子放得很慢。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 174
+    },
+    {
+     "no": 2,
+     "title": "初遇 · KWANGYA概念摄影棚",
+     "scene": "KWANGYA概念摄影棚",
+     "appearance": "四人（本幕焦点GISELLE），银黑舞台装、利落眼线",
+     "declared_chars": 110,
+     "text": "干冰漫过脚踝，KARINA扶正WINTER耳返，NINGNING对æ标志摆造型。GISELLE把台词卡翻到背面，先用rap节奏念错你的名字，又韩英日纠正，眨眼道：「Sorry，刚才那版是限定remix，正片从你点头起。」",
+     "modes": {
+      "friendship": "拍摄间隙GISELLE教你摆æ手势，四人对着监视器笑成一团。",
+      "romance": "蓝紫光扫过来时，GISELLE侧身替你挡住强光，小声问你眼睛酸不酸。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 174
+    },
+    {
+     "no": 3,
+     "title": "初遇 · 深夜宿舍阳台",
+     "scene": "深夜宿舍阳台",
+     "appearance": "四人（本幕焦点WINTER），素色睡衣、披着薄外套",
+     "declared_chars": 105,
+     "text": "NINGNING在屋里画月亮，GISELLE煮着拉面，KARINA收起晾干的练习服。WINTER抱膝坐在你旁边，半天才把热牛奶推过来：「别误会，多热了一杯。」你喝了一口，她盯着杯沿小声补：「……好喝就都喝完。」",
+     "modes": {
+      "friendship": "阳台小桌挤得满满当当，WINTER把最后一块年糕夹进你碗里，GISELLE直喊偏心。",
+      "romance": "夜风凉下来，WINTER把薄外套分你一半，自己缩着肩也不肯挪开。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 179
+    },
+    {
+     "no": 4,
+     "title": "初遇 · 便利店窗边",
+     "scene": "便利店窗边",
+     "appearance": "四人（本幕焦点NINGNING），棒球帽压低、抱着热饮",
+     "declared_chars": 101,
+     "text": "KARINA挑无糖茶，GISELLE对着冰柜念英文配料，WINTER蹲着看布丁日期。NINGNING把关东煮塞进你手里，帽檐下眼睛发亮：「快吃，萝卜要趁热，凉了就没灵魂啦！」她还抽纸巾擦掉你袖口的汤渍。",
+     "modes": {
+      "friendship": "结账时四人凑零钱，NINGNING坚持把找零的硬币塞给你当纪念。",
+      "romance": "玻璃窗蒙着雾，NINGNING在雾上画了个小爱心，又红着脸赶紧擦掉。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 167
+    },
+    {
+     "no": 5,
+     "title": "初遇 · 汉江边步道",
+     "scene": "汉江边步道",
+     "appearance": "四人（本幕焦点KARINA），针织开衫、长发被风吹起",
+     "declared_chars": 107,
+     "text": "GISELLE骑车铃铛叮当响，WINTER追着落叶跑，NINGNING蹲下拍江面碎光。KARINA把你的围巾绕紧一圈，检查完四人的水瓶才开口：「风大，走内侧。累了就说，不用硬撑到桥头。」她放慢步子，等最后的人跟上。",
+     "modes": {
+      "friendship": "江边长椅排排坐，KARINA把橘子剥好，一人分两瓣，NINGNING把橘皮摆成小船。",
+      "romance": "夕阳落到桥面时，KARINA停下来陪你看完最后一抹光才继续走。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 180
+    },
+    {
+     "no": 6,
+     "title": "初遇 · 录音棚",
+     "scene": "录音棚",
+     "appearance": "四人（本幕焦点GISELLE），耳机挂在颈间、素颜淡妆",
+     "declared_chars": 107,
+     "text": "KARINA在歌词纸上标呼吸点，WINTER闭眼听自己的高音，NINGNING在谱边画小蛇。GISELLE戴上耳机，用指节敲桌打十六分音符：「这句rap别抢拍，像说悄悄话，尾音再甩出去，懂？」她示范一遍，冲你挑眉。",
+     "modes": {
+      "friendship": "录完四人挤在监听音箱前，GISELLE把你的和声也留进了小样里。",
+      "romance": "GISELLE摘下一边耳机扣到你耳上，两个人听同一段旋律听完。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 170
+    },
+    {
+     "no": 7,
+     "title": "初遇 · 舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "四人（本幕焦点WINTER），演出服未换、耳返还戴着",
+     "declared_chars": 106,
+     "text": "KARINA清点耳返，GISELLE活动手腕，NINGNING探头看应援棒海。WINTER把备用麦塞回架子，站到你身侧，声音压得很低：「外面很吵，你站这儿。」停了两秒，她又补一句：「不是怕你丢，是……位置刚好。」",
+     "modes": {
+      "friendship": "安可前四人围成圈喊口号，WINTER把你的手也拉进圈里叠上。",
+      "romance": "幕布后灯光昏暗，WINTER的袖口一直挨着你的手背，没有移开。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 167
+    },
+    {
+     "no": 8,
+     "title": "初遇 · 咖啡馆角落",
+     "scene": "咖啡馆角落",
+     "appearance": "四人（本幕焦点NINGNING），贝雷帽、捧着拿铁",
+     "declared_chars": 103,
+     "text": "KARINA回行程消息，GISELLE把菜单念成rap，WINTER给拿铁拉花拍照。NINGNING翻开速写本，画下你捧杯的样子，推过来邀功：「看，眼睛画得最像！不许说丑，我可是练了好久的。」雨点正敲着窗。",
+     "modes": {
+      "friendship": "速写本传了一圈，NINGNING在最后一页画了五个人挤一张桌子，WINTER指着自己说画胖了。",
+      "romance": "NINGNING把画撕下来送你，背面写着小小的「只画给你看」。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 181
+    },
+    {
+     "no": 9,
+     "title": "熟悉 · 雨后街道",
+     "scene": "雨后街道",
+     "appearance": "四人（本幕焦点KARINA），透明雨伞、鞋尖沾水",
+     "declared_chars": 104,
+     "text": "GISELLE踩水洼溅起水花，WINTER躲到她身后，NINGNING拍霓虹倒影。KARINA把透明伞往你那边倾，自己肩头湿了一片，只说：「水洼深，绕左边。鞋湿了回宿舍先换，别拖。」你低头时，纸巾已递到手边。",
+     "modes": {
+      "friendship": "两把伞走完长街，KARINA回头数人数，确认一个都没落下才放心。",
+      "romance": "伞面雨声很密，KARINA握伞的手离你的手只有一指宽。"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 163
+    },
+    {
+     "no": 10,
+     "title": "熟悉 · 旧书店",
+     "scene": "旧书店",
+     "appearance": "四人（本幕焦点GISELLE），毛衣长裙、指尖抚过书脊",
+     "declared_chars": 98,
+     "text": "KARINA找编舞图册，WINTER翻狗狗画册，NINGNING在旧明信片前挪不动步。GISELLE抽出英文诗集，韩日英混着读错一行，自己先笑弯了腰：「翻译事故现场——但这句送你，意思我慢慢讲。」",
+     "modes": {
+      "friendship": "一人挑一本书交换，GISELLE在扉页用三种语言写留言，KARINA那本最厚。",
+      "romance": "木架间光线昏黄，GISELLE念诗的声音放得很轻，只够你听清。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 168
+    },
+    {
+     "no": 11,
+     "title": "熟悉 · 海边堤岸",
+     "scene": "海边堤岸",
+     "appearance": "四人（本幕焦点WINTER），白衬衫挽袖、赤脚踩沙",
+     "declared_chars": 99,
+     "text": "KARINA铺野餐垫，GISELLE追着海鸥喊英文，NINGNING用贝壳摆æ。WINTER赤脚踩进浅浪，冻得缩肩，却把拖鞋踢到你脚边：「穿上，沙里有碎贝壳。」她嘴上嫌麻烦，手还扶着你的手腕怕你滑。",
+     "modes": {
+      "friendship": "堤岸沙面写满名字，海浪冲掉一半，WINTER又蹲下把缺口补全。",
+      "romance": "退潮时WINTER陪你捡贝壳，最完整的那枚悄悄放进你口袋。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 159
+    },
+    {
+     "no": 12,
+     "title": "熟悉 · 游乐园摩天轮",
+     "scene": "游乐园摩天轮",
+     "appearance": "四人（本幕焦点NINGNING），牛仔外套、笑眼弯弯",
+     "declared_chars": 102,
+     "text": "KARINA数轿厢编号，GISELLE对窗外夜景即兴押韵，WINTER抱紧扶手装镇定。NINGNING贴着玻璃画雾气爱心，又赶紧擦掉一半：「升到最高时许愿最灵，你先说，我保证不偷听——好吧，偷听一点点。」",
+     "modes": {
+      "friendship": "轿厢升到顶端，四人一起喊出愿望，NINGNING喊得最大声。",
+      "romance": "城市灯火铺在脚下，NINGNING许完愿，悄悄看了你一眼才笑。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 163
+    },
+    {
+     "no": 13,
+     "title": "熟悉 · 宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "四人（本幕焦点KARINA），围裙系在腰间、头发松松挽起",
+     "declared_chars": 99,
+     "text": "GISELLE切葱切出rap节奏，WINTER守着电饭煲，NINGNING偷尝汤被烫得直扇风。KARINA系好围裙，把四人份量写在冰箱贴上，尝一口添了盐：「都坐下，烫的慢慢吃，今天谁也不许剩青菜。」",
+     "modes": {
+      "friendship": "小桌边筷子打架抢排骨，KARINA笑着把自己那块让给NINGNING。",
+      "romance": "洗碗时KARINA站在你旁边擦盘子，厨房的蒸汽糊了两个人的视线。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 166
+    },
+    {
+     "no": 14,
+     "title": "熟悉 · 公司天台",
+     "scene": "公司天台",
+     "appearance": "四人（本幕焦点GISELLE），运动服、坐在栏杆边",
+     "declared_chars": 102,
+     "text": "KARINA拉伸肩颈，WINTER靠栏杆发呆，NINGNING给晚霞调滤镜。GISELLE把矿泉水瓶当麦克风，英韩混搭freestyle吐槽加班，最后一句指向你：「这位观众，掌声欠了三天，今天连本带利。」",
+     "modes": {
+      "friendship": "天台冰棍吃到一半，GISELLE把中奖的棍子举起来，WINTER凑过去核对小字。",
+      "romance": "晚霞烧到最红时，GISELLE收起玩笑，陪你安安静静看完。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 171
+    },
+    {
+     "no": 15,
+     "title": "熟悉 · 机场候机厅",
+     "scene": "机场候机厅",
+     "appearance": "四人（本幕焦点WINTER），墨镜推上发顶、拖着行李箱",
+     "declared_chars": 101,
+     "text": "KARINA核对登机牌，GISELLE用日语问路，NINGNING拖着箱子转圈。WINTER把墨镜推上发顶，默默把你的登机牌夹进她的护照套：「放我这儿，你总丢东西。」广播响起，她先拽住你袖口确认你跟上。",
+     "modes": {
+      "friendship": "候机时四人分一副扑克，WINTER输了也不赖账，乖乖贴纸条。",
+      "romance": "落地窗外飞机起落，WINTER靠着你的肩打了个短短的盹。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 159
+    },
+    {
+     "no": 16,
+     "title": "熟悉 · 演唱会后台",
+     "scene": "演唱会后台",
+     "appearance": "四人（本幕焦点NINGNING），卸了一半的妆、披着毯子",
+     "declared_chars": 100,
+     "text": "KARINA卸耳返清点服装，GISELLE瘫在沙发哼新旋律，WINTER抱毯子闭目养神。NINGNING妆卸一半，举彩带在你头上比蝴蝶结，笑得直球：「今天你喊应援喊破音啦，我在台上都听见了，超可爱！」",
+     "modes": {
+      "friendship": "彩带缠成手环一人一个，NINGNING给你编的那个最花哨，还打了蝴蝶结。",
+      "romance": "后台灯光渐暗，NINGNING把毯子分你一半，靠着墙跟你说话。"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 167
+    },
+    {
+     "no": 17,
+     "title": "心动与深交 · 美术馆展厅",
+     "scene": "美术馆展厅",
+     "appearance": "四人（本幕焦点KARINA），黑高领、长靴",
+     "declared_chars": 102,
+     "text": "GISELLE给抽象画配英文解说，WINTER盯着小狗雕塑，NINGNING掏速写本临摹。KARINA在光影墙前停下，等你走近才低声说：「别只看最亮的那幅，边上这幅，越看越耐看。」她站的位置替你挡开人流。",
+     "modes": {
+      "friendship": "留言本一人一句，KARINA写「下次还一起来」，GISELLE在旁边画了箭头点赞。",
+      "romance": "展厅安静，KARINA放慢脚步，始终走在与你同一步调上。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 171
+    },
+    {
+     "no": 18,
+     "title": "心动与深交 · 滑冰场",
+     "scene": "滑冰场",
+     "appearance": "四人（本幕焦点GISELLE），白色羽绒服、围巾裹到下巴",
+     "declared_chars": 102,
+     "text": "KARINA扶WINTER起步，NINGNING转圈摔进软垫大笑。GISELLE围巾裹到下巴，倒滑着用rap数拍教你：「一二，推冰；三四，别抓我袖子——抓吧抓吧，摔了算我的，帅气算你的。」她笑出一团白雾。",
+     "modes": {
+      "friendship": "手拉手滑成一串小火车，GISELLE在最前面喊拍子，NINGNING在尾巴上尖叫。",
+      "romance": "你站稳那一刻，GISELLE松手退开，眼睛却一直没离开你。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 172
+    },
+    {
+     "no": 19,
+     "title": "心动与深交 · 山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "四人（本幕焦点WINTER），冲锋衣、脸颊冻得微红",
+     "declared_chars": 101,
+     "text": "KARINA分热水，GISELLE对云海喊三语早安，NINGNING举手机连拍日出。WINTER把暖宝宝塞进你手心，自己冻红鼻尖还嘴硬：「我不冷，你手冰得像冰块。」日出漫上来，她的肩膀悄悄靠住你没挪开。",
+     "modes": {
+      "friendship": "观景台的热饭团冒着气，WINTER把海苔碎拍掉才递给你，KARINA分了热茶。",
+      "romance": "云海翻涌，WINTER小声说以后看日出，都要叫上你一起。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 168
+    },
+    {
+     "no": 20,
+     "title": "心动与深交 · 旧唱片店",
+     "scene": "旧唱片店",
+     "appearance": "四人（本幕焦点NINGNING），复古夹克、戴着头戴耳机",
+     "declared_chars": 96,
+     "text": "KARINA挑黑胶看制作人，GISELLE跟着老歌打拍，WINTER戴耳机听得入神。NINGNING把头戴耳机扣到你头上，眼睛弯起：「这首转音我练了超久，你听听像不像——好听就夸我，别客气！」",
+     "modes": {
+      "friendship": "合买的黑胶归大家轮流保管，NINGNING在封套内页画了四个小人加一个你。",
+      "romance": "黑胶沙沙转动，NINGNING跟着哼唱，目光落在你脸上没移开。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 164
+    },
+    {
+     "no": 21,
+     "title": "心动与深交 · 街角花店",
+     "scene": "街角花店",
+     "appearance": "四人（本幕焦点KARINA），碎花裙、抱着一束雏菊",
+     "declared_chars": 96,
+     "text": "GISELLE闻玫瑰打喷嚏，WINTER挑小雏菊，NINGNING画花束配色。KARINA抱起雏菊数了数枝数，抽一支别在你包带上，语气平静：「四束太挤，这一支跟你走。回家记得换水，别晒太阳。」",
+     "modes": {
+      "friendship": "一人抱一束花出店，老板多送的满天星被KARINA拆开，每束都添了一点。",
+      "romance": "花香混着雨后泥土气，KARINA替你扶正包带上的那支雏菊。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 160
+    },
+    {
+     "no": 22,
+     "title": "心动与深交 · 公园长椅",
+     "scene": "公园长椅",
+     "appearance": "四人（本幕焦点GISELLE），卫衣兜帽、晃着双腿",
+     "declared_chars": 99,
+     "text": "KARINA铺垫子，WINTER喂松鼠，NINGNING收集落叶拼字。GISELLE兜帽扣头晃着腿，把落叶当话筒采访你，韩英切换：「请问这位MY，今天快乐指数几分？答错要请我喝热可可哦，不许赖账。」",
+     "modes": {
+      "friendship": "长椅上晒得人犯困，GISELLE把落叶拼的æ拍下来发群里，WINTER回了个句号。",
+      "romance": "松鼠探头时，GISELLE屏住呼吸，手指悄悄碰了碰你的手背。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 170
+    },
+    {
+     "no": 23,
+     "title": "心动与深交 · 电影院最后一排",
+     "scene": "电影院最后一排",
+     "appearance": "四人（本幕焦点WINTER），卫衣加口罩、抱着爆米花",
+     "declared_chars": 101,
+     "text": "KARINA调座椅，GISELLE小声吐槽预告片，NINGNING抱可乐找吸管。WINTER把爆米花桶往你这边推，眼睛盯着银幕，声音闷在口罩里：「焦糖多的在上面，我没动。」散场灯亮，她还坐着等你先起身。",
+     "modes": {
+      "friendship": "散场路上聊结局，WINTER难得抢话，把彩蛋细节讲给你听，NINGNING在旁边补充。",
+      "romance": "银幕光一明一暗，WINTER的手搭在扶手边，离你很近很近。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 173
+    },
+    {
+     "no": 24,
+     "title": "心动与深交 · 夜市摊位前",
+     "scene": "夜市摊位前",
+     "appearance": "四人（本幕焦点NINGNING），发带束发、举着糖葫芦",
+     "declared_chars": 100,
+     "text": "KARINA看价格牌，GISELLE跟摊主练中文砍价，WINTER盯着烤串咽口水。NINGNING举糖葫芦先递你一颗，中文蹦得脆生：「酸酸甜甜，就是这个味儿！快吃，化了就黏手啦。」她举着竹签等你评价。",
+     "modes": {
+      "friendship": "一碗炒年糕分着吃，NINGNING把最后一块鱼饼夹给你，GISELLE假装没看见。",
+      "romance": "灯串把夜色烘得暖黄，NINGNING走在你身边，步子蹦蹦跳跳。"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 172
+    },
+    {
+     "no": 25,
+     "title": "磨合 · 图书馆靠窗位",
+     "scene": "图书馆靠窗位",
+     "appearance": "四人（本幕焦点KARINA），眼镜架在鼻梁、摊开笔记本",
+     "declared_chars": 104,
+     "text": "GISELLE戴耳机写词，WINTER趴桌补觉，NINGNING画书签。KARINA把改了三次的行程表推给你，笔尖停在冲突那格，声音放轻：「刚才我语气重了。先听你的安排，再一起改，行吗？」午后阳光落在纸页上。",
+     "modes": {
+      "friendship": "行程表重新排好，KARINA在空档处画了休息符号，WINTER立刻趴下响应。",
+      "romance": "和好后KARINA把眼镜摘下来揉眉心，难得露出疲惫的样子给你看。"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 174
+    },
+    {
+     "no": 26,
+     "title": "磨合 · 健身房镜墙前",
+     "scene": "健身房镜墙前",
+     "appearance": "四人（本幕焦点GISELLE），运动套装、扎高马尾",
+     "declared_chars": 98,
+     "text": "KARINA纠正WINTER的深蹲，NINGNING对镜子比肌肉。GISELLE扎高马尾，在跑步机上边喘边rap数数，冲你摆手：「别、别加速度了——教练，你这笑容比器械还吓人，休息一分钟行不行？」",
+     "modes": {
+      "friendship": "垫子上瘫倒一片，GISELLE把蛋白棒掰开分着吃，NINGNING嫌不够甜。",
+      "romance": "GISELLE擦着汗靠过来，认真说刚才那句玩笑话，你别往心里去。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 168
+    },
+    {
+     "no": 27,
+     "title": "磨合 · 泳池边躺椅",
+     "scene": "泳池边躺椅",
+     "appearance": "四人（本幕焦点WINTER），防晒衫、墨镜滑到鼻尖",
+     "declared_chars": 99,
+     "text": "KARINA涂防晒，GISELLE在浅水区扑腾，NINGNING给泳圈打气。WINTER墨镜滑到鼻尖，把冰镇西瓜推给你，闷声道：「刚才不该躲你……不是讨厌你，是怕水溅你身上。」说完，她先低头啃西瓜。",
+     "modes": {
+      "friendship": "池边水仗打得热闹，WINTER却护着你的毛巾，死活不让它沾水。",
+      "romance": "水面波光晃眼，WINTER把墨镜戴到你脸上，自己眯着眼睛笑。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 160
+    },
+    {
+     "no": 28,
+     "title": "磨合 · 雪地小径",
+     "scene": "雪地小径",
+     "appearance": "四人（本幕焦点NINGNING），红色围巾、手套沾雪",
+     "declared_chars": 95,
+     "text": "KARINA检查大家的手套，GISELLE用雪写英文名，WINTER堆小雪狗。NINGNING红围巾裹紧，捧着雪球直球道歉：「昨天我说话太冲啦，对不起嘛。你原谅我，我就把雪人鼻子让给你安！」",
+     "modes": {
+      "friendship": "雪人堆完还缺鼻子，NINGNING把自己的围巾也给它绕了一圈，KARINA拍照存档。",
+      "romance": "雪花落在睫毛上，NINGNING凑近替你吹掉，呼吸带着热气。"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 167
+    },
+    {
+     "no": 29,
+     "title": "磨合 · 樱花道",
+     "scene": "樱花道",
+     "appearance": "四人（本幕焦点KARINA），浅粉针织、发间落了花瓣",
+     "declared_chars": 101,
+     "text": "GISELLE接花瓣许愿，WINTER拍落花，NINGNING把花瓣夹进速写本。KARINA拂掉你发间的花瓣，却留一片在自己掌心，难得迟疑：「行程再满，春天这条路，我想陪你们走完。」风把整条路染成淡粉。",
+     "modes": {
+      "friendship": "樱花树下铺开野餐垫，KARINA把饭团按口味分好，GISELLE抢了金枪鱼的。",
+      "romance": "花瓣如雨，KARINA掌心那片一直没丢，收进了口袋里。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 167
+    },
+    {
+     "no": 30,
+     "title": "磨合 · 地铁站台",
+     "scene": "地铁站台",
+     "appearance": "四人（本幕焦点GISELLE），风衣、耳机线垂在胸前",
+     "declared_chars": 97,
+     "text": "KARINA看线路图，WINTER靠柱子打盹，NINGNING数广告牌。GISELLE耳机线垂在胸前，跟着进站提示音即兴押韵，小声吐槽：「晚高峰像打歌舞台，人人抢C位——抓紧我，别被挤成伴舞。」",
+     "modes": {
+      "friendship": "同一节车厢挤得满满，GISELLE把靠门位置让给NINGNING，自己抓着吊环晃。",
+      "romance": "列车进站带起风，GISELLE侧身替你挡住涌来的人流。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 165
+    },
+    {
+     "no": 31,
+     "title": "磨合 · 杂志摄影棚",
+     "scene": "杂志摄影棚",
+     "appearance": "四人（本幕焦点WINTER），高定礼服、珠宝闪烁",
+     "declared_chars": 98,
+     "text": "KARINA试礼服裙摆，GISELLE对镜练表情，NINGNING挑耳环。WINTER高定礼服行动不便，站着等你递水，低声说：「刚才摄影师夸你眼光好……我也觉得。」快门响起，她下意识往你这边偏头。",
+     "modes": {
+      "friendship": "拍摄结束四人换回私服，WINTER把高跟鞋拎在手里跟大家走。",
+      "romance": "柔光箱的光很淡，WINTER递还水杯时，指尖在你掌心停了一瞬。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 159
+    },
+    {
+     "no": 32,
+     "title": "磨合 · 化妆间",
+     "scene": "化妆间",
+     "appearance": "四人（本幕焦点NINGNING），浴袍外搭、头发夹着发卡",
+     "declared_chars": 99,
+     "text": "KARINA闭眼补妆，GISELLE哼歌挑口红，WINTER对镜整理刘海。NINGNING发卡别满头，凑近镜子跟你说实话：「有事直说哦，我最怕猜来猜去。你不开心，要第一个告诉我，拉钩上吊，不许变！」",
+     "modes": {
+      "friendship": "镜子前互相检查妆容，NINGNING给你别了枚同款小发卡，WINTER说像姐妹款。",
+      "romance": "镜前灯一排亮着，NINGNING拉钩的手指勾着你的，晃了两下才松。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 173
+    },
+    {
+     "no": 33,
+     "title": "约定 · 排练厅走廊",
+     "scene": "排练厅走廊",
+     "appearance": "四人（本幕焦点KARINA），练功服、抱着水杯",
+     "declared_chars": 101,
+     "text": "GISELLE拉伸，WINTER抱水杯靠墙，NINGNING在墙贴上画小星星。KARINA把未来三个月的计划摊开，逐项念完才看你：「舞台会越来越大，但排练后一起吃饭这条，不许取消。」走廊尽头飘来钢琴声。",
+     "modes": {
+      "friendship": "计划表末尾签满名字，KARINA把复印件一人发一份，NINGNING在边角画星星。",
+      "romance": "KARINA收起计划表，认真说你的位置，她一直都留着。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 169
+    },
+    {
+     "no": 34,
+     "title": "约定 · 宿舍客厅沙发",
+     "scene": "宿舍客厅沙发",
+     "appearance": "四人（本幕焦点GISELLE），家居服、抱着抱枕",
+     "declared_chars": 97,
+     "text": "KARINA切水果，WINTER抢抱枕，NINGNING调综艺音量。GISELLE抱着抱枕，把票根当书签，英韩混着宣布：「约定写好了，谁反悔谁洗碗——你作证，我可是用rap发过誓的，节奏为证。」",
+     "modes": {
+      "friendship": "沙发窝成一团看综艺，GISELLE把零食袋轮流传，WINTER抱着抱枕睡着了。",
+      "romance": "电视光一闪一闪，GISELLE把票根塞进你手里，让你保管。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 165
+    },
+    {
+     "no": 35,
+     "title": "约定 · 屋顶花园",
+     "scene": "屋顶花园",
+     "appearance": "四人（本幕焦点WINTER），白裙、指尖沾着泥土",
+     "declared_chars": 99,
+     "text": "KARINA浇茉莉，GISELLE给藤蔓编辫子，NINGNING画花盆图案。WINTER指尖沾泥，把小盆栽推到你面前，声音很轻：「每周见一次……忙也见。你要是忘，我就抱着它去堵你。」晚风送来茉莉香。",
+     "modes": {
+      "friendship": "花盆一人一个写名字，WINTER写的那盆叫「下周见」，GISELLE笑她太直白。",
+      "romance": "藤蔓爬满栏杆，WINTER陪你看晚霞，手一直搭在盆栽边没收回。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 170
+    },
+    {
+     "no": 36,
+     "title": "约定 · 湖边木屋",
+     "scene": "湖边木屋",
+     "appearance": "四人（本幕焦点NINGNING），格子衬衫、捧着马克杯",
+     "declared_chars": 96,
+     "text": "KARINA生壁炉，GISELLE煮热可可，WINTER裹毯看湖雾。NINGNING捧着马克杯，哈气在窗上画四人小像，拉着你看：「以后每年都来好不好？我画都画好了，你不许说没空，听见没有呀！」",
+     "modes": {
+      "friendship": "木屋火锅咕嘟冒泡，NINGNING把窗上那幅画描下来，贴在冰箱门上。",
+      "romance": "湖面雾气未散，NINGNING把马克杯换到你手里，说这杯更甜。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 161
+    },
+    {
+     "no": 37,
+     "title": "约定 · 城市观景台",
+     "scene": "城市观景台",
+     "appearance": "四人（本幕焦点KARINA），长大衣、发丝飞扬",
+     "declared_chars": 101,
+     "text": "GISELLE数灯火编歌词，WINTER哈着白气，NINGNING拍夜景。KARINA长大衣被风吹起，把计划表最后一页翻给你：「更大的舞台、更远的城市——名单里一直有你，这点不变。」万家灯火在脚下亮起。",
+     "modes": {
+      "friendship": "观景台上轮流许愿，KARINA带头说得清清楚楚，NINGNING许了三个。",
+      "romance": "风很大，KARINA站到迎风面，陪你把夜景看到最后。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 164
+    },
+    {
+     "no": 38,
+     "title": "约定 · 生日派对现场",
+     "scene": "生日派对现场",
+     "appearance": "四人（本幕焦点GISELLE），小礼服裙、头戴生日帽",
+     "declared_chars": 97,
+     "text": "KARINA点蜡烛，WINTER藏礼物，NINGNING画生日卡。GISELLE戴生日帽，用三语唱跑调的生日歌，吹蜡烛前指向你：「愿望分你一半，剩下的保密——反正和你们有关。」气球彩带堆满房间。",
+     "modes": {
+      "friendship": "蛋糕切开先分草莓，GISELLE把最大那块推到你面前，WINTER默默递叉子。",
+      "romance": "蜡烛摇曳，GISELLE许愿时睁开一只眼，偷偷看了你一下。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 165
+    },
+    {
+     "no": 39,
+     "title": "约定 · 跨年广场",
+     "scene": "跨年广场",
+     "appearance": "四人（本幕焦点WINTER），羽绒服拉到顶、哈着白气",
+     "declared_chars": 98,
+     "text": "KARINA分手套，GISELLE倒数喊错拍，NINGNING举仙女棒。WINTER羽绒服拉到顶，烟花炸开时拽住你袖口，嘴硬道：「人多，怕你走丢才抓的。」倒计时归零，人群欢呼起来，她的手还没松开。",
+     "modes": {
+      "friendship": "广场上喊声震天，WINTER把仙女棒分你一支，两个人一起挥出光圈。",
+      "romance": "烟花在头顶炸开，WINTER仰头看着，袖口还攥在她手里。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 159
+    },
+    {
+     "no": 40,
+     "title": "约定 · 粉丝见面会后",
+     "scene": "粉丝见面会后",
+     "appearance": "四人（本幕焦点NINGNING），私服卫衣、卸下舞台妆",
+     "declared_chars": 101,
+     "text": "KARINA收应援信，GISELLE对空座位鞠躬，WINTER捡彩带。NINGNING卸下舞台妆，拉你到台边坐下，直球收尾：「今天说好啦，以后不管多远，你都要来看我们，我会一眼找到你！」空场馆只剩回声。",
+     "modes": {
+      "friendship": "台边分剩余的应援糖，NINGNING把包装纸折成小星星，一人塞一颗。",
+      "romance": "灯光渐暗，NINGNING靠着你的肩，说下次见面会，还要第一个找你。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 169
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "title": "第2章 KARINA个人线",
+   "type": "personal",
+   "member": "KARINA",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇 · 练习室镜前",
+     "scene": "练习室镜前",
+     "appearance": "KARINA，宽松卫衣、马尾、额角薄汗",
+     "declared_chars": 97,
+     "text": "音箱的节拍停在第八拍，你在镜前站反了方向。KARINA关掉音乐，用鞋尖点了点地胶上的十字标记：「先站这里，肩放松。」她把多余的水递给你，自己靠着镜子核对走位表，像刚认识就先替你把慌乱排好了顺序。",
+     "modes": {
+      "friendship": "她在走位表边上写下你的名字，说以后排练你负责喊停，她负责陪你重来。",
+      "romance": "她替你重新系紧松开的鞋带，起身时低声说，明天同一时间，她还站这个位置等你。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 167
+    },
+    {
+     "no": 2,
+     "title": "初遇 · KWANGYA概念摄影棚",
+     "scene": "KWANGYA概念摄影棚",
+     "appearance": "KARINA，银黑舞台装、利落眼线",
+     "declared_chars": 100,
+     "text": "蓝紫光束扫过干冰，你被地上的线缆绊得一晃。KARINA抬手示意摄影师暂停，先把线缆踢到标记外，才回到光里摆好开场姿势。「镜头前别躲，」她看着你说，「站稳，画面就稳了。」快门声随即连成一片，你也站直了。",
+     "modes": {
+      "friendship": "她拉你站到监视器旁一起挑照片，嘴上挑剔构图，手却把你拍得最好的一张单独存了下来。",
+      "romance": "散场后她把外套披到你肩上挡棚里的冷气，自己只穿舞台装去和导演确认最后一组镜头。"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 179
+    },
+    {
+     "no": 3,
+     "title": "初遇 · 深夜宿舍阳台",
+     "scene": "深夜宿舍阳台",
+     "appearance": "KARINA，素色睡衣、披着薄外套",
+     "declared_chars": 96,
+     "text": "阳台门只开了一条缝，晚风把晾着的毛巾吹得轻晃。KARINA端着两杯热牛奶出来，把不加糖的那杯推给你：「你下午说甜的喝多了，我记着。」楼下便利店的灯还亮着，她陪你坐到两只杯子见底才催你回屋休息。",
+     "modes": {
+      "friendship": "她把阳台小桌擦干净，约你以后睡不着就来这里报到，不许一个人对着天花板发呆。",
+      "romance": "她把薄外套分你一半搭在膝上，望着楼下灯火说，这样安静地待着，比什么都让她放松。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 172
+    },
+    {
+     "no": 4,
+     "title": "初遇 · 便利店窗边",
+     "scene": "便利店窗边",
+     "appearance": "KARINA，棒球帽压低、抱着热饮",
+     "declared_chars": 95,
+     "text": "玻璃窗蒙着雾，你在关东煮柜前犹豫了半天。KARINA把帽檐又压低一点，准确夹起你刚才看过两次的萝卜和魔芋丝：「想吃就拿，纠结比热量还耗人。」结账时她顺手多拿了一小包纸巾，塞进你外套的口袋里。",
+     "modes": {
+      "friendship": "她把最后一串鱼饼掰成两半分你，宣布以后深夜觅食轮流请客，谁也不许赖账。",
+      "romance": "她用指尖在雾窗上写了你的名字，又很快擦掉，转头去研究货架，装作什么都没发生。"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 168
+    },
+    {
+     "no": 5,
+     "title": "初遇 · 汉江边步道",
+     "scene": "汉江边步道",
+     "appearance": "KARINA，针织开衫、长发被风吹起",
+     "declared_chars": 95,
+     "text": "骑行铃从身后响起，KARINA伸手把你往步道内侧带了一步，自己走在靠车道的那边。江面被夕阳切成碎金，她把被风吹乱的头发别到耳后：「下次带件外套，江边六点以后就凉。」你这才发现她记住了你怕冷。",
+     "modes": {
+      "friendship": "她陪你沿江走完最后一公里，边走边替你复盘白天的烦心事，一件件拆得很清楚。",
+      "romance": "她放慢脚步配合你的步子，夕阳落下去时说，今天这段路，她想和你再走很多次。"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 167
+    },
+    {
+     "no": 6,
+     "title": "初遇 · 录音棚",
+     "scene": "录音棚",
+     "appearance": "KARINA，耳机挂在颈间、素颜淡妆",
+     "declared_chars": 96,
+     "text": "节拍器在隔音墙里一声声响，你录到第三遍还是抢拍。KARINA在玻璃外抬手比了个放慢的手势，推门进来把歌词纸转正：「别盯着红灯，听鼓点落下再开口。」第四遍录完，她在文件备注里写了你的名字和日期。",
+     "modes": {
+      "friendship": "她把你的试唱存进单独文件夹，说等你唱稳了，要和你录一首只在宿舍放的合唱。",
+      "romance": "她摘下耳机分你一只回放刚才那遍，肩膀挨得很近，听完只说了一句，进步比你想的大。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 171
+    },
+    {
+     "no": 7,
+     "title": "初遇 · 舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "KARINA，演出服未换、耳返还戴着",
+     "declared_chars": 95,
+     "text": "台前欢呼还没散，幕布后堆着道具箱和水瓶。KARINA一下台先数人头，确认成员都在，才把耳返摘下来揉了揉耳朵。她看见你攥着流程单发呆，抽走单子仔细折好：「结束了，剩下的交给我，你先坐下喝水。」",
+     "modes": {
+      "friendship": "她把谢幕时捡到的彩带塞给你一截，说这是你们第一次一起跑完舞台的纪念，不许弄丢。",
+      "romance": "她靠着道具箱闭眼缓了十秒，睁眼先问你累不累，全场最累的人倒先惦记起你来。"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 170
+    },
+    {
+     "no": 8,
+     "title": "初遇 · 咖啡馆角落",
+     "scene": "咖啡馆角落",
+     "appearance": "KARINA，贝雷帽、捧着拿铁",
+     "declared_chars": 96,
+     "text": "细密雨点敲着窗，你把拿铁上的拉花搅得乱七八糟。KARINA看了一眼，没笑你，只把自己那杯没动过的推过来交换：「这杯拍完照再喝。」她翻开随身行程本确认下午的安排，顺手把你的名字写进了空档的旁边。",
+     "modes": {
+      "friendship": "她在行程本空档里画了个小太阳，说以后忙完一周，就留一个下午给你发呆聊天。",
+      "romance": "她低头搅着你搅乱的那杯，喝了一口才说，拉花不重要，和谁喝才重要，说完就去看雨。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 171
+    },
+    {
+     "no": 9,
+     "title": "熟悉 · 雨后街道",
+     "scene": "雨后街道",
+     "appearance": "KARINA，透明雨伞、鞋尖沾水",
+     "declared_chars": 96,
+     "text": "水洼倒映着霓虹，你的鞋尖已经湿透。KARINA把伞往你那边倾了大半，自己的肩头淋出一片深色。她低头避开积水，提醒得很具体：「前面那块地砖松，踩右边。」走到路口，她先看车，再示意你跟上她的脚步。",
+     "modes": {
+      "friendship": "她陪你绕远路去买干袜子，路上笑你踩水洼的准头，笑完又把伞柄塞进你手里让你练着撑。",
+      "romance": "她肩头湿了一大片也不说，只在过马路时牵住你的袖口，到了对面才慢慢松开。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 171
+    },
+    {
+     "no": 10,
+     "title": "熟悉 · 旧书店",
+     "scene": "旧书店",
+     "appearance": "KARINA，毛衣长裙、指尖抚过书脊",
+     "declared_chars": 99,
+     "text": "木架间浮着纸香，你抽出一本封面都磨得发白的诗集。KARINA指尖停在同一排书架，抽出旁边那本：「这本批注多，适合你这种爱在页边写字的人。」她说得太准，你翻开扉页，果然看见前任读者密密麻麻的铅笔小字。",
+     "modes": {
+      "friendship": "她买下两本书，一本给你一本留着，约好读完交换，还要在页边互相回话。",
+      "romance": "她把诗集里夹着的旧书签抽出来放进你掌心，说这页她读过三遍，今天起归你保管。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 169
+    },
+    {
+     "no": 11,
+     "title": "熟悉 · 海边堤岸",
+     "scene": "海边堤岸",
+     "appearance": "KARINA，白衬衫挽袖、赤脚踩沙",
+     "declared_chars": 98,
+     "text": "浪一阵阵涌上堤岸，你的拖鞋被冲得东倒西歪。KARINA挽着袖子把鞋拎到高处的石阶，又在沙里插了根树枝做记号：「涨潮前回来拿，我看着时间。」她难得没看手机，陪你数远处货轮的灯，一盏一盏数得格外认真。",
+     "modes": {
+      "friendship": "她和你比赛谁先堆出不倒的沙塔，输了就去买冰棍，结果她堆的塔先塌，她认账认得干脆。",
+      "romance": "海风把她的衬衫吹得鼓起，她站在浪边回头喊你过去，脚印一路从堤岸延伸到你身边。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 176
+    },
+    {
+     "no": 12,
+     "title": "熟悉 · 游乐园摩天轮",
+     "scene": "游乐园摩天轮",
+     "appearance": "KARINA，牛仔外套、笑眼弯弯",
+     "declared_chars": 95,
+     "text": "轿厢升到一半轻轻晃了一下，你下意识抓住扶杆。KARINA没打趣你，把矿泉水拧开递过来，顺势讲起成员们上次坐过山车的糗事。等轿厢升到最高处，她指着远处亮灯的场馆说：「下次巡演，我想站到那里。」",
+     "modes": {
+      "friendship": "她在最高处和你击掌，约定以后每攻克一个大场馆，就回来坐一次摩天轮庆祝。",
+      "romance": "轿厢缓缓下降时她没再说话，只是把手覆在你抓扶杆的手背上，直到落地才收回。"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 166
+    },
+    {
+     "no": 13,
+     "title": "熟悉 · 宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "KARINA，围裙系在腰间、头发松松挽起",
+     "declared_chars": 95,
+     "text": "锅里的汤咕嘟冒泡，你切的葱花大小很不一。KARINA把火调小，重新示范握刀的手势，又把你不吃的那味香料挑了出去：「口味这种事，记住就不难。」她尝了一口汤，先盛一碗放凉，才喊其他成员出来吃饭。",
+     "modes": {
+      "friendship": "她把菜谱写在冰箱贴背面，署名写了你们两个，说这是宿舍新招牌，谁做都得按这个来。",
+      "romance": "她系围裙时让你帮忙打结，你系得歪歪扭扭，她照镜子看了一眼，决定就这么穿着上桌。"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 173
+    },
+    {
+     "no": 14,
+     "title": "熟悉 · 公司天台",
+     "scene": "公司天台",
+     "appearance": "KARINA，运动服、坐在栏杆边",
+     "declared_chars": 96,
+     "text": "晚霞把天台的晾衣绳染成橘色，你练完舞直接瘫坐在地上。KARINA把冰毛巾敷到你后颈，自己坐在栏杆边晃着腿核对明天六点集合的具体时间。「累就说，」她看着楼下车流，「硬撑的人最容易在舞台上出事。」",
+     "modes": {
+      "friendship": "她陪你在天台把明天的队形在脑子里过了一遍，像两个队长开小会，谁也不许偷懒。",
+      "romance": "她把最后一口冰水留给你，晚风吹起她的衣角，她说有你在旁边，她难得不用一直绷着。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 172
+    },
+    {
+     "no": 15,
+     "title": "熟悉 · 机场候机厅",
+     "scene": "机场候机厅",
+     "appearance": "KARINA，墨镜推上发顶、拖着行李箱",
+     "declared_chars": 101,
+     "text": "广播一遍遍催促登机，你的登机牌却找不到了。KARINA停下脚步，把行李箱横在身前当桌子，陪你逐个口袋翻，最后从你外套内袋抽出来：「重要东西放这里，固定位置。」她把自己的护照夹也打开给你看，夹层一模一样。",
+     "modes": {
+      "friendship": "她在你的行李牌背面写了紧急联系电话，说以后出门互相照应，丢什么都不许慌。",
+      "romance": "她把墨镜推上发顶确认你的座位号，登机时走在你后面，像习惯了替你垫后一样自然。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 175
+    },
+    {
+     "no": 16,
+     "title": "熟悉 · 演唱会后台",
+     "scene": "演唱会后台",
+     "appearance": "KARINA，卸了一半的妆、披着毯子",
+     "declared_chars": 95,
+     "text": "化妆镜的灯还亮着，地上散着彩带和空水瓶。KARINA披着毯子坐在椅子上，先问工作人员都吃过饭没有，才开始卸另一半妆。你递上温水，她接过去喝了一口：「今天最后那段，你在侧台比的手势我看见了。」",
+     "modes": {
+      "friendship": "她把安可时用的手幅折好给你，上面有全员签名，说这是后勤功臣的专属奖品。",
+      "romance": "她卸完妆靠在椅背上闭眼，毯子滑下去一半，你替她拉好，她睁眼时目光停了很久。"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 167
+    },
+    {
+     "no": 17,
+     "title": "心动与深交 · 美术馆展厅",
+     "scene": "美术馆展厅",
+     "appearance": "KARINA，黑高领、长靴",
+     "declared_chars": 96,
+     "text": "白墙与光影交错，你在一幅海景前站了太久。KARINA没有催你，在长椅上坐下，把参观手册翻到那幅画的页码折了个角。「你看画的样子，」她等你回头才说，「比画本身安静。」展厅里只剩地毯吞没的脚步声。",
+     "modes": {
+      "friendship": "她陪你把展厅又绕了一圈，轮流给对方讲最喜欢的一幅，讲错了也不许笑话。",
+      "romance": "她把折角的那页手册留给你，说下次再来，她要听你把这幅海讲完。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 160
+    },
+    {
+     "no": 18,
+     "title": "心动与深交 · 滑冰场",
+     "scene": "滑冰场",
+     "appearance": "KARINA，白色羽绒服、围巾裹到下巴",
+     "declared_chars": 96,
+     "text": "冰面泛着冷光，你扶着栏杆挪了三步就停住。KARINA倒滑回来，围巾裹到下巴，只露出一双眼睛：「手给我，重心放低，摔了我接着。」她带着你滑完一整圈，速度慢得被旁边的小朋友超过，她却一点也不着急。",
+     "modes": {
+      "friendship": "她教你刹车教了十遍，第十一遍你成功停住，她举起双手欢呼得比你还大声。",
+      "romance": "她牵着你滑过冰场中央，呼出的白雾散在两人之间，她说慢一点也没关系，她陪你。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 167
+    },
+    {
+     "no": 19,
+     "title": "心动与深交 · 山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "KARINA，冲锋衣、脸颊冻得微红",
+     "declared_chars": 96,
+     "text": "云海在脚下翻涌，日出正一点点漫过山脊。你冻得直跺脚，KARINA从背包里掏出备用的暖宝宝，撕开贴进你手套里：「就知道你会忘带。」她自己只戴了一只手套，另一只手插在口袋里，陪你等太阳完全跳出来。",
+     "modes": {
+      "friendship": "她在观景台的留言本上写下你们的名字和日期，说以后爬任何山都要留一行。",
+      "romance": "太阳升起时她侧头看你，脸颊冻得微红，轻声说这趟早起值得，值得的还不止日出。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 167
+    },
+    {
+     "no": 20,
+     "title": "心动与深交 · 旧唱片店",
+     "scene": "旧唱片店",
+     "appearance": "KARINA，复古夹克、戴着头戴耳机",
+     "declared_chars": 95,
+     "text": "黑胶转动，沙沙声里藏着上世纪的旧情歌。你抽出一张封面褪色的唱片，KARINA把头戴耳机摘下来扣到你头上，调低音量：「这首前奏长，耐心听完。」她靠在唱片架边打拍子，手指敲在架沿上，一下都不差。",
+     "modes": {
+      "friendship": "她买下那张唱片说放宿舍公共区，周末轮流当 DJ，谁选的歌难听谁洗碗。",
+      "romance": "她把耳机线理顺递给你一半，两个人听同一首歌，她在副歌处轻轻跟着哼了一句。"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 165
+    },
+    {
+     "no": 21,
+     "title": "心动与深交 · 街角花店",
+     "scene": "街角花店",
+     "appearance": "KARINA，碎花裙、抱着一束雏菊",
+     "declared_chars": 97,
+     "text": "花香混着雨后泥土气，老板在修剪枝叶。你盯着雏菊看了两眼，KARINA已经让老板包好一小束，抽出其中一朵别在你包带上：「剩下的放宿舍，你那朵随身。」她付钱的动作太快，你连拒绝的话都没来得及说完整。",
+     "modes": {
+      "friendship": "她教你把雏菊倒挂风干做成书签，说等干透了，一人夹一本最喜欢的书。",
+      "romance": "她抱着花走在你外侧，碎花裙摆扫过台阶，回头问你，这样像不像约会里的人。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 164
+    },
+    {
+     "no": 22,
+     "title": "心动与深交 · 公园长椅",
+     "scene": "公园长椅",
+     "appearance": "KARINA，卫衣兜帽、晃着双腿",
+     "declared_chars": 97,
+     "text": "落叶铺满小径，松鼠在树下探头又缩回去。你把烦心事说到一半停住，KARINA晃着双腿听完，才从兜里摸出一颗橘子糖：「先吃，事情一件件来。」她把你的难题慢慢拆成三步，写在落叶上，写完一片就递你一片。",
+     "modes": {
+      "friendship": "她把三片落叶排成一排，说以后遇到事就按这个顺序拆，拆完还愁就再来找她。",
+      "romance": "她把兜帽拉起来挡风，肩膀挨着你的肩膀，落叶落在两人鞋面上，谁也没去抖掉。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 168
+    },
+    {
+     "no": 23,
+     "title": "心动与深交 · 电影院最后一排",
+     "scene": "电影院最后一排",
+     "appearance": "KARINA，卫衣加口罩、抱着爆米花",
+     "declared_chars": 96,
+     "text": "银幕光映在她侧脸上明暗交替，爆米花桶紧紧抱在她怀里。你伸手去拿，她把桶往你这边倾了倾，又在你吃到一半时递来一张纸巾。散场字幕升起，她才摘下口罩透气：「刚才那段你哭了，我假装没看见，够意思吧。」",
+     "modes": {
+      "friendship": "她把票根收进手机壳，说以后想看的电影列个单子，她负责抢最后一排的票。",
+      "romance": "黑暗里她的手在爆米花桶边碰到你的手，没有躲开，电影演到结局才轻轻移开。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 165
+    },
+    {
+     "no": 24,
+     "title": "心动与深交 · 夜市摊位前",
+     "scene": "夜市摊位前",
+     "appearance": "KARINA，发带束发、举着糖葫芦",
+     "declared_chars": 97,
+     "text": "灯串把夜色烘得暖黄，摊主的铁板滋滋作响。KARINA举着糖葫芦先咬掉顶上那颗，把剩下的递给你：「酸的那颗我替你吃了。」她边走边记哪家摊位排队最长，说下次带成员来，得提前规划路线，像在做巡演动线。",
+     "modes": {
+      "friendship": "她和你分吃一份炒年糕，辣得直吸气还要逞强，最后乖乖喝你递过去的酸梅汤。",
+      "romance": "她把糖葫芦的竹签擦干净收进包里，说今天的甜味要留个证据，证明她陪你逛过夜市。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 170
+    },
+    {
+     "no": 25,
+     "title": "磨合 · 图书馆靠窗位",
+     "scene": "图书馆靠窗位",
+     "appearance": "KARINA，眼镜架在鼻梁、摊开笔记本",
+     "declared_chars": 98,
+     "text": "午后阳光落在书页上，你们因为行程安排冷了半天。KARINA把笔记本推过来，上面把两种方案的利弊列得清清楚楚，最后一行写着你的名字。「我不是要赢，」她推了推眼镜，「我是怕你累。你选，我陪你改行程。」",
+     "modes": {
+      "friendship": "她把方案表复印了一份给你，说以后有分歧就摊开写，不许冷战超过一顿饭。",
+      "romance": "她在笔记本边角画了个小小的对勾，合上本子说，吵完还能坐在一起，就是她想要的样子。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 172
+    },
+    {
+     "no": 26,
+     "title": "磨合 · 健身房镜墙前",
+     "scene": "健身房镜墙前",
+     "appearance": "KARINA，运动套装、扎高马尾",
+     "declared_chars": 96,
+     "text": "器械轻响，她对着镜子调整呼吸，额角全是汗。你说怕拖累团队进度，她停下动作，从镜子里看着你：「拖累这个词，以后不许用在自己身上。」她把你的训练计划改轻了一档，备注栏写着循序渐进，字迹写得很用力。",
+     "modes": {
+      "friendship": "她陪你做完最后一组拉伸，计时掐得一秒不差，说队友之间不讲拖累，只讲轮流拉一把。",
+      "romance": "她把毛巾搭在你肩上，自己靠着镜墙喘气，低声说她也会怕，只是怕的时候想先看看你。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 174
+    },
+    {
+     "no": 27,
+     "title": "磨合 · 泳池边躺椅",
+     "scene": "泳池边躺椅",
+     "appearance": "KARINA，防晒衫、墨镜滑到鼻尖",
+     "declared_chars": 96,
+     "text": "水面波光粼粼，误会解开后谁都没先说话。KARINA把墨镜推回鼻梁，又滑下来，她索性摘掉，认真看着你：「昨天那句重话是我不对，对不起。」她说完低头去拧防晒霜的盖子，拧了两次才拧开，难得显出笨拙。",
+     "modes": {
+      "friendship": "她把防晒霜挤在你手背上让你自己抹匀，约定以后有误会当天说清，不带过夜。",
+      "romance": "她道完歉还坐在躺椅边没走，陪你看水面晃了很久，像用陪伴把那句话再补一遍。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 167
+    },
+    {
+     "no": 28,
+     "title": "磨合 · 雪地小径",
+     "scene": "雪地小径",
+     "appearance": "KARINA，红色围巾、手套沾雪",
+     "declared_chars": 101,
+     "text": "雪花落在睫毛上，小径上只有你们两串脚印。你走得慢，她就在前面三步停下等，红色围巾在雪地里格外显眼。「以后有事直说，」她把沾雪的手套拍干净，「猜来猜去最耗人，我不想和你耗。」说完她继续往前，脚步放得更慢。",
+     "modes": {
+      "friendship": "她在雪地里踩出一个大大的爱心形状，拉你站中间拍照，说这是和好纪念照。",
+      "romance": "她把围巾解下来绕到你脖子上，自己只剩高领毛衣，雪落在她发间，她毫不在意。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 171
+    },
+    {
+     "no": 29,
+     "title": "磨合 · 樱花道",
+     "scene": "樱花道",
+     "appearance": "KARINA，浅粉针织、发间落了花瓣",
+     "declared_chars": 96,
+     "text": "花瓣如雨，整条路被染成淡粉色。你们刚为排练时间拌完嘴，她却先停下，替你拂掉肩上的花瓣：「时间可以再商量，话别说太满。」她把手机里的日程表打开，当着你的面把冲突的那一格删掉，重新排了一版给你看。",
+     "modes": {
+      "friendship": "她捡起一片完整的花瓣夹进你的笔记本，说吵架归吵架，春天还是要一起过完。",
+      "romance": "她发间落了花瓣也不知道，你伸手替她摘下，她站在原地没动，任你靠近。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 164
+    },
+    {
+     "no": 30,
+     "title": "磨合 · 地铁站台",
+     "scene": "地铁站台",
+     "appearance": "KARINA，风衣、耳机线垂在胸前",
+     "declared_chars": 99,
+     "text": "列车进站带起风，广告灯箱明明灭灭。你还在为白天的失误自责，她把耳机分你一只，播放的是你们排练的录音。「听，」她指着某一段，「这里你救场了，观众没看出来。」列车门开合两次，你们都没上车，先把这段听完。",
+     "modes": {
+      "friendship": "她陪你坐过站又坐回来，路上把失误复盘成经验，说下次换她失误你来救场。",
+      "romance": "站台风大，她站在迎风那侧替你挡着，耳机线在两人之间轻轻晃，像一条细细的牵连。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 171
+    },
+    {
+     "no": 31,
+     "title": "磨合 · 杂志摄影棚",
+     "scene": "杂志摄影棚",
+     "appearance": "KARINA，高定礼服、珠宝闪烁",
+     "declared_chars": 103,
+     "text": "快门声不断，柔光箱把影子打得很淡。拍摄间隙她提着裙摆走过来，先问你站了多久，把工作人员递来的椅子让给你。「我穿着礼服也能坐箱子，」她说得理所当然，「你脚都肿了，坐下。」摄影师喊她回去，她才提着裙摆走回光里。",
+     "modes": {
+      "friendship": "她拍完一组就跑来和你看片，听你的意见删照片，说你的眼光比她挑剔，正好互补。",
+      "romance": "她耳边的珠宝在灯下闪烁，回头找你的那一眼被摄影师抓拍下来，她要求把这张留给自己。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 180
+    },
+    {
+     "no": 32,
+     "title": "磨合 · 化妆间",
+     "scene": "化妆间",
+     "appearance": "KARINA，浴袍外搭、头发夹着发卡",
+     "declared_chars": 98,
+     "text": "镜前灯一排亮着，粉扑轻轻落在她脸颊。你把刚才和工作人员的摩擦讲给她听，她闭着眼听完，才睁眼说：「下次这种话让我去说，你别自己扛。」化妆师笑她护短，她没否认，只把发卡摘下来别到你头发上，说这样好看。",
+     "modes": {
+      "friendship": "她教你卸妆的顺序，瓶瓶罐罐排成一排，说以后熬夜赶工，互相提醒护肤不许偷懒。",
+      "romance": "她把发卡别在你发间后看了两秒，立刻低头去整理化妆包，嘴里念叨着下一场的走位。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 173
+    },
+    {
+     "no": 33,
+     "title": "约定 · 排练厅走廊",
+     "scene": "排练厅走廊",
+     "appearance": "KARINA，练功服、抱着水杯",
+     "declared_chars": 105,
+     "text": "走廊尽头窗开着，风送来远处的钢琴声。KARINA抱着水杯靠在墙边，把下半年的计划一页页讲给你听：新歌、巡演、休息日，连休息日想去哪都排好了。「每一页都有你，」她合上本子，「这不是客套，是我排的时候就这么想的。」",
+     "modes": {
+      "friendship": "她把计划本的最后一页留给你写愿望，说你们的下半年要一起填满才算数。",
+      "romance": "她讲计划时眼睛发亮，讲到休息日那页停顿一下，说那天她只想和你待着，什么都不排。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 177
+    },
+    {
+     "no": 34,
+     "title": "约定 · 宿舍客厅沙发",
+     "scene": "宿舍客厅沙发",
+     "appearance": "KARINA，家居服、抱着抱枕",
+     "declared_chars": 98,
+     "text": "电视放着综艺，茶几上散着零食袋。她把抱枕塞给你，自己盘腿坐在沙发另一头，忽然说起票根的事：「上次的票根我还留着，背面写了日期。」她起身去抽屉里翻出来，背面不光有日期，还有一行小字，写的是你的名字。",
+     "modes": {
+      "friendship": "她把票根塑封好夹进相册，说以后每场演出都留一张，攒满一本就办个小型展览。",
+      "romance": "她抱着抱枕靠过来，肩膀贴着你的肩膀看综艺，笑点还没到，她先因为你在旁边笑出声。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 173
+    },
+    {
+     "no": 35,
+     "title": "约定 · 屋顶花园",
+     "scene": "屋顶花园",
+     "appearance": "KARINA，白裙、指尖沾着泥土",
+     "declared_chars": 99,
+     "text": "藤蔓爬满栏杆，晚风送来茉莉香。她蹲在花盆边松土，指尖沾着泥，种的是你随口提过喜欢的薄荷。「不管多忙，每周见一面，」她把小铲子递给你，「浇水也算见面，你负责周三，我负责周日。」薄荷叶被风吹得轻轻点头。",
+     "modes": {
+      "friendship": "她在花盆上贴了你们的名字，说这盆薄荷长成什么样，就看你们谁浇水更勤快。",
+      "romance": "她洗净手上的泥，摘了一片薄荷叶放进你掌心，清凉的香气散开，她说这是她种给你的。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 173
+    },
+    {
+     "no": 36,
+     "title": "约定 · 湖边木屋",
+     "scene": "湖边木屋",
+     "appearance": "KARINA，格子衬衫、捧着马克杯",
+     "declared_chars": 100,
+     "text": "湖面雾气未散，木屋烟囱飘着炊烟。她捧着马克杯站在廊下，把热的那杯换给你，自己喝凉掉的半杯。「以后每年找个这样的地方住两天，」她望着湖面说，「不用赶行程，睡到自然醒。」雾气漫过廊柱，她的声音也放得很轻。",
+     "modes": {
+      "friendship": "她在木屋留言簿上写下你们的名字，约好明年还来，还要带上没读完的那本书。",
+      "romance": "她把马克杯和你的碰了一下，清脆一声响，她说这就算约定好了，不许反悔。"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 169
+    },
+    {
+     "no": 37,
+     "title": "约定 · 城市观景台",
+     "scene": "城市观景台",
+     "appearance": "KARINA，长大衣、发丝飞扬",
+     "declared_chars": 96,
+     "text": "万家灯火在脚下亮起，像倒置的星空。她扶着栏杆站了很久，忽然指向远处一座场馆的轮廓：「三年内，我想在那里开专场，你要在第一排。」风把她的发丝吹得飞扬，她转头看你，等一个答复，等得比等开场还认真。",
+     "modes": {
+      "friendship": "她伸出小指和你拉钩，约定第一排的票她亲自留，你负责举全场最亮的应援牌。",
+      "romance": "她拉完钩没有立刻松手，指尖在你指尖多停了两秒，城市的灯在她眼里碎成一片。"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 167
+    },
+    {
+     "no": 38,
+     "title": "约定 · 生日派对现场",
+     "scene": "生日派对现场",
+     "appearance": "KARINA，小礼服裙、头戴生日帽",
+     "declared_chars": 103,
+     "text": "气球与彩带堆满房间，蛋糕蜡烛摇曳。许愿前她先看了你一眼，才闭上眼睛。吹完蜡烛她把第一块蛋糕切给你，奶油最多的那块：「愿望说出来就不灵了，但和你有关的那部分，我可以透露一点。」她笑得眼睛弯起来，帽子歪到一边。",
+     "modes": {
+      "friendship": "她把生日帽摘下来扣到你头上，宣布今天寿星最大，寿星说你也要快乐一整年。",
+      "romance": "她切蛋糕时把草莓留到最后，放进你的盘子里，说最甜的要给陪她过生日的人。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 173
+    },
+    {
+     "no": 39,
+     "title": "约定 · 跨年广场",
+     "scene": "跨年广场",
+     "appearance": "KARINA，羽绒服拉到顶、哈着白气",
+     "declared_chars": 102,
+     "text": "倒计时声浪涌来，烟花在头顶炸开。她哈着白气把暖手宝塞进你口袋，自己把手插进你的另一边口袋取暖。「新的一年，」她在欢呼声里凑近你耳边，「行程表我已经排好了，你的名字在每一页。」烟花落下来，照亮她认真的侧脸。",
+     "modes": {
+      "friendship": "她在倒计时最后一秒和你击掌，约定新的一年互相监督，谁熬夜谁请吃早餐。",
+      "romance": "烟花最盛时她没有抬头，而是看着你，轻声说新年快乐，这句她想第一个对你说。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 172
+    },
+    {
+     "no": 40,
+     "title": "约定 · 粉丝见面会后",
+     "scene": "粉丝见面会后",
+     "appearance": "KARINA，私服卫衣、卸下舞台妆",
+     "declared_chars": 107,
+     "text": "空场馆只剩座椅与回声，灯光渐暗。她换回私服卫衣，卸下舞台妆，整个人松弛下来，坐在舞台边缘晃着腿。「今天粉丝问我累不累，」她望着空座椅说，「其实有你在后台，我就不觉得累。」她把最后一瓶水递给你，自己先站起来向你伸手。",
+     "modes": {
+      "friendship": "她拉你站上舞台中央，两个人对着空座椅鞠躬，说这是你们专属的谢幕仪式。",
+      "romance": "她伸出的手一直没收回，等你握住才一起往出口走，空场馆的灯在身后一盏盏熄灭。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 178
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "title": "第3章 GISELLE个人线",
+   "type": "personal",
+   "member": "GISELLE",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇 · 练习室镜前",
+     "scene": "练习室镜前",
+     "appearance": "GISELLE，宽松卫衣、马尾、额角薄汗",
+     "declared_chars": 107,
+     "text": "音箱还循环着鼓点，镜面呵着一层雾。GISELLE指尖在雾上划了个G，回头冲你挑眉：「新来的？chotto matte，先别站C位——开玩笑的，站我旁边，错了也算编舞。」你被她逗笑，她顺势把水递过来，瓶盖已经拧松了。",
+     "modes": {
+      "friendship": "她把备用发圈套到你手腕上，说这是练习室通行证，丢了要请全组喝冰美式。",
+      "romance": "她把水又往你手里推了推，声音放轻：「刚才那句玩笑……其实我是想让你站近一点。」"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 180
+    },
+    {
+     "no": 2,
+     "title": "初遇 · KWANGYA概念摄影棚",
+     "scene": "KWANGYA概念摄影棚",
+     "appearance": "GISELLE，银黑舞台装、利落眼线",
+     "declared_chars": 97,
+     "text": "蓝紫光束切过干冰，æ标志在她身后亮起。你把她的名字念错了一个音节，她立刻接梗，手指比枪：「Biu——错误已被我击毙，现场只剩帅气的GISELLE。」摄影师笑出声，她却趁快门响前悄悄冲你眨了下眼。",
+     "modes": {
+      "friendship": "她拉你站到标志光晕边合影，还认真帮你把衣领翻正，说姐妹出片不能输。",
+      "romance": "快门落下后她没马上走开，小声补了一句：「名字念错没关系，你记住我这个人就行。」"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 169
+    },
+    {
+     "no": 3,
+     "title": "初遇 · 深夜宿舍阳台",
+     "scene": "深夜宿舍阳台",
+     "appearance": "GISELLE，素色睡衣、披着薄外套",
+     "declared_chars": 95,
+     "text": "阳台风有点凉，她抱着膝盖坐在小凳上，手机备忘录亮着半句没写完的词。你问她睡不着吗，她晃了晃脚：「灵感它半夜敲门，我不开，它就一直rap。」说完把薄外套分你一半，肩膀挨着肩膀看楼下便利店的灯。",
+     "modes": {
+      "friendship": "她把备忘录递给你看，说以后半夜写词卡壳，就发你一句，你回个表情也算陪跑。",
+      "romance": "外套下的手碰到一起，她没躲，反而笑：「完了，这下灵感和你都赖着不走了。」"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 167
+    },
+    {
+     "no": 4,
+     "title": "初遇 · 便利店窗边",
+     "scene": "便利店窗边",
+     "appearance": "GISELLE，棒球帽压低、抱着热饮",
+     "declared_chars": 95,
+     "text": "玻璃蒙着雾，关东煮的香气飘过来。她盯着货架三秒，果断拿了两串鱼饼：「人生难题，选A还是选B？我的答案是all of the above。」结账时她抢先扫码，还振振有词说这是给新朋友的入会费。",
+     "modes": {
+      "friendship": "她把多买的那串塞给你，宣布从今天起你们是便利店夜宵同盟，缺席要写检讨。",
+      "romance": "她把热饮换到你冻红的那只手里，帽檐下的眼睛弯起来：「入会费收了，不许退会哦。」"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 169
+    },
+    {
+     "no": 5,
+     "title": "初遇 · 汉江边步道",
+     "scene": "汉江边步道",
+     "appearance": "GISELLE，针织开衫、长发被风吹起",
+     "declared_chars": 98,
+     "text": "夕阳把江面切成碎金，江边风有点凉，骑行的人从身边擦过。她忽然停步，掏出手机录风声：「听，这个节奏，哒、哒哒——回去能垫在verse下面。」你学她闭眼听，她笑你认真得像在考试，却把耳机分了一只给你。",
+     "modes": {
+      "friendship": "她把录好的风声发你一份，备注写着「汉江限定，姐妹共享，禁止独吞」。",
+      "romance": "耳机线把你们系得很近，她轻声说：「以后听到这段风，就想起今天，好不好？」"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 167
+    },
+    {
+     "no": 6,
+     "title": "初遇 · 录音棚",
+     "scene": "录音棚",
+     "appearance": "GISELLE，耳机挂在颈间、素颜淡妆",
+     "declared_chars": 105,
+     "text": "隔音墙吸走杂音，只剩节拍器在数拍。她刚录完一段rap，摘下耳机长出一口气，忽然用英文小声数：「one, two——」又切回中文：「刚才那遍flow，你觉得卡在哪？」你答得实在，她眼睛一亮，把歌词纸推过来让你圈。",
+     "modes": {
+      "friendship": "她在歌词纸角落画了颗星，写下你的名字，说这是首位听众认证，终身有效。",
+      "romance": "她把笔递给你时指尖停了停：「你圈的地方，我都想改。……别多想，就是信任。」"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 176
+    },
+    {
+     "no": 7,
+     "title": "初遇 · 舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "GISELLE，演出服未换、耳返还戴着",
+     "declared_chars": 97,
+     "text": "台前欢呼还没散，幕布后全是工作人员的脚步声。你端着温水站在幕边，她靠着道具箱喘气，耳返线缠在手指上绕圈。看见你，她立刻站直，做了个夸张的谢幕礼：「观众朋友，演出结束，请有序——留下来陪我卸妆。」",
+     "modes": {
+      "friendship": "她把多余的卸妆棉分你一半，吐槽眼线难卸的程度能写进歌里当反派。",
+      "romance": "欢呼声浪里她凑近你耳边：「台上那么多人，我下台第一个找的是你，记住啦。」"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 164
+    },
+    {
+     "no": 8,
+     "title": "初遇 · 咖啡馆角落",
+     "scene": "咖啡馆角落",
+     "appearance": "GISELLE，贝雷帽、捧着拿铁",
+     "declared_chars": 100,
+     "text": "雨点敲着窗，店里爵士乐放得很低。她显然等了你一会儿，把拿铁拉花转了个方向对着你，是一只歪歪扭扭的猫：「sugoi吧？店员姐姐说这是今日限定。」你笑出声，她立刻护住杯子：「不许笑，它听得懂，会自卑的。」",
+     "modes": {
+      "friendship": "她举起手机拍下那只猫，说要做成你们的聊天背景，谁换掉谁请客。",
+      "romance": "她把杯子推到中间，吸管朝向你：「限定款要分享，……只跟你分享。」"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 162
+    },
+    {
+     "no": 9,
+     "title": "熟悉 · 雨后街道",
+     "scene": "雨后街道",
+     "appearance": "GISELLE，透明雨伞、鞋尖沾水",
+     "declared_chars": 101,
+     "text": "霓虹倒映在水洼里，路灯把影子拉得很长，她踮着脚跳过积水，伞却稳稳罩着你。跳到第三个水洼，她回头得意：「看到没，这叫走位，舞台上练的。」话音刚落鞋尖溅上泥点，她低头看了两秒，叹气：「好吧，限定版泼墨款。」",
+     "modes": {
+      "friendship": "她把伞柄塞进你手里，自己挽住你胳膊，说姐妹撑伞要轮班，公平公正。",
+      "romance": "伞下空间很小，她索性靠得更近，笑意藏不住：「淋湿一点也没关系，反正有你陪。」"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 171
+    },
+    {
+     "no": 10,
+     "title": "熟悉 · 旧书店",
+     "scene": "旧书店",
+     "appearance": "GISELLE，毛衣长裙、指尖抚过书脊",
+     "declared_chars": 95,
+     "text": "木架间浮着纸香，阳光斜斜落进来，她抽出一本日文诗集，轻声念了两句又自己翻译，译到一半卡住，索性现编：「意思就是……月亮今天也想下班。」你拆穿她，她理直气壮：「意译，懂不懂，rap都这么写。」",
+     "modes": {
+      "friendship": "她把诗集买下来塞进你包里，说下次见面抽查，答不上来罚你读给她听。",
+      "romance": "她在扉页写了小小一行字才递给你：「月亮想下班，我想和你多待一会儿。」"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 161
+    },
+    {
+     "no": 11,
+     "title": "熟悉 · 海边堤岸",
+     "scene": "海边堤岸",
+     "appearance": "GISELLE，白衬衫挽袖、赤脚踩沙",
+     "declared_chars": 96,
+     "text": "浪一阵阵涌上来，海鸥掠过头顶，她把鞋拎在手里，脚印一深一浅。她忽然对着海面喊了一句日语，又转头翻译：「我说，今天的海，满分。」海风把她头发吹乱，她也不管，只把捡到的贝壳在你掌心排成一排挑大的。",
+     "modes": {
+      "friendship": "她把最大那枚贝壳塞进你口袋，说这是海边姐妹章，回家不许弄丢。",
+      "romance": "她把贝壳贴到你耳边让你听海，声音很轻：「听见没？它说下次还要一起来。」"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 161
+    },
+    {
+     "no": 12,
+     "title": "熟悉 · 游乐园摩天轮",
+     "scene": "游乐园摩天轮",
+     "appearance": "GISELLE，牛仔外套、笑眼弯弯",
+     "declared_chars": 95,
+     "text": "轿厢缓缓升起，城市缩成一片灯。她一开始还举着手机拍个不停，升到最高点忽然安静，把手机扣在膝盖上：「actually，我有点怕高。刚才全是演的，演技不错吧？」你伸出手，她立刻握住，嘴上还逞强。",
+     "modes": {
+      "friendship": "她握着你的手晃了晃，说等落地要吃两份冰淇淋压惊，你负责排队她负责夸你。",
+      "romance": "轿厢到顶时她没松手，小声笑：「怕高是真的，想牵着你也是真的。」"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 161
+    },
+    {
+     "no": 13,
+     "title": "熟悉 · 宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "GISELLE，围裙系在腰间、头发松松挽起",
+     "declared_chars": 102,
+     "text": "锅里咕嘟冒泡，蒸汽糊了小窗，窗外天已经黑透了。她举着勺子尝汤，眉头一皱，立刻往里加了点糖：「完了，刚才那勺盐是叛徒。」你帮她切葱，她在旁边即兴rap：「切葱的你，比节拍还稳——」押不上韵，自己先笑弯了腰。",
+     "modes": {
+      "friendship": "她把第一碗汤盛给你，宣布你是本厨房的终身试吃员，待遇是管饱。",
+      "romance": "她舀了一勺吹凉了递到你嘴边，耳尖有点红：「试吃员专享，别人没有。」"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 165
+    },
+    {
+     "no": 14,
+     "title": "熟悉 · 公司天台",
+     "scene": "公司天台",
+     "appearance": "GISELLE，运动服、坐在栏杆边",
+     "declared_chars": 100,
+     "text": "晚霞烧红半边天，风把衣角吹得猎猎响，她坐在栏杆边的台阶上晃腿，运动服袖口卷到手肘。你说今天的云像棉花糖，她立刻接：「那我要草莓味的，记账，欠我一朵。」说完掏出手机拍下来，认真存进一个叫「欠条」的相册。",
+     "modes": {
+      "friendship": "她把照片发你一份，说姐妹的欠条要双份存档，谁赖账谁是小狗。",
+      "romance": "她把手机收起来，肩膀靠向你：「云记账上吧，反正我打算一直赖着你。」"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 162
+    },
+    {
+     "no": 15,
+     "title": "熟悉 · 机场候机厅",
+     "scene": "机场候机厅",
+     "appearance": "GISELLE，墨镜推上发顶、拖着行李箱",
+     "declared_chars": 100,
+     "text": "广播声此起彼伏，她拖着行李箱在落地窗前来回走，嘴里念念有词背着新词。登机口一广播，她猛地回头找你，把墨镜推上发顶：「wait，我的幸运物呢？」你摊开手，她把一颗薄荷糖拍进你掌心：「你保管，我回来取。」",
+     "modes": {
+      "friendship": "她跟你击了个掌，约定落地第一条消息发你，附带当地最好吃的零食照片。",
+      "romance": "她走了两步又折回来，压低声音：「糖别吃掉……想我的时候看看它就行。」"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 167
+    },
+    {
+     "no": 16,
+     "title": "熟悉 · 演唱会后台",
+     "scene": "演唱会后台",
+     "appearance": "GISELLE，卸了一半的妆、披着毯子",
+     "declared_chars": 110,
+     "text": "后台椅背挂着演出服，卸妆棉堆在桌角。她披着毯子缩在椅子里，眼妆卸了一半，像只困倦的猫。你递上温水，她双手捧住，含糊地说：「arigatou……今天台下有个灯牌，写我名字写错了，我差点笑场。」说完靠着椅背闭眼，嘴角还翘着。",
+     "modes": {
+      "friendship": "她把毯子分你一半，嘟囔着说姐妹守夜要轮班，你先帮她盯着闹钟。",
+      "romance": "她闭着眼摸索着碰了碰你的手：「别走，等我睡醒，第一个看见你。」"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 171
+    },
+    {
+     "no": 17,
+     "title": "心动与深交 · 美术馆展厅",
+     "scene": "美术馆展厅",
+     "appearance": "GISELLE，黑高领、长靴",
+     "declared_chars": 97,
+     "text": "白墙与光影交错，她在一幅抽象画前站了很久，黑高领衬得下颌线利落。你问她看懂了什么，她一本正经：「画家在说——周一不想上班。」你笑，她也笑，随即认真起来：「其实我在想，留白的地方，像没写完的词。」",
+     "modes": {
+      "friendship": "她拉你去看下一幅，约定每人选一幅当对方的头像，选丑了不许生气。",
+      "romance": "她站在光影交界处看你，忽然说：「留白也好，正好把你写进去。」"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 158
+    },
+    {
+     "no": 18,
+     "title": "心动与深交 · 滑冰场",
+     "scene": "滑冰场",
+     "appearance": "GISELLE，白色羽绒服、围巾裹到下巴",
+     "declared_chars": 104,
+     "text": "冰面泛着冷光，她扶着栏杆挪了两步，围巾裹到下巴，只露出一双眼睛：「先声明，我的平衡感在舞台上用完了。」你伸手扶她，她一把抓住，滑出三米就开始得意，下一秒晃了晃，整个人扑进你怀里，还不忘点评：「嗯，缓冲不错。」",
+     "modes": {
+      "friendship": "她扶着你滑完一圈，宣布你是她的专属护栏，报酬是热可可一杯。",
+      "romance": "她站稳了也没立刻松手，围巾后传来闷闷的声音：「……再扶一会儿，就一会儿。」"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 170
+    },
+    {
+     "no": 19,
+     "title": "心动与深交 · 山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "GISELLE，冲锋衣、脸颊冻得微红",
+     "declared_chars": 96,
+     "text": "云海在脚下翻涌，日出一点点漫上来。她哈着白气，把保温杯塞进你手里，自己搓着手跳了两下：「五点起床看日出，这事够我吹一年。」太阳跳出云层时她忽然安静，侧脸被光描了一圈，轻声说了句日语，像在许愿。",
+     "modes": {
+      "friendship": "她举起手机自拍，把你也框进去，说这张要当姐妹年度照片，C位共享。",
+      "romance": "她许完愿转头看你，笑得有点不好意思：「愿望里有你，别问，问了不灵。」"
+     },
+     "stage": null,
+     "text_chars": 96,
+     "total_chars": 162
+    },
+    {
+     "no": 20,
+     "title": "心动与深交 · 旧唱片店",
+     "scene": "旧唱片店",
+     "appearance": "GISELLE，复古夹克、戴着头戴耳机",
+     "declared_chars": 101,
+     "text": "黑胶转动，沙沙声里她闭着眼点头打拍子，手指在空中敲鼓点。摘下耳机，她把唱片翻过来给你看封面：「这张的贝斯线，绝了，听得我鸡皮疙瘩排队。」你说听不懂，她立刻把耳机扣到你头上，自己凑近另一边听漏出来的声音。",
+     "modes": {
+      "friendship": "她买下唱片说放你家，下次去你那儿听，顺便蹭一顿夜宵。",
+      "romance": "耳机漏出的旋律里，她小声说：「好听的东西，我都想先分给你。」"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 157
+    },
+    {
+     "no": 21,
+     "title": "心动与深交 · 街角花店",
+     "scene": "街角花店",
+     "appearance": "GISELLE，碎花裙、抱着一束雏菊",
+     "declared_chars": 102,
+     "text": "湿土气还没散，店主正给玫瑰剪刺。她抱着雏菊挑了又挑，抽出一支别在你包带上，退后两步打量：「嗯，时尚完成度加十分，造型师GISELLE，收费很贵。」你作势掏钱包，她按住你的手笑：「算了，今天免单，心情好。」",
+     "modes": {
+      "friendship": "她把整束花分你一半，说姐妹插花比赛下周举行，输的人洗碗。",
+      "romance": "她指尖在花瓣上停了停，声音放软：「免单的原因……是因为是你。」"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 161
+    },
+    {
+     "no": 22,
+     "title": "心动与深交 · 公园长椅",
+     "scene": "公园长椅",
+     "appearance": "GISELLE，卫衣兜帽、晃着双腿",
+     "declared_chars": 98,
+     "text": "长椅边落叶打转，远处有人遛狗经过。她兜帽扣在头上，双腿晃啊晃，忽然指着松鼠说：「它刚才看了我三眼，肯定是粉丝。」你说它看的是你手里的坚果，她立刻把坚果藏到身后，理直气壮：「粉丝福利，不能随便给。」",
+     "modes": {
+      "friendship": "她分你一半坚果去喂松鼠，约定以后这条长椅就是你们的固定据点。",
+      "romance": "她把最后一颗坚果放进你掌心，笑眼弯弯：「福利只给真正的粉丝，比如你。」"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 163
+    },
+    {
+     "no": 23,
+     "title": "心动与深交 · 电影院最后一排",
+     "scene": "电影院最后一排",
+     "appearance": "GISELLE，卫衣加口罩、抱着爆米花",
+     "declared_chars": 102,
+     "text": "银幕光映在她侧脸上，明暗交替，空调冷气开得很足。剧情正煽情，她却凑过来小声吐槽：「这句台词，我写得比他好。」你憋笑憋得肩膀抖，她把爆米花桶往你这边推，顺手把最大的一颗挑出来放你手里，一脸「别客气」的得意。",
+     "modes": {
+      "friendship": "散场后她拉着你复盘剧情，约定下次由你选片，她负责带零食和吐槽。",
+      "romance": "灯亮起时她没急着起身，轻声说：「电影一般，但和你看，就很好看。」"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 165
+    },
+    {
+     "no": 24,
+     "title": "心动与深交 · 夜市摊位前",
+     "scene": "夜市摊位前",
+     "appearance": "GISELLE，发带束发、举着糖葫芦",
+     "declared_chars": 95,
+     "text": "烟火气升腾，灯串把夜烘得暖黄。她举着糖葫芦在摊位间穿梭，尝一口烤年糕就眼睛一亮，立刻把竹签递到你嘴边：「快，趁热，这个味道能写进歌里，标题我都想好了——《夜市》。」老板被她逗笑，多送了一串。",
+     "modes": {
+      "friendship": "她把多送的那串塞给你，说姐妹逛夜市的规矩是好吃的必须双份。",
+      "romance": "她咬着糖葫芦看你，含糊又认真：「以后每个夜市，都想和你一起逛。」"
+     },
+     "stage": null,
+     "text_chars": 95,
+     "total_chars": 156
+    },
+    {
+     "no": 25,
+     "title": "磨合 · 图书馆靠窗位",
+     "scene": "图书馆靠窗位",
+     "appearance": "GISELLE，眼镜架在鼻梁、摊开笔记本",
+     "declared_chars": 104,
+     "text": "午后阳光落在书页上，她推了推眼镜，笔记本上涂满了改了又改的词。你们因为一句歌词的译法拌了几句，她把笔一放，抱着胳膊：「行，你说怎么改。」你说完，她沉默三秒，拿起笔真的改了，嘴上还嘟囔：「……算你押韵押得对。」",
+     "modes": {
+      "friendship": "她在改好的那行旁边画了个小对勾，写上你的名字，说这是共同署名。",
+      "romance": "她把笔记本合上推给你，耳尖微红：「能让我改词的人不多，你算一个。」"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 168
+    },
+    {
+     "no": 26,
+     "title": "磨合 · 健身房镜墙前",
+     "scene": "健身房镜墙前",
+     "appearance": "GISELLE，运动套装、扎高马尾",
+     "declared_chars": 106,
+     "text": "跑步机履带低鸣，毛巾搭在扶手上。练到最后一组她撑着膝盖喘气，冲镜子里的你摆手：「不行了，我的体力条见底了，申请场外援助。」你递上毛巾，她接过来盖在脸上，闷声说：「……其实刚才想放弃的时候，看见你在，就撑下来了。」",
+     "modes": {
+      "friendship": "她跟你击掌，约定以后互相监督，谁偷懒谁请蛋白棒，童叟无欺。",
+      "romance": "她把毛巾搭回你肩上，笑得有点喘：「有你在旁边，我好像能多撑一组。」"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 168
+    },
+    {
+     "no": 27,
+     "title": "磨合 · 泳池边躺椅",
+     "scene": "泳池边躺椅",
+     "appearance": "GISELLE，防晒衫、墨镜滑到鼻尖",
+     "declared_chars": 107,
+     "text": "水面波光粼粼，她躺在躺椅上，墨镜滑到鼻尖，懒洋洋地翻着杂志。你们聊起上次的误会，她把杂志扣在脸上，声音闷闷的：「那天我语气不好……对不起啦。」说完探出头看你，见你笑了，立刻得寸进尺：「那补偿我一杯柠檬水，要冰的。」",
+     "modes": {
+      "friendship": "她把柠檬水推到中间插两根吸管，说姐妹和好仪式，喝完翻篇。",
+      "romance": "她摘下墨镜认真看你：「以后有话直说，我不想再跟你冷战了。」"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 164
+    },
+    {
+     "no": 28,
+     "title": "磨合 · 雪地小径",
+     "scene": "雪地小径",
+     "appearance": "GISELLE，红色围巾、手套沾雪",
+     "declared_chars": 100,
+     "text": "雪花落在睫毛上，脚步声咯吱咯吱。她蹲下来团了个雪球，举到你面前炫耀，雪球却在掌心裂成两半。她盯着看了两秒，淡定宣布：「这是双份快乐。」你笑得直不起腰，她把一半雪轻轻拍在你袖口上，红围巾衬得笑意格外亮。",
+     "modes": {
+      "friendship": "她拉你一起堆了个小雪人，插上树枝当麦克风，说这是你们的组合出道。",
+      "romance": "她拍掉你肩上的雪，动作放得很轻：「冬天再冷，跟你走这条路就不冷。」"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 165
+    },
+    {
+     "no": 29,
+     "title": "磨合 · 樱花道",
+     "scene": "樱花道",
+     "appearance": "GISELLE，浅粉针织、发间落了花瓣",
+     "declared_chars": 102,
+     "text": "花瓣如雨，整条路染成淡粉。她走走停停，伸手接花瓣，接到一片完整的就举给你看：「sugoi，完整的！许愿！」你问她许什么，她把花瓣夹进手机壳，神秘兮兮：「秘密。实现了再告诉你，没实现就当没许过，稳赚不赔。」",
+     "modes": {
+      "friendship": "她也帮你接了一片夹进手机壳，说姐妹愿望要成对，灵验概率翻倍。",
+      "romance": "她摸了摸手机壳，小声补了一句：「其实愿望很简单，就是明年还一起看樱花。」"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 168
+    },
+    {
+     "no": 30,
+     "title": "磨合 · 地铁站台",
+     "scene": "地铁站台",
+     "appearance": "GISELLE，风衣、耳机线垂在胸前",
+     "declared_chars": 101,
+     "text": "站台广播刚响，车窗一节节滑过眼前。她靠着柱子听歌，耳机线垂在胸前，忽然摘下一只耳机塞给你：「这段副歌，我改了八遍。」旋律涌进来，你点头，她却盯着你的表情不放：「说实话，第九遍要不要改，就看你这一票了。」",
+     "modes": {
+      "friendship": "她把歌单分享给你，备注写着「试听员专线，听完必须回消息」。",
+      "romance": "列车呼啸而过，她凑近你耳边：「我的歌，第一个想让你听，永远都是。」"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 163
+    },
+    {
+     "no": 31,
+     "title": "磨合 · 杂志摄影棚",
+     "scene": "杂志摄影棚",
+     "appearance": "GISELLE，高定礼服、珠宝闪烁",
+     "declared_chars": 109,
+     "text": "闪光灯连成一片，背景纸白得晃眼。她换上高定礼服，站在布景前气场全开，休息间隙却提着裙摆小步跑到你面前，转了个圈：「怎么样，这身，时尚杂志封面预定？」你点头，她立刻松了口气，扶着椅子笑：「刚才摆pose摆得我脚都麻了。」",
+     "modes": {
+      "friendship": "她拉你到布景边合影，还把备用耳环借你戴，说姐妹同框气场要一致。",
+      "romance": "她提着裙摆站在你面前，声音忽然放轻：「最好看的样子，我想先让你看见。」"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 175
+    },
+    {
+     "no": 32,
+     "title": "磨合 · 化妆间",
+     "scene": "化妆间",
+     "appearance": "GISELLE，浴袍外搭、头发夹着发卡",
+     "declared_chars": 107,
+     "text": "化妆台摆满刷子，镜中灯光映得眼妆更亮。她闭着眼任化妆师忙活，嘴却没闲着，用三种语言轮流吐槽今天的发型。轮到你评价，她睁开一只眼：「说实话，好看吗？说不好看我就把发卡别你头上。」你说好看，她满意地闭回眼，嘴角翘起来。",
+     "modes": {
+      "friendship": "她把多余的发卡别在你发间，宣布这是姐妹同款，拍照必须一起出镜。",
+      "romance": "她睁开眼从镜子里看你，轻声说：「你说好看，我就真的觉得好看了。」"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 170
+    },
+    {
+     "no": 33,
+     "title": "约定 · 排练厅走廊",
+     "scene": "排练厅走廊",
+     "appearance": "GISELLE，练功服、抱着水杯",
+     "declared_chars": 109,
+     "text": "走廊窗开着，远处飘来钢琴声。她抱着水杯靠墙坐下，把手机里的行程表划给你看，讲下半年的计划，眼睛发亮。讲到一半她停住：「……我是不是说太多了？」你摇头，她把水杯递给你，笑得有点不好意思：「那以后我的计划，都先讲给你听。」",
+     "modes": {
+      "friendship": "她在行程表里标出你们的固定见面日，说姐妹档期神圣不可侵犯。",
+      "romance": "她把计划最后一页翻给你看，上面只写了一行：和你一起，慢慢来。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 168
+    },
+    {
+     "no": 34,
+     "title": "约定 · 宿舍客厅沙发",
+     "scene": "宿舍客厅沙发",
+     "appearance": "GISELLE，家居服、抱着抱枕",
+     "declared_chars": 99,
+     "text": "沙发边堆着抱枕，综艺笑声一阵阵传来。她抱着抱枕陷在沙发里，笑点比谁都低，笑到把抱枕捶变形。广告间隙她忽然认真起来，把一张票根推到你面前：「上次演唱会的，我留了两张。背面写点什么吧，写给明年的我们。」",
+     "modes": {
+      "friendship": "她在票根背面写下你们的姐妹公约第一条：有好吃的先拍照再开吃。",
+      "romance": "她写完把笔递给你，靠得近了些：「你也写一句，写什么都行，我都收着。」"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 163
+    },
+    {
+     "no": 35,
+     "title": "约定 · 屋顶花园",
+     "scene": "屋顶花园",
+     "appearance": "GISELLE，白裙、指尖沾着泥土",
+     "declared_chars": 101,
+     "text": "屋顶的风带着花香，远处楼群亮起灯。她蹲在花盆边松土，指尖沾着泥，白裙下摆也蹭了一点。她举起小铲子宣布：「这盆薄荷以后归我们管，活了算我厉害，死了……算它命不好。」你笑，她把一株小苗递给你，让你亲手种下。",
+     "modes": {
+      "friendship": "她在花盆上贴了写着你们名字的标签，说姐妹共养，轮流浇水打卡。",
+      "romance": "她看着你种下的小苗，轻声说：「等它长大了，我们还一起来看。」"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 161
+    },
+    {
+     "no": 36,
+     "title": "约定 · 湖边木屋",
+     "scene": "湖边木屋",
+     "appearance": "GISELLE，格子衬衫、捧着马克杯",
+     "declared_chars": 107,
+     "text": "晨雾贴着水面，码头木板还带着潮气。她捧着马克杯坐在台阶上，格子衬衫袖口卷起，难得地安静。你在她旁边坐下，她把杯子往你这边挪了挪：「热可可，分你一半。这里没信号，正好，谁也找不到我们。」说完自己先笑，肩膀轻轻靠过来。",
+     "modes": {
+      "friendship": "她提议以后每年都来一次，姐妹避世之旅，手机统一上交保管。",
+      "romance": "雾气漫过来，她的声音很轻：「没信号也好，我只想听你说话。」"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 164
+    },
+    {
+     "no": 37,
+     "title": "约定 · 城市观景台",
+     "scene": "城市观景台",
+     "appearance": "GISELLE，长大衣、发丝飞扬",
+     "declared_chars": 103,
+     "text": "万家灯火在脚下亮起，她扶着栏杆，长大衣被风吹得猎猎响。她指着远处一片灯海数了数，忽然说：「以后我的歌要唱到那么远的地方去。」你说一定会，她转头看你，眼睛比灯火还亮：「那你要坐在第一排，我唱到哪句都先看你。」",
+     "modes": {
+      "friendship": "她跟你拉钩，约定她的每一场演出你都在，姐妹应援席终身保留。",
+      "romance": "她勾着你的手指没松开，小声笑：「拉钩了啊，不许反悔，我记性很好的。」"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 166
+    },
+    {
+     "no": 38,
+     "title": "约定 · 生日派对现场",
+     "scene": "生日派对现场",
+     "appearance": "GISELLE，小礼服裙、头戴生日帽",
+     "declared_chars": 110,
+     "text": "气球彩带堆满房间，蛋糕蜡烛摇曳。她戴着生日帽被众人起哄许愿，闭眼三秒就睁开，吹灭蜡烛后第一块蛋糕切给了你，还振振有词：「寿星特权，第一块给我最想给的人。」周围起哄声更大，她耳尖发红，立刻用玩笑挡回去：「都别吵，吃蛋糕！」",
+     "modes": {
+      "friendship": "她把生日帽摘下来扣到你头上，说姐妹同乐，愿望分你一半额度。",
+      "romance": "她凑近你小声说：「刚才许的愿，有一半是关于你的，别告诉别人。」"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 170
+    },
+    {
+     "no": 39,
+     "title": "约定 · 跨年广场",
+     "scene": "跨年广场",
+     "appearance": "GISELLE，羽绒服拉到顶、哈着白气",
+     "declared_chars": 111,
+     "text": "人群齐声数着秒，彩纸从高处飘下来。她羽绒服拉到顶，只露出眼睛，哈着白气跟着人群喊数字。零点钟声响起，她转身冲你大喊：「新年快乐！今年也要——」烟花声盖住了后半句，她索性凑到你耳边喊完：「今年也要陪我写歌、逛夜市、看樱花！」",
+     "modes": {
+      "friendship": "她举起手机录下烟花，说要剪进你们的年度姐妹视频，片头就是这一幕。",
+      "romance": "烟花落幕，她还凑在你耳边，声音放软：「还有一句……今年也请多喜欢我一点。」"
+     },
+     "stage": null,
+     "text_chars": 111,
+     "total_chars": 180
+    },
+    {
+     "no": 40,
+     "title": "约定 · 粉丝见面会后",
+     "scene": "粉丝见面会后",
+     "appearance": "GISELLE，私服卫衣、卸下舞台妆",
+     "declared_chars": 110,
+     "text": "空场馆只剩回声，灯光渐暗。她换回私服卫衣，卸了舞台妆，坐在舞台边缘晃腿，像放学后的学生。看见你，她拍拍身边的空位：「坐。今天签了好多名，手都酸了。」你坐下，她把头轻轻靠在你肩上，没开玩笑：「……有你在，收工都变开心了。」",
+     "modes": {
+      "friendship": "她把今天收到的手写信分你一起看，说姐妹分享快乐，快乐翻倍。",
+      "romance": "她靠着你闭上眼，轻声说：「舞台上是GISELLE，舞台下，我只想做你的那个人。」"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 179
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "title": "第4章 WINTER个人线",
+   "type": "personal",
+   "member": "WINTER",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇 · 练习室镜前",
+     "scene": "练习室镜前",
+     "appearance": "WINTER，宽松卫衣、马尾、额角薄汗",
+     "declared_chars": 110,
+     "text": "镜面蒙着薄雾，节拍器还在走。WINTER对着镜子轻哼副歌，尾音收得很干净，见你进来才停下，手指卷着卫衣袖口。她把水杯往你那边推了推：「刚开嗓，声音有点哑。坐这儿吧，别站门口。」你在镜子里和她对视一眼，她先低头拧水杯盖子。",
+     "modes": {
+      "friendship": "她把另一只耳机分给你听刚录的和声小样，约你下次陪她把尾音练稳。",
+      "romance": "她练完最后一遍回头找你，确认你还在，才小声说刚才那句是唱给你听的。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 174
+    },
+    {
+     "no": 2,
+     "title": "初遇 · KWANGYA概念摄影棚",
+     "scene": "KWANGYA概念摄影棚",
+     "appearance": "WINTER，银黑舞台装、利落眼线",
+     "declared_chars": 106,
+     "text": "激光扫过雾气，金属布景反射着冷光。WINTER站在定点上试唱高音，气息稳得不像刚跳完舞，收声后才发现你在看提词器。她偏头避开镜头：「刚才那遍别学，换气点我还没找准。」你把提词器翻到下一页，她的目光在你手上停了停。",
+     "modes": {
+      "friendship": "休息时她拉你到监视器前，一帧帧讲哪套造型最适合做姐妹头像。",
+      "romance": "她把耳返摘下一只递给你，低声说想让你先听听她耳机里的世界。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 164
+    },
+    {
+     "no": 3,
+     "title": "初遇 · 深夜宿舍阳台",
+     "scene": "深夜宿舍阳台",
+     "appearance": "WINTER，素色睡衣、披着薄外套",
+     "declared_chars": 99,
+     "text": "阳台栏杆还带着夜里的凉，楼下便利店的灯一闪一闪。WINTER抱着温水小口喝，护嗓的习惯雷打不动，半天才开口：「你也睡不着？那陪我把这杯喝完，不许劝我喝冰的。」远处有车驶过，她把毯子往你那边又推了推。",
+     "modes": {
+      "friendship": "你们裹着同一条薄毯数对面楼的亮灯，她把最后一块草莓蛋糕分你一半。",
+      "romance": "她往你身边挪了半寸，肩膀轻轻挨着你，说夜里安静的时候最想和你待着。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 164
+    },
+    {
+     "no": 4,
+     "title": "初遇 · 便利店窗边",
+     "scene": "便利店窗边",
+     "appearance": "WINTER，棒球帽压低、抱着热饮",
+     "declared_chars": 110,
+     "text": "玻璃蒙着雾气，关东煮的香气直往鼻子里钻。WINTER捧着热玉米茶暖手，帽檐压得很低，挑零食却挑得认真，拿起又放下。她把一串鱼饼递给你：「这个不辣。你要是敢说难吃，下次自己买。」收银员扫码的滴滴声里，她悄悄把你那份也付了。",
+     "modes": {
+      "friendship": "她把购物篮塞给你拎，自己在货架间穿梭，出来时怀里抱了两份一样的布丁。",
+      "romance": "结账时她悄悄多拿了一瓶你爱喝的饮料，塞进你外套口袋，装作什么都没发生。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 179
+    },
+    {
+     "no": 5,
+     "title": "初遇 · 汉江边步道",
+     "scene": "汉江边步道",
+     "appearance": "WINTER，针织开衫、长发被风吹起",
+     "declared_chars": 105,
+     "text": "江面碎着夕阳，骑行的人从身边擦过。WINTER走得很慢，时不时停下来听远处街头艺人的吉他，跟着轻轻打拍子。她把被风吹乱的头发别到耳后：「走慢点。歌还没唱完，急什么。」街头艺人换了首慢歌，她跟着哼了两句才继续走。",
+     "modes": {
+      "friendship": "她拉你在长椅上坐下，一起把那首歌听完，还约好下次带野餐垫来。",
+      "romance": "她走在靠江一侧替你挡风，步子始终和你保持一样的节奏，不快也不慢。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 167
+    },
+    {
+     "no": 6,
+     "title": "初遇 · 录音棚",
+     "scene": "录音棚",
+     "appearance": "WINTER，耳机挂在颈间、素颜淡妆",
+     "declared_chars": 103,
+     "text": "隔音墙吸走杂音，只剩呼吸和节拍器的轻响。WINTER隔着玻璃比了个手势，一遍高音直接拉满，摘下耳机时额头全是汗。她敲敲玻璃对你说：「听见没？刚才那句，我练了三天。」监听音箱里还留着回声，你半天没舍得摘耳机。",
+     "modes": {
+      "friendship": "她把废弃的试唱片段存进共享文件夹，说这是只给好朋友听的黑历史。",
+      "romance": "她录完新歌先放给你听，盯着你的表情，小声问有没有哪一句让你心动。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 166
+    },
+    {
+     "no": 7,
+     "title": "初遇 · 舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "WINTER，演出服未换、耳返还戴着",
+     "declared_chars": 110,
+     "text": "台前欢呼还没散，幕布后只剩工作人员搬道具的声响。WINTER扶着耳返确认返送，嗓子有点紧，默默做了几下气泡音。她看见你，绷着的肩膀松了一点：「别走远。等下谢幕，我想一眼就找到你。」工作人员催场，她深吸口气才转身走向台前。",
+     "modes": {
+      "friendship": "她把备用的润喉糖分你一颗，笑着说这是主唱的战前仪式，姐妹同享。",
+      "romance": "她上台前回头朝你的方向轻轻挥手，那一下只挥给了你一个人看。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 170
+    },
+    {
+     "no": 8,
+     "title": "初遇 · 咖啡馆角落",
+     "scene": "咖啡馆角落",
+     "appearance": "WINTER，贝雷帽、捧着拿铁",
+     "declared_chars": 106,
+     "text": "雨点敲着窗，店里放着低低的爵士乐。WINTER捧着拿铁却只喝温水，说下午要录音不能碰奶，杯子倒是转来转去没停过。她把拉花推到你面前：「替我喝。好喝的话，记得告诉我什么味。」雨声渐小，她把伞从包里拿出来先递给了你。",
+     "modes": {
+      "friendship": "她在餐巾纸上画了只歪歪扭扭的小狗，推给你说是今天的姐妹纪念品。",
+      "romance": "她托着下巴看你喝咖啡，忽然说以后录音前想都这样和你坐一会儿。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 167
+    },
+    {
+     "no": 9,
+     "title": "熟悉 · 雨后街道",
+     "scene": "雨后街道",
+     "appearance": "WINTER，透明雨伞、鞋尖沾水",
+     "declared_chars": 102,
+     "text": "霓虹倒映在水洼里，空气清冽。WINTER撑着透明伞走在你外侧，伞面大半偏向你，自己半边肩膀淋得湿透也不说。她低头躲开你的视线：「看路。水洼踩进去，鞋就别想要了。」伞沿的水珠落在她肩头，她却只顾着看你脚下。",
+     "modes": {
+      "friendship": "她把伞柄塞进你手里，自己跳着躲水洼，笑声一路洒到街口。",
+      "romance": "她借着躲雨往你身边靠，袖口擦过你的手背，之后再没拉开距离。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 158
+    },
+    {
+     "no": 10,
+     "title": "熟悉 · 旧书店",
+     "scene": "旧书店",
+     "appearance": "WINTER，毛衣长裙、指尖抚过书脊",
+     "declared_chars": 108,
+     "text": "木架间浮着纸香，阳光斜斜落进来。WINTER在一排诗集前站了很久，抽出一本翻到折角那页，轻声读了两句，音色干净得像清唱。她把书递给你：「这页我看了很多遍。你读读看，慢点读。」书页间夹着旧车票，她说那是上次巡演留下的。",
+     "modes": {
+      "friendship": "你们各自挑一本书交换，在扉页写下只有对方看得懂的批注。",
+      "romance": "她站在书架另一侧透过缝隙看你，目光撞上时先低头，耳边却悄悄红了。"
+     },
+     "stage": null,
+     "text_chars": 108,
+     "total_chars": 167
+    },
+    {
+     "no": 11,
+     "title": "熟悉 · 海边堤岸",
+     "scene": "海边堤岸",
+     "appearance": "WINTER，白衬衫挽袖、赤脚踩沙",
+     "declared_chars": 105,
+     "text": "浪声一阵阵涌来，海鸥掠过头顶。WINTER赤脚踩着退潮的沙，哼着没写完的旋律，哼到卡住就停下来想，脚趾在沙里画圈。她朝你招招手：「过来。刚才那段，你帮我记一下调子。」退潮的沙滩亮晶晶的，你们的脚印被浪慢慢抹平。",
+     "modes": {
+      "friendship": "她拉你一起在沙滩上写下两个人的名字，浪一来又笑着重新写。",
+      "romance": "她把外套披到你肩上，自己抱着胳膊站在风里，说这样看着你就不冷了。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 165
+    },
+    {
+     "no": 12,
+     "title": "熟悉 · 游乐园摩天轮",
+     "scene": "游乐园摩天轮",
+     "appearance": "WINTER，牛仔外套、笑眼弯弯",
+     "declared_chars": 104,
+     "text": "轿厢缓缓升起，整座城市缩成星图。WINTER起先还嘴硬说不怕高，升到一半就默默抓住扶手，另一只手扯着你的袖口不放。她盯着窗外小声说：「别笑。等到了最高点，我就松手。」轿厢升到最高点时，她终于敢睁眼看整座城市。",
+     "modes": {
+      "friendship": "她在最高点拉你自拍，照片里两个人笑得眼睛都眯成了一条线。",
+      "romance": "轿厢晃了一下，她整个人靠向你，之后就一直没再坐直回去。"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 159
+    },
+    {
+     "no": 13,
+     "title": "熟悉 · 宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "WINTER，围裙系在腰间、头发松松挽起",
+     "declared_chars": 104,
+     "text": "灶台边摆着调料瓶，汤勺碰着锅沿轻响。WINTER守着一锅海带汤试咸淡，勺子吹了又吹，尝完皱起眉又加了点盐。她舀了一小碗推给你：「先替我试毒。不好喝也得说好喝，懂？」汤的香气漫满厨房，她得意地扬了扬下巴等夸奖。",
+     "modes": {
+      "friendship": "她把围裙的另一根带子系到你腰上，宣布今晚的厨房是双人领地。",
+      "romance": "她站在你身后看你切菜，下巴差点搁到你肩上，声音放得很轻。"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 161
+    },
+    {
+     "no": 14,
+     "title": "熟悉 · 公司天台",
+     "scene": "公司天台",
+     "appearance": "WINTER，运动服、坐在栏杆边",
+     "declared_chars": 103,
+     "text": "天台栏杆还留着余温，云层被染成橘红。WINTER坐在台阶上做发声练习，从低音慢慢爬到高音，像在给嗓子热身。她拍拍身边的位置：「坐。听我唱完这一组，不许中途跑掉。」最后一组高音落下，天台上只剩风声和她的呼吸。",
+     "modes": {
+      "friendship": "她把天台的晚霞拍下来发给你，说以后好看的天都要第一时间分享。",
+      "romance": "她唱到最后一句时转头看你，尾音拖得很长，像舍不得结束这一刻。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 163
+    },
+    {
+     "no": 15,
+     "title": "熟悉 · 机场候机厅",
+     "scene": "机场候机厅",
+     "appearance": "WINTER，墨镜推上发顶、拖着行李箱",
+     "declared_chars": 109,
+     "text": "广播声此起彼伏，落地窗外飞机起落。WINTER拖着行李箱跟在你身后半步，你停她也停，像怕走散似的，登机牌捏得皱巴巴。她把一颗薄荷糖塞给你：「含着。起飞的时候耳朵疼，别硬撑。」登机广播响起，她回头确认你跟上才继续往前走。",
+     "modes": {
+      "friendship": "她把两个人的行李牌拍下来存好，说这是姐妹出行的官方认证。",
+      "romance": "安检前她拉住你的行李箱拉杆，低声说落地第一件事就是给你发消息。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 168
+    },
+    {
+     "no": 16,
+     "title": "熟悉 · 演唱会后台",
+     "scene": "演唱会后台",
+     "appearance": "WINTER，卸了一半的妆、披着毯子",
+     "declared_chars": 103,
+     "text": "化妆镜灯还亮着，地上散着彩带。WINTER披着毯子缩在椅子里，嗓子哑得只能用气声说话，手里还攥着没喝完的温水。她用口型对你说：「刚才高音……没破吧？你听清了没？」你把温水递到她手边，她小口小口喝得格外认真。",
+     "modes": {
+      "friendship": "她把后台的合影打印出来，一张贴自己镜前，一张塞进你的包里。",
+      "romance": "你替她把毯子拉好，她闭着眼睛往你手边蹭了蹭，像终于能安心休息。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 163
+    },
+    {
+     "no": 17,
+     "title": "心动与深交 · 美术馆展厅",
+     "scene": "美术馆展厅",
+     "appearance": "WINTER，黑高领、长靴",
+     "declared_chars": 100,
+     "text": "白墙与光影交错，脚步声被地毯吞没。WINTER在一幅海景画前站了很久，轻声说这颜色像她某次录音到凌晨看到的天。她侧头看你：「你呢？站在这儿，第一眼想起什么？」展厅里很安静，你们的脚步声都放得比平时轻。",
+     "modes": {
+      "friendship": "你们在留言本上各写一句话，约定下次展览还要一起来打卡。",
+      "romance": "她走路时总落后你半步看你的侧脸，被你发现就低头去整理袖口。"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 156
+    },
+    {
+     "no": 18,
+     "title": "心动与深交 · 滑冰场",
+     "scene": "滑冰场",
+     "appearance": "WINTER，白色羽绒服、围巾裹到下巴",
+     "declared_chars": 97,
+     "text": "冰面泛着冷光，呼出的气成白雾。WINTER扶着栏杆挪得小心翼翼，嘴上却不服输，说主唱的平衡感不会差。滑出两米她就朝你伸手：「扶一下。就一下，别松太快。」她滑得越来越稳，嘴角的笑意怎么也压不下去。",
+     "modes": {
+      "friendship": "她拉着你在冰面上转了个笨拙的圈，摔进雪堆里还笑个不停。",
+      "romance": "她牵着你的手滑完一整圈，到了出口也没松开，只说手冷想再暖会儿。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 155
+    },
+    {
+     "no": 19,
+     "title": "心动与深交 · 山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "WINTER，冲锋衣、脸颊冻得微红",
+     "declared_chars": 110,
+     "text": "云海在脚下翻涌，日出正一点点漫上来。WINTER爬上来时喘得说不出话，缓了好一会儿才轻声哼起晨光里的旋律，声音被风吹得发颤。她把保温杯递给你：「第一口给你。算你陪我爬上来的奖励。」云海被染成金色，她眯眼说这一趟爬得值了。",
+     "modes": {
+      "friendship": "她在观景台的木牌上刻下日期，说这是两个人一起看过日出的证据。",
+      "romance": "日出时她悄悄握住你的手，嘴上却说只是怕你被风吹得站不稳。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 168
+    },
+    {
+     "no": 20,
+     "title": "心动与深交 · 旧唱片店",
+     "scene": "旧唱片店",
+     "appearance": "WINTER，复古夹克、戴着头戴耳机",
+     "declared_chars": 105,
+     "text": "黑胶转动，沙沙声里藏着旧时光。WINTER戴着头戴耳机听一首老歌，手指在柜台上打着拍子，听到副歌时眼睛亮起来。她摘下一边耳罩罩到你耳边：「这段和声，你听，干净得像水。」唱针走到尽头，她还站在原地回味了好一会儿。",
+     "modes": {
+      "friendship": "她挑了两张同款黑胶，一人一张，说以后隔空也要听同一首歌。",
+      "romance": "她站在唱片架间小声跟唱，唱到情歌那句时，目光一直落在你身上。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 163
+    },
+    {
+     "no": 21,
+     "title": "心动与深交 · 街角花店",
+     "scene": "街角花店",
+     "appearance": "WINTER，碎花裙、抱着一束雏菊",
+     "declared_chars": 102,
+     "text": "门口水桶里泡着百合，香气一阵阵漫出来。WINTER抱着雏菊挑了半天，抽出一支别在你包带上，又退后两步端详。她满意地点点头：「嗯，这样顺眼多了。别摘，摘了跟你急。」老板把花束扎好，她抱在怀里像抱着什么宝贝。",
+     "modes": {
+      "friendship": "她买了两束一模一样的花，说一束放你家一束放宿舍，像姐妹款。",
+      "romance": "她把最大的一朵雏菊递到你手里，小声说花语她查过了，是藏不住的心意。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 164
+    },
+    {
+     "no": 22,
+     "title": "心动与深交 · 公园长椅",
+     "scene": "公园长椅",
+     "appearance": "WINTER，卫衣兜帽、晃着双腿",
+     "declared_chars": 104,
+     "text": "树影落在石板路上，风把叶尖吹得翻起。WINTER戴着兜帽坐在长椅上晃腿，手里剥着橘子，剥好先掰一半给你，自己吃剩下的。她含糊地说：「甜的那半给你。别感动，顺手而已。」松鼠窜上树干，她盯着看了半天才想起吃橘子。",
+     "modes": {
+      "friendship": "她把橘子皮摆成小太阳的形状拍照，说这是秋天限定的姐妹作品。",
+      "romance": "她吃完橘子就靠在你肩上闭目养神，呼吸慢慢变得均匀绵长。"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 160
+    },
+    {
+     "no": 23,
+     "title": "心动与深交 · 电影院最后一排",
+     "scene": "电影院最后一排",
+     "appearance": "WINTER，卫衣加口罩、抱着爆米花",
+     "declared_chars": 101,
+     "text": "银幕光映在她侧脸上，明暗交替。WINTER抱着爆米花吃得很慢，看到感人的地方就假装低头找纸巾，肩膀却轻轻发抖。她把纸巾盒推给你：「我没哭。是爆米花太咸，熏眼睛。」片尾字幕升起，她还坐在原地没急着站起来。",
+     "modes": {
+      "friendship": "散场后她拉你讨论剧情到深夜，还约好下一部电影继续坐最后一排。",
+      "romance": "黑暗里她的手悄悄碰到你的手背，停了几秒，才慢慢握了上去。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 159
+    },
+    {
+     "no": 24,
+     "title": "心动与深交 · 夜市摊位前",
+     "scene": "夜市摊位前",
+     "appearance": "WINTER，发带束发、举着糖葫芦",
+     "declared_chars": 106,
+     "text": "烟火气升腾，灯串把夜色烘得暖黄。WINTER举着糖葫芦在摊位间穿梭，看见辣炒年糕就走不动道，又怕伤嗓子只敢尝一口。她把签子递给你：「你替我吃完。看着你吃，约等于我吃了。」糖葫芦的糖衣亮晶晶，她举着对着灯看了又看。",
+     "modes": {
+      "friendship": "她买了两份小吃和你分着吃遍整条街，肚子撑得直摆手还说下次再来。",
+      "romance": "她走在人群里一直扯着你的衣角，怕被冲散，嘴上却说只是顺路抓一下。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 169
+    },
+    {
+     "no": 25,
+     "title": "磨合 · 图书馆靠窗位",
+     "scene": "图书馆靠窗位",
+     "appearance": "WINTER，眼镜架在鼻梁、摊开笔记本",
+     "declared_chars": 109,
+     "text": "午后阳光落在书页上，尘埃轻轻浮动。WINTER盯着歌词本改了又改，因为你说错一句她就沉默了半天，笔尖把纸戳出小洞。她终于把本子推过来：「刚才我语气不好。这句，你再帮我看看。」窗外的光移了位置，你们之间的气氛也松了下来。",
+     "modes": {
+      "friendship": "吵完她买了两杯热可可回来，一杯放你桌角，算是无声的和好信号。",
+      "romance": "她趴在桌上侧头看你，小声说以后不高兴会直说，不想让你猜来猜去。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 170
+    },
+    {
+     "no": 26,
+     "title": "磨合 · 健身房镜墙前",
+     "scene": "健身房镜墙前",
+     "appearance": "WINTER，运动套装、扎高马尾",
+     "declared_chars": 102,
+     "text": "哑铃架边汗巾搭着，镜墙映出两道身影。WINTER练核心练到发抖还不肯停，说舞台上气息不能断，你劝她休息她却别过脸。她扶着膝盖喘气：「再一组。唱高音的人，没资格偷懒。」镜子里两个人满头是汗，她忽然笑出了声。",
+     "modes": {
+      "friendship": "你陪她练完整组，她把毛巾搭你肩上，宣布以后健身也要组队打卡。",
+      "romance": "她练完靠在镜墙边看你，轻声说有你盯着，她好像没那么容易放弃了。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 163
+    },
+    {
+     "no": 27,
+     "title": "磨合 · 泳池边躺椅",
+     "scene": "泳池边躺椅",
+     "appearance": "WINTER，防晒衫、墨镜滑到鼻尖",
+     "declared_chars": 102,
+     "text": "水面波光粼粼，远处传来水花声。WINTER躺在躺椅上装睡，墨镜滑到鼻尖也不扶，听见你走近才慢悠悠开口。她把防晒霜递过来：「帮我涂后背。涂不匀，晚上我就晒成斑马。」遮阳伞的影子晃来晃去，她在躺椅上翻了个身。",
+     "modes": {
+      "friendship": "她拉你下水打水仗，输了就耍赖，说主唱的嗓子不能进水要你让着。",
+      "romance": "她趴在池边看你游泳，下巴搁在手臂上，目光追着你来回游了好几趟。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 163
+    },
+    {
+     "no": 28,
+     "title": "磨合 · 雪地小径",
+     "scene": "雪地小径",
+     "appearance": "WINTER，红色围巾、手套沾雪",
+     "declared_chars": 107,
+     "text": "雪花落在睫毛上，世界安静得只剩脚步声。WINTER裹着红围巾走在前面，时不时回头确认你跟上，雪地里留下一串小小的脚印。她停下来等你：「走快点。冻坏了，我可不负责背你回去。」身后的脚印并排延伸，雪还在安安静静地下着。",
+     "modes": {
+      "friendship": "她团了个雪球塞你手里，又赶紧用自己的手套替你把手捂热。",
+      "romance": "她把围巾解下来绕到你们两个人脖子上，距离近得能听见彼此呼吸。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 164
+    },
+    {
+     "no": 29,
+     "title": "磨合 · 樱花道",
+     "scene": "樱花道",
+     "appearance": "WINTER，浅粉针织、发间落了花瓣",
+     "declared_chars": 111,
+     "text": "樱花落在肩头，石板路铺了一层粉白。WINTER站在树下仰头看花，轻声哼着新歌的片段，哼到一半停下来皱眉，觉得词还不够好。她拈下你发间的花瓣：「别动。这片比我头上那片好看，归我了。」风一吹花瓣落满肩头，她伸手替你一片片拂掉。",
+     "modes": {
+      "friendship": "她把花瓣夹进你们共用的笔记本，说等明年樱花开再一起翻出来看。",
+      "romance": "她走在花雨里总往你身边靠，肩膀蹭着肩膀，说这样走比较暖和。"
+     },
+     "stage": null,
+     "text_chars": 111,
+     "total_chars": 170
+    },
+    {
+     "no": 30,
+     "title": "磨合 · 地铁站台",
+     "scene": "地铁站台",
+     "appearance": "WINTER，风衣、耳机线垂在胸前",
+     "declared_chars": 109,
+     "text": "隧道口涌出凉风，站牌在头顶轻轻晃。WINTER戴着一只耳机听demo，另一只耳机线垂在胸前，听见你说累就默默把音量调小。她把耳机递给你：「听这段。累的时候听慢歌，比咖啡管用。」列车门开合之间，她始终站在你身侧没被挤开。",
+     "modes": {
+      "friendship": "她陪你坐过站又坐回来，说反正和姐妹聊天的时间不算浪费。",
+      "romance": "车厢摇晃时她靠在你肩上打盹，醒来第一句是问你肩膀酸不酸。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 164
+    },
+    {
+     "no": 31,
+     "title": "磨合 · 杂志摄影棚",
+     "scene": "杂志摄影棚",
+     "appearance": "WINTER，高定礼服、珠宝闪烁",
+     "declared_chars": 105,
+     "text": "摄影师喊着换姿势，反光板追着她的脸。WINTER穿着礼服站得笔直，拍完一组就偷偷活动僵硬的脖子，还不忘小声练气泡音护嗓。她朝你眨眨眼：「刚才那个表情，够不够封面？说实话。」摄影师喊收工，她长长舒了口气靠向椅背。",
+     "modes": {
+      "friendship": "她把拍立得废片都收集起来贴成一面墙，说这是姐妹专属的幕后展览。",
+      "romance": "她换回私服第一件事是跑来找你，问你等了这么久会不会无聊。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 164
+    },
+    {
+     "no": 32,
+     "title": "磨合 · 化妆间",
+     "scene": "化妆间",
+     "appearance": "WINTER，浴袍外搭、头发夹着发卡",
+     "declared_chars": 103,
+     "text": "镜前灯一排亮着，粉扑轻轻落在脸颊。WINTER闭着眼任化妆师上妆，嘴里还小声背歌词，背错一句就自己纠正过来。她睁眼从镜子里看你：「等下那场，你站侧台。让我能看见你。」镜前灯一盏盏熄灭，她活动着脖子站起身来。",
+     "modes": {
+      "friendship": "她把多余的发卡别到你头上，笑着说今天的造型师姐妹限定款。",
+      "romance": "她卸妆时让你帮她摘耳饰，耳尖被你碰到，整个人安静了好一会儿。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 161
+    },
+    {
+     "no": 33,
+     "title": "约定 · 排练厅走廊",
+     "scene": "排练厅走廊",
+     "appearance": "WINTER，练功服、抱着水杯",
+     "declared_chars": 105,
+     "text": "排练厅门半掩着，节拍器声漏到走廊。WINTER抱着水杯靠在墙边等你，练功服袖口挽到手肘，刚练完舞呼吸还没平。她把水杯递给你喝一口：「以后排练，你都来走廊等我。说好了。」钢琴声停了，她还靠着墙没有马上离开的意思。",
+     "modes": {
+      "friendship": "她在走廊的白板上写下你们的排练打卡表，约好谁缺席谁请客。",
+      "romance": "她靠着墙慢慢滑坐到你身边，头轻轻抵着你的肩，说这样歇着最舒服。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 164
+    },
+    {
+     "no": 34,
+     "title": "约定 · 宿舍客厅沙发",
+     "scene": "宿舍客厅沙发",
+     "appearance": "WINTER，家居服、抱着抱枕",
+     "declared_chars": 111,
+     "text": "茶几上薯片袋半开，遥控器压在杂志下。WINTER抱着抱枕缩在沙发角落，笑点来得比别人慢半拍，笑完又一本正经地分析刚才的梗。她把抱枕分你一半：「坐过来点。沙发这么大，你非坐那么远干嘛。」综艺放到片尾，她抱着抱枕打了个小哈欠。",
+     "modes": {
+      "friendship": "你们约好每周留一个晚上什么都不干，就窝在沙发上看综艺吃零食。",
+      "romance": "她看电视时不知不觉靠进你怀里，反应过来也没挪开，只小声说别动。"
+     },
+     "stage": null,
+     "text_chars": 111,
+     "total_chars": 172
+    },
+    {
+     "no": 35,
+     "title": "约定 · 屋顶花园",
+     "scene": "屋顶花园",
+     "appearance": "WINTER，白裙、指尖沾着泥土",
+     "declared_chars": 110,
+     "text": "栏杆边绿叶沙沙响，夕光还没完全退。WINTER蹲在花盆边松土，指尖沾着泥，嘴里哼着给植物听的歌，说唱歌能让花开得好。她把小铲子递给你：「这盆归你养。养死了，我天天在你耳边唱挽歌。」茉莉香混着泥土气，她哼的歌调子格外轻快。",
+     "modes": {
+      "friendship": "你们在花盆上各写一个名字，约定轮流浇水，谁忘谁负责买奶茶。",
+      "romance": "她站起来时裙摆沾了土，你替她拍掉，她低头看着你的手，半天没说话。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 171
+    },
+    {
+     "no": 36,
+     "title": "约定 · 湖边木屋",
+     "scene": "湖边木屋",
+     "appearance": "WINTER，格子衬衫、捧着马克杯",
+     "declared_chars": 104,
+     "text": "木屋窗透出暖光，湖边芦苇轻轻摇。WINTER捧着马克杯站在窗边看雾，轻声唱起一首慢歌，声音贴着玻璃慢慢散开。她回头朝你招手：「过来听。这首歌，我只想在安静的地方唱给你。」雾气慢慢散开，湖面露出对岸模糊的树影。",
+     "modes": {
+      "friendship": "你们在木屋的留言簿上写下约定，下个假期还要一起来看湖雾。",
+      "romance": "她唱完把马克杯塞进你手里暖手，自己站在你身后，下巴轻抵你的肩。"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 163
+    },
+    {
+     "no": 37,
+     "title": "约定 · 城市观景台",
+     "scene": "城市观景台",
+     "appearance": "WINTER，长大衣、发丝飞扬",
+     "declared_chars": 106,
+     "text": "观景台风很大，城市灯带在脚下交错。WINTER扶着栏杆看夜景，风把长发吹得乱飞，她也不管，只小声数着远处的高楼。她忽然说：「以后开演唱会，你要坐在我一眼能找到的位置。」夜风把她的头发吹向你这边，发梢扫过你的手背。",
+     "modes": {
+      "friendship": "她把观景台的门票存进手机相册，标注这是和姐妹的城市打卡点。",
+      "romance": "她在夜风里握住你的手放进自己大衣口袋，说这样两个人都不会冷。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 165
+    },
+    {
+     "no": 38,
+     "title": "约定 · 生日派对现场",
+     "scene": "生日派对现场",
+     "appearance": "WINTER，小礼服裙、头戴生日帽",
+     "declared_chars": 107,
+     "text": "彩带挂在椅背上，蛋糕奶油香飘满屋。WINTER戴着生日帽站在蛋糕前，许愿时闭着眼默念了很久，吹蜡烛前先清了清嗓子。她切下第一块蛋糕递给你：「第一块给你。愿望是什么，不告诉你。」彩带落在她肩上，她笑着让你帮她摘下来。",
+     "modes": {
+      "friendship": "她把生日帽扣到你头上，宣布今天的寿星特权要和姐妹共享一半。",
+      "romance": "她许愿时偷偷睁眼看了你一下，之后耳边一直红着，怎么问都不肯说。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 167
+    },
+    {
+     "no": 39,
+     "title": "约定 · 跨年广场",
+     "scene": "跨年广场",
+     "appearance": "WINTER，羽绒服拉到顶、哈着白气",
+     "declared_chars": 105,
+     "text": "新年钟声将近，广场大屏跳着数字。WINTER把羽绒服拉到顶，只露出眼睛，倒数时跟着人群小声喊，喊到最后声音都哑了。她拽着你的袖口说：「新的一年，你还要陪我练歌。跑不掉的。」烟花散尽后广场上空还留着淡淡的硝烟味。",
+     "modes": {
+      "friendship": "你们在广场拍下跨年合影，约好每年这一天都要在同一个地方重拍。",
+      "romance": "烟花最亮的时候她转头看你，轻声说新年第一个愿望已经实现了。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 164
+    },
+    {
+     "no": 40,
+     "title": "约定 · 粉丝见面会后",
+     "scene": "粉丝见面会后",
+     "appearance": "WINTER，私服卫衣、卸下舞台妆",
+     "declared_chars": 109,
+     "text": "散场后座椅空了一片，应援棒光点渐熄。WINTER卸了妆坐在舞台边缘晃腿，嗓子累得发紧，却还是轻声哼完最后一首安可曲。她朝你伸出手：「拉我起来。以后每一场结束，我都想先看见你。」场馆的灯一排排暗下去，她的哼唱也慢慢停了。",
+     "modes": {
+      "friendship": "她把见面会的手幅卷好送你，说这是姐妹陪她走完这一程的纪念。",
+      "romance": "她握着你的手站起来后没有松开，牵着你慢慢走下舞台走向后台。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 167
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "title": "第5章 NINGNING个人线",
+   "type": "personal",
+   "member": "NINGNING",
+   "retired": false,
+   "intro": "",
+   "scenes": [
+    {
+     "no": 1,
+     "title": "初遇 · 练习室镜前",
+     "scene": "练习室镜前",
+     "appearance": "NINGNING，宽松卫衣、马尾、额角薄汗",
+     "declared_chars": 106,
+     "text": "音箱还数着节拍，NINGNING对着镜子把最后一个转身又走了一遍，停下才看见你。她随手用袖口抹掉额角的汗。她扯了扯卫衣袖口，笑着招手：「站门口干啥，进来呀，镜子又不咬人。」你迈进去，她顺手把水杯往你那边推了半寸。",
+     "modes": {
+      "friendship": "她把你拉到镜子前并排站好，非要教你那个转身，数拍子数得比老师还认真。",
+      "romance": "她教你转身时手只虚扶一下就收回，笑完又低头系鞋带，耳朵尖藏不住地红了。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 175
+    },
+    {
+     "no": 2,
+     "title": "初遇 · KWANGYA概念摄影棚",
+     "scene": "KWANGYA概念摄影棚",
+     "appearance": "NINGNING，银黑舞台装、利落眼线",
+     "declared_chars": 104,
+     "text": "干冰漫过脚踝，蓝紫光一扫，NINGNING的眼神立刻收紧，像换了个人。她站定后下巴微抬，气场一下压满全场。快门停下，她却先笑场，肩膀直抖：「哎呀，刚才那下是不是太凶了？」你摇头，她冲你眨眨眼，又稳稳站回光里。",
+     "modes": {
+      "friendship": "休息间隙她拉你看监视器回放，逐帧点评自己的表情，笑得停不下来。",
+      "romance": "她从光里走出来第一件事是找你，低声问刚才帅不帅，问完自己先躲开视线。"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 169
+    },
+    {
+     "no": 3,
+     "title": "初遇 · 深夜宿舍阳台",
+     "scene": "深夜宿舍阳台",
+     "appearance": "NINGNING，素色睡衣、披着薄外套",
+     "declared_chars": 102,
+     "text": "阳台风凉，晾着的毛巾轻轻晃。她把拖鞋踢到一边，脚尖轻轻晃着。NINGNING抱着膝盖坐在小凳上，手机屏幕亮了又暗。她忽然说：「有时候夜里醒了，就想听听家里那边的口音。」你陪她坐着，她把外套一角分给你搭腿。",
+     "modes": {
+      "friendship": "你们轮流讲小时候的糗事，她笑到捂嘴，还不忘给你倒杯温水。",
+      "romance": "她靠着栏杆小声说，以后睡不着能不能先找你，你点头，她笑完把脸埋进袖口。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 165
+    },
+    {
+     "no": 4,
+     "title": "初遇 · 便利店窗边",
+     "scene": "便利店窗边",
+     "appearance": "NINGNING，棒球帽压低、抱着热饮",
+     "declared_chars": 97,
+     "text": "玻璃上全是雾，关东煮的热气直往上冒。她压低帽檐，只露出笑弯的眼睛。NINGNING在雾面上画了个歪歪的小星星，又赶紧擦掉：「别拍啊，画得太丑了。」你笑，她把另一杯热饮塞给你，帽檐下眼睛弯成月牙。",
+     "modes": {
+      "friendship": "她挑零食全按双份拿，说好姐妹不能一个吃着一个看着，结账时抢着扫码。",
+      "romance": "她把热饮换到离你近的那只手，杯壁碰到你指尖，她笑着缩回去，又悄悄挪回来。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 166
+    },
+    {
+     "no": 5,
+     "title": "初遇 · 汉江边步道",
+     "scene": "汉江边步道",
+     "appearance": "NINGNING，针织开衫、长发被风吹起",
+     "declared_chars": 101,
+     "text": "骑行铃铛叮叮响过，江面碎着夕阳。她拍了拍长椅空位，示意你坐近些。NINGNING追着被风吹跑的发圈跑了两步，抓回来得意地晃：「看见没，反应速度，舞台上练的。」你替她把开衫滑落的肩线拉好，她道谢道得飞快。",
+     "modes": {
+      "friendship": "她提议比赛谁先走到桥墩下，输的人请冰棍，跑一半就笑场耍赖。",
+      "romance": "她把发圈套在你手腕上说先寄存，走了几步又回头确认它还在不在。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 160
+    },
+    {
+     "no": 6,
+     "title": "初遇 · 录音棚",
+     "scene": "录音棚",
+     "appearance": "NINGNING，耳机挂在颈间、素颜淡妆",
+     "declared_chars": 103,
+     "text": "隔音门一关，外面的声音全没了，只剩节拍器哒哒响。歌词纸边角画着颗小星星，是她给自己的记号。NINGNING摘下耳机揉耳朵，小声哼刚才那句转音：「这儿我总想再绕一点，你听听怪不怪？」你说不怪，她眼睛一下亮了。",
+     "modes": {
+      "friendship": "她把耳机分你一只，两个人挤在调音台前听干声，她跟着节拍敲桌子。",
+      "romance": "她唱完最后一遍先看向玻璃外的你，你竖起拇指，她笑得把脸藏进歌词纸里。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 168
+    },
+    {
+     "no": 7,
+     "title": "初遇 · 舞台侧幕",
+     "scene": "舞台侧幕",
+     "appearance": "NINGNING，演出服未换、耳返还戴着",
+     "declared_chars": 110,
+     "text": "幕布外欢呼还没散，彩带落在她肩上。工作人员来回搬道具，她侧身让路，还不忘跟每个人点头说辛苦了。NINGNING摘耳返的手有点抖，却先冲你比了个耶：「刚才高音稳不稳？说实话啊。」你说稳，她长出一口气，整个人靠在道具箱上笑。",
+     "modes": {
+      "friendship": "她拉你去看台下还没散的应援灯，挨个指给你看，说这些光她都记得。",
+      "romance": "她把肩上的彩带摘下来绕在你手指上，说这是今晚的战利品，只分给你。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 173
+    },
+    {
+     "no": 8,
+     "title": "初遇 · 咖啡馆角落",
+     "scene": "咖啡馆角落",
+     "appearance": "NINGNING，贝雷帽、捧着拿铁",
+     "declared_chars": 99,
+     "text": "玻璃上水痕蜿蜒，咖啡香混着奶泡味。她低头搅着拿铁泡沫，偷偷笑了一下。NINGNING在纸巾上随手画了只圆滚滚的猫，推到你面前：「像不像刚才门口那只？」你说像，她得意地压了压贝雷帽，又把拉花推给你看。",
+     "modes": {
+      "friendship": "她把菜单上没吃过的甜点全点了一遍，说要和你一起排个好吃排行榜。",
+      "romance": "她画完猫又在旁边添了个小小的人，问你猜是谁，笑完先把纸巾翻了过去。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 163
+    },
+    {
+     "no": 9,
+     "title": "熟悉 · 雨后街道",
+     "scene": "雨后街道",
+     "appearance": "NINGNING，透明雨伞、鞋尖沾水",
+     "declared_chars": 102,
+     "text": "水洼里倒映着霓虹，NINGNING专挑浅水洼踩，鞋尖溅起小水花。她踩着你的影子走，笑得像个小孩。她回头喊你：「快点快点，这条路我熟，前面有家烤冷面老香了。」你跟上，她把伞往你这边倾了倾，自己肩头湿了一块。",
+     "modes": {
+      "friendship": "她带你抄近道去吃烤冷面，边走边讲哪家摊位的酱刷得最匀。",
+      "romance": "伞下空间不大，她走着走着就和你贴近了，笑说雨天挤一挤才暖和，没再挪开。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 164
+    },
+    {
+     "no": 10,
+     "title": "熟悉 · 旧书店",
+     "scene": "旧书店",
+     "appearance": "NINGNING，毛衣长裙、指尖抚过书脊",
+     "declared_chars": 100,
+     "text": "木架间有纸和灰尘的味道，阳光斜进来。老板在柜台后打盹，她放轻了脚步。NINGNING抽出一本画册翻到中间，指着一幅速写说：「我小时候就爱这么乱画，画得满本子都是。」你凑近看，她把书往你这边转了个角度。",
+     "modes": {
+      "friendship": "你们各自挑一本书交换推荐，她在扉页的空白处给你画了个小太阳。",
+      "romance": "她把画册合上时指尖碰到你的手，停了半秒，笑着说这页先不给你看完。"
+     },
+     "stage": null,
+     "text_chars": 100,
+     "total_chars": 162
+    },
+    {
+     "no": 11,
+     "title": "熟悉 · 海边堤岸",
+     "scene": "海边堤岸",
+     "appearance": "NINGNING，白衬衫挽袖、赤脚踩沙",
+     "declared_chars": 106,
+     "text": "浪一层层涌上来，冲掉她刚用脚趾画的笑脸。海风把她的衬衫吹得鼓起来，她张开手臂迎着风，像要把浪声抱住。NINGNING叉腰瞪着海：「好家伙，我画一次你擦一次。」说完自己先笑，拉你蹲下重新画，这回画了两个并排的小人。",
+     "modes": {
+      "friendship": "她和你比赛捡贝壳，输的人负责把鞋提回堤岸，捡到一半就开始互相炫耀。",
+      "romance": "她在沙上写下你的名字，浪来之前拉你一起看，笑说看吧，海都记住你了。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 172
+    },
+    {
+     "no": 12,
+     "title": "熟悉 · 游乐园摩天轮",
+     "scene": "游乐园摩天轮",
+     "appearance": "NINGNING，牛仔外套、笑眼弯弯",
+     "declared_chars": 99,
+     "text": "轿厢升到最高处，城市缩成一片灯。她跟着音乐哼了两句，又笑着停下。NINGNING扒着玻璃往下看，忽然安静了：「哎，从这儿看，哪儿都像家那边冬天的夜里。」你没接话，她转头冲你笑，把刚才的安静收了回去。",
+     "modes": {
+      "friendship": "她在轿厢里自拍九连拍，硬拉你入镜，说这张要当你们的游乐园纪念。",
+      "romance": "轿厢轻轻晃了一下，她下意识抓住你的袖子，稳住后没松手，笑着看窗外。"
+     },
+     "stage": null,
+     "text_chars": 99,
+     "total_chars": 163
+    },
+    {
+     "no": 13,
+     "title": "熟悉 · 宿舍厨房",
+     "scene": "宿舍厨房",
+     "appearance": "NINGNING，围裙系在腰间、头发松松挽起",
+     "declared_chars": 110,
+     "text": "抽油烟机嗡嗡响，案板上葱花切得细碎。灶台上摆着切好的葱花，她做菜的架势熟练，一看就是常下厨的人。NINGNING尝了一口汤，皱眉又加了勺盐：「嗯呢，这回对了，就是这个味儿。」她把勺子递到你嘴边让你确认，眼睛盯着你等评价。",
+     "modes": {
+      "friendship": "她教你包她家那边的饺子，捏褶子捏得飞快，还笑你包的像小包子。",
+      "romance": "她把第一只煮好的饺子夹到你碗里，说厨师的偏心就这一次，你别说出去。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 173
+    },
+    {
+     "no": 14,
+     "title": "熟悉 · 公司天台",
+     "scene": "公司天台",
+     "appearance": "NINGNING，运动服、坐在栏杆边",
+     "declared_chars": 108,
+     "text": "夕阳沉到楼群后，风里带着白天的热气。天台的风带着楼下食堂的饭香，她深吸一口气，肚子不争气地叫了。NINGNING晃着腿数楼下的车灯，忽然说：「练舞练到想哭的时候，我就来这儿吹五分钟。」你坐到她旁边，她把耳机分你一只。",
+     "modes": {
+      "friendship": "她和你约定以后谁累了就来天台报到，带两罐饮料，不许一个人硬撑。",
+      "romance": "她把耳机线绕短了些，两个人不得不靠得近一点，她笑着说这样听得清楚。"
+     },
+     "stage": null,
+     "text_chars": 108,
+     "total_chars": 172
+    },
+    {
+     "no": 15,
+     "title": "熟悉 · 机场候机厅",
+     "scene": "机场候机厅",
+     "appearance": "NINGNING，墨镜推上发顶、拖着行李箱",
+     "declared_chars": 98,
+     "text": "广播一遍遍报登机口，落地窗外飞机起落。她把行李箱上翘起的贴纸一一按平。NINGNING趴在行李箱拉杆上打哈欠，墨镜滑下来又推上去：「起太早了，我现在看谁都像枕头。」你递她薄荷糖，她含着糖含糊道谢。",
+     "modes": {
+      "friendship": "她拉你逛免税店试香水，闻一个评价一个，最后选了最清爽的那支送你。",
+      "romance": "她靠着你的肩膀眯了十分钟，醒来先笑说睡相没吓着你吧，耳朵却红了。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 162
+    },
+    {
+     "no": 16,
+     "title": "熟悉 · 演唱会后台",
+     "scene": "演唱会后台",
+     "appearance": "NINGNING，卸了一半的妆、披着毯子",
+     "declared_chars": 106,
+     "text": "镜框小灯未熄，耳返线缠在椅腿边。毯子边缘垂到地上，她把脚缩进毯子里，只露出脑袋跟你说话。NINGNING裹着毯子坐在转椅上转圈，妆卸了一半，笑得没心没肺：「台上台下像两个人吧？」你说都好看，她转圈的速度慢了下来。",
+     "modes": {
+      "friendship": "她把后台的零食分你一半，边吃边复盘今晚哪个舞台最过瘾。",
+      "romance": "她停下转椅正对着你，小声说累的时候看见你在侧幕，就觉得还能再唱一首。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 167
+    },
+    {
+     "no": 17,
+     "title": "心动与深交 · 美术馆展厅",
+     "scene": "美术馆展厅",
+     "appearance": "NINGNING，黑高领、长靴",
+     "declared_chars": 109,
+     "text": "白墙和光影交错，脚步声被地毯吞没。展厅里有人低声讨论，她侧耳听了听，又把注意力放回那幅画上。NINGNING在一幅速写前站了很久，指尖隔空描着线条：「你看，她画手就三笔，我练了好久还画不好。」你说慢慢来，她回头冲你笑。",
+     "modes": {
+      "friendship": "她拉你去临摹区一人画一幅，画完互相打分，她给你的画批了个大大的优。",
+      "romance": "她把自己那幅速写卷起来塞进你包里，说画得不好，但只想给你一个人看。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 175
+    },
+    {
+     "no": 18,
+     "title": "心动与深交 · 滑冰场",
+     "scene": "滑冰场",
+     "appearance": "NINGNING，白色羽绒服、围巾裹到下巴",
+     "declared_chars": 108,
+     "text": "冰刀划过冰面，细碎冰屑溅到鞋边。冰场广播放着轻快的歌，她跟着节奏点头，脚下却一步不敢乱动。NINGNING扶着栏杆挪了两步就敢松手，滑出去又赶紧刹车：「哎哎哎，我这胆子全用在舞台上了。」你伸手扶她，她抓住就不撒手了。",
+     "modes": {
+      "friendship": "她拉着你在冰面上转圈，摔倒了先笑，爬起来还要再试一次。",
+      "romance": "她扶着你的手滑完整圈，停下时还握着，笑着说冰面太滑，借我多扶一会儿。"
+     },
+     "stage": null,
+     "text_chars": 108,
+     "total_chars": 169
+    },
+    {
+     "no": 19,
+     "title": "心动与深交 · 山顶观景台",
+     "scene": "山顶观景台",
+     "appearance": "NINGNING，冲锋衣、脸颊冻得微红",
+     "declared_chars": 101,
+     "text": "山风吹得衣角猎猎，天边泛起金边。山风把她的冲锋衣吹得哗哗响，她把拉链拉到顶，只露出冻红的鼻尖。NINGNING哈着白气把保温杯塞给你：「先喝，你手比我还凉。」她望着天边安静了几秒，又笑着说这趟早起值了。",
+     "modes": {
+      "friendship": "她和你在观景台拍跳跃照，跳了七次才有一张两个人都离地的。",
+      "romance": "她把围巾解下来绕到你脖子上，系好后退开半步看，笑说这样顺眼多了。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 161
+    },
+    {
+     "no": 20,
+     "title": "心动与深交 · 旧唱片店",
+     "scene": "旧唱片店",
+     "appearance": "NINGNING，复古夹克、戴着头戴耳机",
+     "declared_chars": 104,
+     "text": "唱针落下，老歌前奏从音箱里漫出来。店员在柜台后擦唱片，她蹲在唱片架前，手指一排排划过封套。NINGNING戴着耳机摇头晃脑，摘下一边递给你：「这首的鼓点绝了，你听这儿。」你凑过去，她把音量调小了些，怕震着你。",
+     "modes": {
+      "friendship": "她淘到一张老唱片，非要和你一人听一面，说这是姐妹共享的宝藏。",
+      "romance": "耳机线不够长，她索性挨着你站，听完整首歌才笑着说脖子都酸了。"
+     },
+     "stage": null,
+     "text_chars": 104,
+     "total_chars": 164
+    },
+    {
+     "no": 21,
+     "title": "心动与深交 · 街角花店",
+     "scene": "街角花店",
+     "appearance": "NINGNING，碎花裙、抱着一束雏菊",
+     "declared_chars": 106,
+     "text": "剪刀咔嚓轻响，碎叶落进藤编筐里。水桶里的花挤挤挨挨，她挑花时还会凑近闻一闻，认真得像在考试。NINGNING挑雏菊挑得认真，举起一束问你：「这个颜色衬不衬我今天的裙子？」你点头，她立刻又多拿了一束，说这束是你的。",
+     "modes": {
+      "friendship": "她教你挑花要看花茎，两个人抱着两束花走出店，像刚打了胜仗。",
+      "romance": "她把一朵雏菊别在你包带上，退后看了看，笑着说别摘啊，我会检查的。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 167
+    },
+    {
+     "no": 22,
+     "title": "心动与深交 · 公园长椅",
+     "scene": "公园长椅",
+     "appearance": "NINGNING，卫衣兜帽、晃着双腿",
+     "declared_chars": 110,
+     "text": "公园喷泉停了，水面浮着几片黄叶。长椅的木条被太阳晒得温热，她把素描本摊在膝上，铅笔转得飞快。NINGNING在素描本上速写那只松鼠，画两笔就笑：「它跑太快了，我只能画个尾巴。」你把面包屑撒远些，她趁机把松鼠的耳朵补上了。",
+     "modes": {
+      "friendship": "她把素描本分你一半页面，说以后来公园就一人画一页，攒成一本。",
+      "romance": "她画完松鼠又在角落画了并排坐着的两个人，问你像不像，笑完合上了本子。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 174
+    },
+    {
+     "no": 23,
+     "title": "心动与深交 · 电影院最后一排",
+     "scene": "电影院最后一排",
+     "appearance": "NINGNING，卫衣加口罩、抱着爆米花",
+     "declared_chars": 107,
+     "text": "银幕光在她侧脸上明暗交替，爆米花桶抱得紧紧的。前排观众的笑声传过来，她跟着笑，又怕吵到别人，赶紧捂住嘴。NINGNING凑过来小声吐槽剧情：「这男主也太磨叽了，换我早说了。」你笑出声，她赶紧捂你的嘴，自己也憋不住。",
+     "modes": {
+      "friendship": "她把爆米花桶放中间，说好一人一把，谁多拿谁请下一场的饮料。",
+      "romance": "散场灯亮起，她还坐在原地回味，小声说刚才那句台词，她想说给你听。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 168
+    },
+    {
+     "no": 24,
+     "title": "心动与深交 · 夜市摊位前",
+     "scene": "夜市摊位前",
+     "appearance": "NINGNING，发带束发、举着糖葫芦",
+     "declared_chars": 107,
+     "text": "灯串把夜色烘得暖黄，烟火气直往上冒。摊主在铁板上翻着烤串，滋滋作响，她看得眼睛都直了，直咽口水。NINGNING举着糖葫芦咬下第一颗，酸得眯起眼：「哎呀这个山楂，够劲儿。」她把第二颗递到你嘴边，等你也酸得皱眉才笑。",
+     "modes": {
+      "friendship": "她带你从街头吃到街尾，每样只买一份分着吃，说这样能多尝几家。",
+      "romance": "她把糖葫芦的竹签擦干净，在上面用指甲刻了道小印，说这是今晚的记号。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 170
+    },
+    {
+     "no": 25,
+     "title": "磨合 · 图书馆靠窗位",
+     "scene": "图书馆靠窗位",
+     "appearance": "NINGNING，眼镜架在鼻梁、摊开笔记本",
+     "declared_chars": 98,
+     "text": "窗边光线斜进来，书页边缘微微发亮。她把眼镜往上推了推，低头翻笔记本。NINGNING在笔记本边角画满小涂鸦，笔尖却停在正文上：「我刚才那句话说重了，对不起啊。」她把涂鸦那页撕下来，折好推到你面前。",
+     "modes": {
+      "friendship": "你们把误会摊开说清，她提议以后吵架不过夜，当天就把话讲完。",
+      "romance": "她道完歉又小声补一句，你别不理我，我刚才一路上都在想这事。"
+     },
+     "stage": null,
+     "text_chars": 98,
+     "total_chars": 156
+    },
+    {
+     "no": 26,
+     "title": "磨合 · 健身房镜墙前",
+     "scene": "健身房镜墙前",
+     "appearance": "NINGNING，运动套装、扎高马尾",
+     "declared_chars": 112,
+     "text": "动感单车轮子转着，计数屏数字跳个不停，汗顺着下颌往下滴。镜子里的她扎着高马尾，额前碎发被汗打湿，贴在皮肤上也不管。NINGNING撑着膝盖喘气：「我怕自己跟不上，拖大家后腿。」你递水给她，她接过去，笑得有点勉强，又很快振作。",
+     "modes": {
+      "friendship": "她拉你一起做拉伸，说好互相监督，谁偷懒谁请客喝蛋白饮。",
+      "romance": "她靠在镜墙边休息，肩膀挨着你，小声说有你在旁边，她就没那么慌了。"
+     },
+     "stage": null,
+     "text_chars": 112,
+     "total_chars": 171
+    },
+    {
+     "no": 27,
+     "title": "磨合 · 泳池边躺椅",
+     "scene": "泳池边躺椅",
+     "appearance": "NINGNING，防晒衫、墨镜滑到鼻尖",
+     "declared_chars": 106,
+     "text": "泳池蓝得透亮，躺椅边放着冰镇饮料。躺椅边的冰饮冒着水珠，她拿起来贴了贴脸，舒服得眯起眼睛。NINGNING把墨镜推回去，抱着膝盖说：「昨天是我先急的，你别往心里去。」你摇头，她立刻笑开，把冰镇西瓜推到你面前赔罪。",
+     "modes": {
+      "friendship": "她拉你下水打水仗，闹累了并排躺着晒太阳，聊起各自小时候的夏天。",
+      "romance": "她把西瓜最中间那块叉给你，说赔罪要拿最好的，你吃了就不许生气了。"
+     },
+     "stage": null,
+     "text_chars": 106,
+     "total_chars": 169
+    },
+    {
+     "no": 28,
+     "title": "磨合 · 雪地小径",
+     "scene": "雪地小径",
+     "appearance": "NINGNING，红色围巾、手套沾雪",
+     "declared_chars": 109,
+     "text": "积雪没过鞋边，呵出的白气散在冷风里。小径边的松枝压着雪，偶尔掉下一小团，她听见动静就抬头看。NINGNING蹲下团了个雪球，又放下：「算了，不砸你了，咱们说好有事直说。」她拍拍手套上的雪，站起来时顺手替你拂掉肩头的雪。",
+     "modes": {
+      "friendship": "你们在雪地里踩出一串并排的脚印，她回头拍照，说这是冬天的合影。",
+      "romance": "她把手套摘下一只递给你，说一人一只才公平，自己的手揣进你口袋取暖。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 173
+    },
+    {
+     "no": 29,
+     "title": "磨合 · 樱花道",
+     "scene": "樱花道",
+     "appearance": "NINGNING，浅粉针织、发间落了花瓣",
+     "declared_chars": 105,
+     "text": "花瓣如雨，整条路染成淡粉色。花瓣落在她的针织衫上，她不摘，任由它们跟着走了一路。NINGNING伸手接花瓣，接了半天只接到一片，还挺得意：「行吧，一片也是缘分。」你替她摘掉发间的花瓣，她站着没躲，笑得眼睛弯弯。",
+     "modes": {
+      "friendship": "她拉你在樱花树下拍合影，拍了十几张才选出一张两个人都没闭眼的。",
+      "romance": "她把接到的那片花瓣夹进你的书里，说等它干了，你看见就会想起今天。"
+     },
+     "stage": null,
+     "text_chars": 105,
+     "total_chars": 168
+    },
+    {
+     "no": 30,
+     "title": "磨合 · 地铁站台",
+     "scene": "地铁站台",
+     "appearance": "NINGNING，风衣、耳机线垂在胸前",
+     "declared_chars": 103,
+     "text": "末班车灯光逼近，轨道深处传来轰鸣。站台的风把她的风衣下摆吹起，她把耳机线绕在手指上，又松开。NINGNING靠着柱子打哈欠，忽然说：「行程再满，我也不想把见你的时间挤掉。」广播响起，她拉着你往车门方向小跑。",
+     "modes": {
+      "friendship": "她在站台便利店买了两盒牛奶，塞给你一盒，说赶路也要补充能量。",
+      "romance": "车厢里没座位，她抓着扶手站在你面前，笑着说这样你就不会被挤到了。"
+     },
+     "stage": null,
+     "text_chars": 103,
+     "total_chars": 165
+    },
+    {
+     "no": 31,
+     "title": "磨合 · 杂志摄影棚",
+     "scene": "杂志摄影棚",
+     "appearance": "NINGNING，高定礼服、珠宝闪烁",
+     "declared_chars": 108,
+     "text": "影棚空调很足，造型师蹲着整理裙摆。布景的背景板还亮着，她提着裙摆小心绕开地上的电线和标记点。NINGNING提着裙摆走下布景，第一句就问你：「刚才那组，我表情是不是太用力了？」你说没有，她松了口气，珠宝在灯下晃了晃。",
+     "modes": {
+      "friendship": "她拉你看选片，两个人一起挑出最自然的那张，说这张最像平时的她。",
+      "romance": "她卸下耳环时小声说，台上再闪，也想听你一句实话，你说了她才安心。"
+     },
+     "stage": null,
+     "text_chars": 108,
+     "total_chars": 171
+    },
+    {
+     "no": 32,
+     "title": "磨合 · 化妆间",
+     "scene": "化妆间",
+     "appearance": "NINGNING，化妆袍外搭、头发夹着发卡",
+     "declared_chars": 107,
+     "text": "粉底刷扫过鼻尖，镜前小灯一圈发亮。化妆台上摆满瓶瓶罐罐，她伸手摸了摸最边上那支口红，又放回去。NINGNING对着镜子做鬼脸，又赶紧收住：「哎，刚才那下别学啊。」化妆师笑出声，她从镜子里冲你眨眼，发卡在灯下闪了闪。",
+     "modes": {
+      "friendship": "她把多余的发卡别在你头发上，说姐妹款，出去不许摘下来。",
+      "romance": "她转过椅子正对你，小声说上台前你陪我聊两句，我就不紧张了。"
+     },
+     "stage": null,
+     "text_chars": 107,
+     "total_chars": 163
+    },
+    {
+     "no": 33,
+     "title": "约定 · 排练厅走廊",
+     "scene": "排练厅走廊",
+     "appearance": "NINGNING，练功服、抱着水杯",
+     "declared_chars": 102,
+     "text": "走廊地毯吸走脚步，墙上贴着行程表。水杯上贴着她手画的小贴纸，边角翘起。NINGNING靠墙坐下，抱着水杯说起下半年的计划，说到兴奋处手直比划：「到时候你得来看我，不许缺席。」你点头，她笑得像已经站在台上。",
+     "modes": {
+      "friendship": "她和你拉钩约定，每次大舞台前都要互相打气，谁都不许临阵退缩。",
+      "romance": "她把水杯递给你喝一口，说这是提前庆祝，庆祝你答应陪她走下去。"
+     },
+     "stage": null,
+     "text_chars": 102,
+     "total_chars": 162
+    },
+    {
+     "no": 34,
+     "title": "约定 · 宿舍客厅沙发",
+     "scene": "宿舍客厅沙发",
+     "appearance": "NINGNING，家居服、抱着抱枕",
+     "declared_chars": 110,
+     "text": "客厅只开一盏落地灯，屏幕光晃着墙面。沙发靠垫被她抱得变了形，茶几上的遥控器被她随手塞进抱枕底下。NINGNING抱着抱枕窝进沙发，脚丫晃来晃去：「咱俩以后每周至少见一面，忙也得挤。」她说完盯着你，非等你亲口答应才肯罢休。",
+     "modes": {
+      "friendship": "她把零食按口味分好堆，说以后看综艺就按这个规矩来，不许抢。",
+      "romance": "她把抱枕往你那边挪了挪，两个人靠着同一个抱枕，她笑着说这样暖和。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 171
+    },
+    {
+     "no": 35,
+     "title": "约定 · 屋顶花园",
+     "scene": "屋顶花园",
+     "appearance": "NINGNING，白裙、指尖沾着泥土",
+     "declared_chars": 101,
+     "text": "花架下阴影凉快，喷壶边积着小水洼。花盆边的土还是湿的，她用手指戳了戳，确认水分够不够。NINGNING蹲在花盆边松土，指尖全是泥：「这盆我养的，等开花了第一个喊你看。」她抬头冲你笑，鼻尖也蹭上了一点土。",
+     "modes": {
+      "friendship": "她教你给花浇水要浇透，两个人把屋顶的花盆挨个照顾了一遍。",
+      "romance": "她在花盆边插了块小牌子，上面画了两个小人，说这是你们共同的花。"
+     },
+     "stage": null,
+     "text_chars": 101,
+     "total_chars": 160
+    },
+    {
+     "no": 36,
+     "title": "约定 · 湖边木屋",
+     "scene": "湖边木屋",
+     "appearance": "NINGNING，格子衬衫、捧着马克杯",
+     "declared_chars": 97,
+     "text": "远山只剩轮廓，热水壶在灶上冒白气。她在蒙雾的窗上画了个小太阳。NINGNING捧着马克杯坐在台阶上，哈欠打了一半停住：「这儿太安静了，安静得我想多住几天。」你坐到她旁边，她把杯子往你手里塞了塞。",
+     "modes": {
+      "friendship": "她拉你去湖边捡松果，说要带回去摆在宿舍窗台上当纪念。",
+      "romance": "她靠着你的肩膀看雾散，小声说以后每年都想和你来这儿住一晚。"
+     },
+     "stage": null,
+     "text_chars": 97,
+     "total_chars": 152
+    },
+    {
+     "no": 37,
+     "title": "约定 · 城市观景台",
+     "scene": "城市观景台",
+     "appearance": "NINGNING，长大衣、发丝飞扬",
+     "declared_chars": 109,
+     "text": "玻璃栏杆映着夜色，车流缩成细线。观景台的玻璃映着两个人的影子，她指着影子说你看，咱俩挨得多近。NINGNING扶着栏杆深吸一口气：「你看，站在高处，烦心事都变小了。」她转头看你，风把她的头发吹到你脸边，她笑着替你拨开。",
+     "modes": {
+      "friendship": "她和你在观景台许愿，一人一个，许完互相保密，说出来就不灵了。",
+      "romance": "她把愿望写在手心给你看一角，又飞快攥紧，笑说剩下的以后慢慢告诉你。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 172
+    },
+    {
+     "no": 38,
+     "title": "约定 · 生日派对现场",
+     "scene": "生日派对现场",
+     "appearance": "NINGNING，小礼服裙、头戴生日帽",
+     "declared_chars": 109,
+     "text": "气球蹭着天花板，音响里放着生日歌。彩带落在她的裙摆上，她转了个圈，彩带跟着飞起来，像小裙子在跳舞。NINGNING戴着生日帽被围在中间，许愿前先找到你：「你站近点，我许的愿跟你有关。」她闭眼吹蜡烛，睁眼第一下就冲你笑。",
+     "modes": {
+      "friendship": "她把蛋糕第一块切给你，说寿星的规矩，第一块必须给最好的朋友。",
+      "romance": "她把生日帽摘下来扣在你头上，笑着说今年的愿望分你一半，要一起实现。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 172
+    },
+    {
+     "no": 39,
+     "title": "约定 · 跨年广场",
+     "scene": "跨年广场",
+     "appearance": "NINGNING，羽绒服拉到顶、哈着白气",
+     "declared_chars": 110,
+     "text": "烟花一朵接一朵，照亮一张张仰起的脸。广场上的人举着手机拍烟花，她却只顾着看你，笑得比烟花还亮。NINGNING哈着白气蹦了两下，扯着嗓子喊：「新年快乐！明年也要一起跨年啊！」你喊回去，她笑得眼睛眯成缝，伸手替你拉高围巾。",
+     "modes": {
+      "friendship": "她拉你去广场边吃热汤圆，说跨年夜的规矩，两个人分一碗才圆满。",
+      "romance": "倒计时归零时她抓住你的手举高，烟花下笑着说，明年这只手还得牵着。"
+     },
+     "stage": null,
+     "text_chars": 110,
+     "total_chars": 172
+    },
+    {
+     "no": 40,
+     "title": "约定 · 粉丝见面会后",
+     "scene": "粉丝见面会后",
+     "appearance": "NINGNING，私服卫衣、卸下舞台妆",
+     "declared_chars": 109,
+     "text": "场馆顶灯关了一半，工作人员收着线缆。座椅上还留着应援棒的光，她弯腰捡起一根，轻轻放在舞台边上。NINGNING换回私服卫衣，抱着粉丝送的花站在台边：「今天好多人说喜欢我，可我最想听你说一句。」你说了，她抱着花笑得直晃。",
+     "modes": {
+      "friendship": "她把花束里的卡片一张张读给你听，说这些心意要和你一起收好。",
+      "romance": "她抽出一枝花递给你，小声说台上是大家的宁宁，台下这一枝，只给你。"
+     },
+     "stage": null,
+     "text_chars": 109,
+     "total_chars": 170
+    }
+   ]
+  }
+ ]
+}
