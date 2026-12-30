@@ -1,0 +1,19 @@
+name: unpack-site
+on:
+  push:
+    paths: ['site-pack.tar.gz']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          tar -xzf site-pack.tar.gz
+          rm site-pack.tar.gz
+          git config user.name Hrycgen
+          git config user.email actions@github.com
+          git add -A
+          git commit -m "同步星梦空间版" || echo nothing
+          git push
